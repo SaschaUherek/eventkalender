@@ -1,18 +1,7 @@
 {
   "source": "Quarterback Immobilien Arena Leipzig",
-  "scraped_at": "2026-11-28T05:12:33.342Z",
+  "scraped_at": "2026-11-29T04:12:55.675Z",
   "events": [
-    {
-      "title": "Rea Garvey's Christmas Calling",
-      "date": "Samstag, 28.11.2026",
-      "startDate": "2026-11-28",
-      "endDate": "2026-11-28",
-      "location": "Quarterback Immobilien Arena Leipzig",
-      "description": null,
-      "image": "/fileadmin/_processed_/files_user/6/1/csm_Chistmas_Calling_2026_press_low_res_7b7f117aa7.jpg",
-      "link": "https://www.quarterback-immobilien-arena.de/events-tickets/eventdetail/event/rea-garveys-christmas-calling/1004",
-      "tags": []
-    },
     {
       "title": "Chris Tall",
       "date": "Sonntag, 29.11.2026",
@@ -1144,6 +1133,17 @@
       "description": null,
       "image": "/fileadmin/_processed_/files_user/2/a/csm_Credit_ChristophKoestlin__1__3e0cc304b5.jpg",
       "link": "https://www.quarterback-immobilien-arena.de/events-tickets/eventdetail/event/wincent-weiss/1066",
+      "tags": []
+    },
+    {
+      "title": "Nights on Broadway",
+      "date": "Donnerstag, 18.11.2027",
+      "startDate": "2027-11-18",
+      "endDate": "2027-11-18",
+      "location": "Quarterback Immobilien Arena Leipzig",
+      "description": null,
+      "image": "/fileadmin/_processed_/files_user/9/a/csm_NOB2027-1920x1080_c738ef8663.jpg",
+      "link": "https://www.quarterback-immobilien-arena.de/events-tickets/eventdetail/event/nights-on-broadway-1/879",
       "tags": []
     },
     {
