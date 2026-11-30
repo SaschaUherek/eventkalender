@@ -1,6 +1,6 @@
 {
   "source": "Leipziger Messe (API direkt via Playwright)",
-  "scraped_at": "2026-11-29T04:11:33.988Z",
+  "scraped_at": "2026-11-30T04:45:18.424Z",
   "events": [
     {
       "title": "Jahresabschluss-Konzert der Musikschule Fröhlich",
@@ -308,6 +308,19 @@
       ]
     },
     {
+      "title": "31. Leipziger Fachseminar ",
+      "startDate": "2026-03-03",
+      "endDate": "2026-03-03",
+      "date": "2026-03-03 – 2026-03-03",
+      "location": "CCL",
+      "description": "Das Leipziger Fachseminar wird durch die Bezirksgruppen Sachsen und Thüringen der Deutschen Gesellschaft für Galvano- und Oberflächentechnik organisiert. Das Fachseminar bietet ein spannendes Vortragsprogramm zu den aktuellen Herausforderungen der Oberflächentechnik und wird von einer Fachausstellung begleitet. Im Rahmen des Fachseminars wird der Leipziger Galvanopreis für innovative oder ökologische Leistungen auf dem Gebiet der Oberflächentechnik verliehen.",
+      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-ccl/master-ccl-2022/master-dgo.jpg",
+      "link": "https://www.dgo-online.de/termine/tagungen/detailansicht/31-leipziger-fachseminar-am-03-maerz-2026",
+      "tags": [
+        "Gastveranstaltung"
+      ]
+    },
+    {
       "title": "Experts Live Germany 2026 ",
       "startDate": "2026-03-03",
       "endDate": "2026-03-04",
@@ -319,19 +332,6 @@
       "tags": [
         "Gastveranstaltung",
         "Nur für Fachbesucher"
-      ]
-    },
-    {
-      "title": "31. Leipziger Fachseminar ",
-      "startDate": "2026-03-03",
-      "endDate": "2026-03-03",
-      "date": "2026-03-03 – 2026-03-03",
-      "location": "CCL",
-      "description": "Das Leipziger Fachseminar wird durch die Bezirksgruppen Sachsen und Thüringen der Deutschen Gesellschaft für Galvano- und Oberflächentechnik organisiert. Das Fachseminar bietet ein spannendes Vortragsprogramm zu den aktuellen Herausforderungen der Oberflächentechnik und wird von einer Fachausstellung begleitet. Im Rahmen des Fachseminars wird der Leipziger Galvanopreis für innovative oder ökologische Leistungen auf dem Gebiet der Oberflächentechnik verliehen.",
-      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-ccl/master-ccl-2022/master-dgo.jpg",
-      "link": "https://www.dgo-online.de/termine/tagungen/detailansicht/31-leipziger-fachseminar-am-03-maerz-2026",
-      "tags": [
-        "Gastveranstaltung"
       ]
     },
     {
@@ -457,19 +457,6 @@
       ]
     },
     {
-      "title": "32. Leipziger Antiquariatsmesse",
-      "startDate": "2026-03-19",
-      "endDate": "2026-03-22",
-      "date": "2026-03-19 – 2026-03-22",
-      "location": "Leipziger Messe",
-      "description": "Die 32. Leipziger Antiquariatsmesse mit der beliebten Literaturmeile bietet eine Vielfalt an antiquarischen Büchern, Grafiken, Fotografien und Autografen. Sie findet im Rahmen der Leipziger Buchmesse in Halle 5 statt und lädt zum Stöbern und Kaufen ein. Die Veranstalterin abooks.de Marianne Fleischer-Bartsch und über 30 Antiquariate aus dem In- und Ausland freuen sich auf Ihren Besuch.",
-      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lm/master-antiquariat-32.jpg",
-      "link": "https://www.abooks.de",
-      "tags": [
-        "Gastveranstaltung"
-      ]
-    },
-    {
       "title": "Leipziger Buchmesse / Lesefestival Leipzig liest",
       "startDate": "2026-03-19",
       "endDate": "2026-03-22",
@@ -490,6 +477,19 @@
       "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lm/master-mcc.jpg",
       "link": "https://www.manga-comic-con.de",
       "tags": []
+    },
+    {
+      "title": "32. Leipziger Antiquariatsmesse",
+      "startDate": "2026-03-19",
+      "endDate": "2026-03-22",
+      "date": "2026-03-19 – 2026-03-22",
+      "location": "Leipziger Messe",
+      "description": "Die 32. Leipziger Antiquariatsmesse mit der beliebten Literaturmeile bietet eine Vielfalt an antiquarischen Büchern, Grafiken, Fotografien und Autografen. Sie findet im Rahmen der Leipziger Buchmesse in Halle 5 statt und lädt zum Stöbern und Kaufen ein. Die Veranstalterin abooks.de Marianne Fleischer-Bartsch und über 30 Antiquariate aus dem In- und Ausland freuen sich auf Ihren Besuch.",
+      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lm/master-antiquariat-32.jpg",
+      "link": "https://www.abooks.de",
+      "tags": [
+        "Gastveranstaltung"
+      ]
     },
     {
       "title": "Bio-Europe Spring",
@@ -925,6 +925,20 @@
       ]
     },
     {
+      "title": "Messekongress Kundenmanagement in Versicherungen",
+      "startDate": "2026-06-16",
+      "endDate": "2026-06-17",
+      "date": "2026-06-16 – 2026-06-17",
+      "location": "CCL",
+      "description": "Der Messekongress Kundenmanagement in Versicherungen bringt die innovativsten Ideen und Lösungen zusammen und garantiert an zwei Tagen einen strukturierten Austausch und maximalen Wissenstransfer zu allen Aspekten des ganzheitlichen Kundenmanagements. Die Messe ist die ideale Plattform, um sich über Marktentwicklungen und Trends im Kundenmanagement der Assekuranz zu informieren, eigene Innovationen zu präsentieren, das Netzwerk zu erweitern und bestehende Kontakte zu pflegen. ",
+      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-ccl/master-ccl-2026/master-mk-versicherungen.jpg",
+      "link": "https://www.versicherungsforen.net/mk-kunde",
+      "tags": [
+        "Gastveranstaltung",
+        "Nur für Fachbesucher"
+      ]
+    },
+    {
       "title": "FISPAL",
       "startDate": "2026-06-16",
       "endDate": "2026-06-19",
@@ -939,16 +953,15 @@
       ]
     },
     {
-      "title": "Messekongress Kundenmanagement in Versicherungen",
-      "startDate": "2026-06-16",
-      "endDate": "2026-06-17",
-      "date": "2026-06-16 – 2026-06-17",
-      "location": "CCL",
-      "description": "Der Messekongress Kundenmanagement in Versicherungen bringt die innovativsten Ideen und Lösungen zusammen und garantiert an zwei Tagen einen strukturierten Austausch und maximalen Wissenstransfer zu allen Aspekten des ganzheitlichen Kundenmanagements. Die Messe ist die ideale Plattform, um sich über Marktentwicklungen und Trends im Kundenmanagement der Assekuranz zu informieren, eigene Innovationen zu präsentieren, das Netzwerk zu erweitern und bestehende Kontakte zu pflegen. ",
-      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-ccl/master-ccl-2026/master-mk-versicherungen.jpg",
-      "link": "https://www.versicherungsforen.net/mk-kunde",
+      "title": "therapie MÜNCHEN",
+      "startDate": "2026-06-19",
+      "endDate": "2026-06-20",
+      "date": "2026-06-19 – 2026-06-20",
+      "location": "München",
+      "description": "Die therapie MÜNCHEN ist eine Fachmesse mit Kongress für Therapie und medizinische Rehabilitation und richtet sich an Physio-, Ergo- und Sporttherapeuten sowie Masseure und medizinische Bademeister im süddeutschen Raum und ganz Österreich. ",
+      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lm/therapie-muenchen.jpg",
+      "link": "https://www.therapiemesse-muenchen.de",
       "tags": [
-        "Gastveranstaltung",
         "Nur für Fachbesucher"
       ]
     },
@@ -966,19 +979,6 @@
       ]
     },
     {
-      "title": "therapie MÜNCHEN",
-      "startDate": "2026-06-19",
-      "endDate": "2026-06-20",
-      "date": "2026-06-19 – 2026-06-20",
-      "location": "München",
-      "description": "Die therapie MÜNCHEN ist eine Fachmesse mit Kongress für Therapie und medizinische Rehabilitation und richtet sich an Physio-, Ergo- und Sporttherapeuten sowie Masseure und medizinische Bademeister im süddeutschen Raum und ganz Österreich. ",
-      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lm/therapie-muenchen.jpg",
-      "link": "https://www.therapiemesse-muenchen.de",
-      "tags": [
-        "Nur für Fachbesucher"
-      ]
-    },
-    {
       "title": "BIO International Convention ",
       "startDate": "2026-06-22",
       "endDate": "2026-06-25",
@@ -993,17 +993,6 @@
       ]
     },
     {
-      "title": "hy.tec mittendrin",
-      "startDate": "2026-06-25",
-      "endDate": "2026-06-26",
-      "date": "2026-06-25 – 2026-06-26",
-      "location": "Chemnitz",
-      "description": "Die hy.tec 2026 ist die Plattform für Austausch, Wissenstransfer und konkrete Lösungen entlang der gesamten Produktionskette von Wasserstoffsystemen.",
-      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lm/master-hytec.jpg",
-      "link": "https://www.hytec-leipzig.de",
-      "tags": []
-    },
-    {
       "title": "32. Kongress der Deutschen Gesellschaft für Radioonkologie e.V. ",
       "startDate": "2026-06-25",
       "endDate": "2026-06-27",
@@ -1016,6 +1005,17 @@
         "Gastveranstaltung",
         "Nur für Fachbesucher"
       ]
+    },
+    {
+      "title": "hy.tec mittendrin",
+      "startDate": "2026-06-25",
+      "endDate": "2026-06-26",
+      "date": "2026-06-25 – 2026-06-26",
+      "location": "Chemnitz",
+      "description": "Die hy.tec 2026 ist die Plattform für Austausch, Wissenstransfer und konkrete Lösungen entlang der gesamten Produktionskette von Wasserstoffsystemen.",
+      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lm/master-hytec.jpg",
+      "link": "https://www.hytec-leipzig.de",
+      "tags": []
     },
     {
       "title": "Impericon Festival 2026",
@@ -1435,19 +1435,6 @@
       ]
     },
     {
-      "title": "Händlerbund SellerDay",
-      "startDate": "2026-10-29",
-      "endDate": "2026-10-29",
-      "date": "2026-10-29 – 2026-10-29",
-      "location": "CCL",
-      "description": "Der Händlerbund SellerDay bringt die E-Commerce-Branche an einem Ort zusammen, für alle, die ihr Onlinegeschäft nach vorne bringen wollen. Egal, ob du gerade deinen Shop startest, bereits skalierst, international expandierst oder dich auf den nächsten großen Schritt vorbereitest. Hier bekommst du Impulse, die dich wirklich weiterbringen. ",
-      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-ccl/master-ccl-2026/master-haendlerbund.jpg",
-      "link": "https://www.haendlerbund.de/de/news/termine/haendlerbund-sellerday",
-      "tags": [
-        "Gastveranstaltung"
-      ]
-    },
-    {
       "title": "gamescom asia",
       "startDate": "2026-10-29",
       "endDate": "2026-11-01",
@@ -1459,6 +1446,19 @@
       "tags": [
         "Auslandsmesse – LMI",
         "Nur für Fachbesucher"
+      ]
+    },
+    {
+      "title": "Händlerbund SellerDay",
+      "startDate": "2026-10-29",
+      "endDate": "2026-10-29",
+      "date": "2026-10-29 – 2026-10-29",
+      "location": "CCL",
+      "description": "Der Händlerbund SellerDay bringt die E-Commerce-Branche an einem Ort zusammen, für alle, die ihr Onlinegeschäft nach vorne bringen wollen. Egal, ob du gerade deinen Shop startest, bereits skalierst, international expandierst oder dich auf den nächsten großen Schritt vorbereitest. Hier bekommst du Impulse, die dich wirklich weiterbringen. ",
+      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-ccl/master-ccl-2026/master-haendlerbund.jpg",
+      "link": "https://www.haendlerbund.de/de/news/termine/haendlerbund-sellerday",
+      "tags": [
+        "Gastveranstaltung"
       ]
     },
     {
@@ -2090,6 +2090,17 @@
       "tags": []
     },
     {
+      "title": "Manga Comic Con",
+      "startDate": "2027-03-18",
+      "endDate": "2027-03-21",
+      "date": "2027-03-18 – 2027-03-21",
+      "location": "Leipziger Messe",
+      "description": "Willkommen in der farbenfrohen Welt der Manga Comic Con. Vier Tage lang möchten wir eure Leidenschaft feiern! Was es zu erleben gibt? Zahlreiche Neuerscheinungen großer Verlage. Signierstunden eurer Stars. Spannende Serien im Anime-Kino. Farbenfrohe Cosplayerinnen und Cosplayer. Und jede Menge Workshops. Ihr habt so viel Fantasie. Wir freuen uns auf euch! Die MCC ist Teil der Leipziger Buchmesse.",
+      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lm/master-mcc.jpg",
+      "link": "https://www.manga-comic-con.de",
+      "tags": []
+    },
+    {
       "title": "Cosmoprof Bologna",
       "startDate": "2027-03-18",
       "endDate": "2027-03-20",
@@ -2102,17 +2113,6 @@
         "Auslandsmesse – LMI",
         "Nur für Fachbesucher"
       ]
-    },
-    {
-      "title": "Manga Comic Con",
-      "startDate": "2027-03-18",
-      "endDate": "2027-03-21",
-      "date": "2027-03-18 – 2027-03-21",
-      "location": "Leipziger Messe",
-      "description": "Willkommen in der farbenfrohen Welt der Manga Comic Con. Vier Tage lang möchten wir eure Leidenschaft feiern! Was es zu erleben gibt? Zahlreiche Neuerscheinungen großer Verlage. Signierstunden eurer Stars. Spannende Serien im Anime-Kino. Farbenfrohe Cosplayerinnen und Cosplayer. Und jede Menge Workshops. Ihr habt so viel Fantasie. Wir freuen uns auf euch! Die MCC ist Teil der Leipziger Buchmesse.",
-      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lm/master-mcc.jpg",
-      "link": "https://www.manga-comic-con.de",
-      "tags": []
     },
     {
       "title": "ISPO 21. Weltkongress",
@@ -2142,20 +2142,6 @@
       ]
     },
     {
-      "title": "APLF+",
-      "startDate": "2027-03-31",
-      "endDate": "2027-04-02",
-      "date": "2027-03-31 – 2027-04-02",
-      "location": "Hongkong, VR China",
-      "description": null,
-      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lmi/master-made-in-germany.png",
-      "link": "mailto:g.weickert@LM-international.com",
-      "tags": [
-        "Auslandsmesse – LMI",
-        "Nur für Fachbesucher"
-      ]
-    },
-    {
       "title": "Kazakhstan Machinery Fair",
       "startDate": "2027-03-31",
       "endDate": "2027-04-02",
@@ -2164,6 +2150,20 @@
       "description": "Bei der Kazakhstan Machinery Fair handelt es sich um die wichtigste Veranstaltung im Bereich Maschinenbau und Metallverarbeitung in Kasachstan und Zentralasien. ",
       "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lmi/master-lmi-2024/master-kasachstan-machinery-fair.jpg",
       "link": "https://www.lm-international.com/ev_kmf_2027",
+      "tags": [
+        "Auslandsmesse – LMI",
+        "Nur für Fachbesucher"
+      ]
+    },
+    {
+      "title": "APLF+",
+      "startDate": "2027-03-31",
+      "endDate": "2027-04-02",
+      "date": "2027-03-31 – 2027-04-02",
+      "location": "Hongkong, VR China",
+      "description": null,
+      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lmi/master-made-in-germany.png",
+      "link": "mailto:g.weickert@LM-international.com",
       "tags": [
         "Auslandsmesse – LMI",
         "Nur für Fachbesucher"
@@ -2183,20 +2183,6 @@
       ]
     },
     {
-      "title": "Passenger Terminal EXPO",
-      "startDate": "2027-04-06",
-      "endDate": "2027-04-08",
-      "date": "2027-04-06 – 2027-04-08",
-      "location": "Amsterdam, Niederlande",
-      "description": null,
-      "image": null,
-      "link": "mailto:i.weidemann@LM-international.com",
-      "tags": [
-        "Auslandsmesse – LMI",
-        "Nur für Fachbesucher"
-      ]
-    },
-    {
       "title": "Deutscher Kitaleitungskongress Leipzig 2027",
       "startDate": "2027-04-06",
       "endDate": "2027-04-07",
@@ -2207,6 +2193,20 @@
       "link": "https://deutscher-kitaleitungskongress.de/leipzig/",
       "tags": [
         "Gastveranstaltung",
+        "Nur für Fachbesucher"
+      ]
+    },
+    {
+      "title": "Passenger Terminal EXPO",
+      "startDate": "2027-04-06",
+      "endDate": "2027-04-08",
+      "date": "2027-04-06 – 2027-04-08",
+      "location": "Amsterdam, Niederlande",
+      "description": null,
+      "image": null,
+      "link": "mailto:i.weidemann@LM-international.com",
+      "tags": [
+        "Auslandsmesse – LMI",
         "Nur für Fachbesucher"
       ]
     },
@@ -2856,6 +2856,19 @@
       ]
     },
     {
+      "title": "DIAM & DDM West",
+      "startDate": "2027-11-17",
+      "endDate": "2027-11-18",
+      "date": "2027-11-17 – 2027-11-18",
+      "location": "Bochum",
+      "description": "Die DIAM & DDM ist der größte nationale Branchentreff für Industriearmaturen und Dichtungstechnik – ein exklusives Forum, das sich als feste Größe im Messekalender etabliert hat. Hier treffen sich Profis, um Innovationen zu präsentieren, wertvolle Kontakte zu knüpfen und in einem starken Netzwerk zusammenzuarbeiten. Ein vielfältiges Rahmen-, Workshop- und Vortragsprogramm sorgt für direkten Austausch und echte Mehrwerte. ",
+      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lm/master-diam.jpg",
+      "link": "https://www.diam-ddm.de/bochum.html",
+      "tags": [
+        "Nur für Fachbesucher"
+      ]
+    },
+    {
       "title": "COSMOPROF Asia",
       "startDate": "2027-11-17",
       "endDate": "2027-11-19",
@@ -2866,19 +2879,6 @@
       "link": "mailto:g.weickert@LM-international.com",
       "tags": [
         "Auslandsmesse – LMI",
-        "Nur für Fachbesucher"
-      ]
-    },
-    {
-      "title": "DIAM & DDM West",
-      "startDate": "2027-11-17",
-      "endDate": "2027-11-18",
-      "date": "2027-11-17 – 2027-11-18",
-      "location": "Bochum",
-      "description": "Die DIAM & DDM ist der größte nationale Branchentreff für Industriearmaturen und Dichtungstechnik – ein exklusives Forum, das sich als feste Größe im Messekalender etabliert hat. Hier treffen sich Profis, um Innovationen zu präsentieren, wertvolle Kontakte zu knüpfen und in einem starken Netzwerk zusammenzuarbeiten. Ein vielfältiges Rahmen-, Workshop- und Vortragsprogramm sorgt für direkten Austausch und echte Mehrwerte. ",
-      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lm/master-diam.jpg",
-      "link": "https://www.diam-ddm.de/bochum.html",
-      "tags": [
         "Nur für Fachbesucher"
       ]
     },
