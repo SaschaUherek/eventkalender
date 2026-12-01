@@ -1,18 +1,7 @@
 {
   "source": "Quarterback Immobilien Arena Leipzig",
-  "scraped_at": "2026-11-30T04:46:42.432Z",
+  "scraped_at": "2026-12-01T12:36:06.814Z",
   "events": [
-    {
-      "title": "Sarah Brightman",
-      "date": "Montag, 30.11.2026",
-      "startDate": "2026-11-30",
-      "endDate": "2026-11-30",
-      "location": "Quarterback Immobilien Arena Leipzig",
-      "description": null,
-      "image": "/fileadmin/_processed_/files_user/f/d/csm_01-SarahBrightman-2025SBPRS_0a3459fcff.jpg",
-      "link": "https://www.quarterback-immobilien-arena.de/events-tickets/eventdetail/event/sarah-brightman/1023",
-      "tags": []
-    },
     {
       "title": "Hazel Brugger",
       "date": "Mittwoch, 02.12.2026",
@@ -803,6 +792,17 @@
       "description": null,
       "image": "/fileadmin/_processed_/files_user/7/c/csm_Pressefoto_PAUL_PANZER_SCHOENE_NEUE_WELT_...Welcome_To_Hell__c__publiks_2023_web_e6a8e56a94.jpg",
       "link": "https://www.quarterback-immobilien-arena.de/events-tickets/eventdetail/event/paul-panzer-1/1032",
+      "tags": []
+    },
+    {
+      "title": "Evanescence",
+      "date": "Mittwoch, 02.06.2027",
+      "startDate": "2027-06-02",
+      "endDate": "2027-06-02",
+      "location": "Quarterback Immobilien Arena Leipzig",
+      "description": null,
+      "image": "/fileadmin/_processed_/files_user/0/2/csm_final_approved_Evanescence_photo_credit_Chapman_Baehler_766be1a2b5.jpg",
+      "link": "https://www.quarterback-immobilien-arena.de/events-tickets/eventdetail/event/evanescence/1120",
       "tags": []
     },
     {
