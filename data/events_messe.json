@@ -1,6 +1,6 @@
 {
   "source": "Leipziger Messe (API direkt via Playwright)",
-  "scraped_at": "2026-11-30T04:45:18.424Z",
+  "scraped_at": "2026-12-01T12:34:22.422Z",
   "events": [
     {
       "title": "Jahresabschluss-Konzert der Musikschule Fröhlich",
@@ -2506,7 +2506,7 @@
       ]
     },
     {
-      "title": "Interior Lifystyle",
+      "title": "Interior Lifestyle",
       "startDate": "2027-06-23",
       "endDate": "2027-06-25",
       "date": "2027-06-23 – 2027-06-25",
@@ -2569,6 +2569,19 @@
       "tags": [
         "Auslandsmesse – LMI",
         "Nur für Fachbesucher"
+      ]
+    },
+    {
+      "title": "31. originale Jobmesse Leipzig",
+      "startDate": "2027-09-03",
+      "endDate": "2027-09-04",
+      "date": "2027-09-03 – 2027-09-04",
+      "location": "CCL",
+      "description": "Schluss mit endlosen Klicks durch Bewerbungsportale. Im Congress Center Leipzig lernst du Arbeitgeber persönlich kennen. Stelle Fragen direkt, knüpfe Kontakte und hinterlasse einen Eindruck, der zählt. Es erwarten dich direkter Kontakt zu Unternehmen, echte Einblicke, schnellere Jobchancen für Ausbildung, Studium oder Jobwechsel, Ausbildungsplätze, duale Studiengänge, Jobs und Praktika. Hol dir dein kostenloses Ticket auf jobmesse-leipzig.de.",
+      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-ccl/master-ccl-2027/master-jobmesse-2027.jpg",
+      "link": "https://jobmesse-leipzig.de",
+      "tags": [
+        "Gastveranstaltung"
       ]
     },
     {
@@ -2676,6 +2689,20 @@
       "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lm/master-netzeon.jpg",
       "link": "https://www.netze-on.de",
       "tags": [
+        "Nur für Fachbesucher"
+      ]
+    },
+    {
+      "title": "3. TI-SUMMIT 2027",
+      "startDate": "2027-09-22",
+      "endDate": "2027-09-23",
+      "date": "2027-09-22 – 2027-09-23",
+      "location": "CCL",
+      "description": "Der TI-SUMMIT ist der Messekongress, bei dem sich alles rund um die Themenfelder und Anwendungen der Telematikinfrastruktur und der digital-vernetzten Gesundheitsversorgung in Deutschland dreht. Dafür schaffen wir Raum für Fachpersonen aus allen Sektoren und Organisationen des Gesundheitswesens, um sich im Sinne eines gemeinsam zu gestaltenden, zukunftsgerichteten Gesundheitssystems zu informieren, zu inspirieren und auszutauschen - zuletzt mit 1.300 Teilnehmern und 180 Referenten auf 5 Bühnen.",
+      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-khl/master-khl-2025/master-ti-summit.jpg",
+      "link": "https://www.tisummit.de",
+      "tags": [
+        "Gastveranstaltung",
         "Nur für Fachbesucher"
       ]
     },
