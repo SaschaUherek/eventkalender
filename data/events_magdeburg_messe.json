@@ -1,12 +1,12 @@
 {
   "source": "Messe Magdeburg (mvgm.de)",
-  "scraped_at": "2026-12-01T12:36:40.297Z",
+  "scraped_at": "2026-12-02T18:48:55.746Z",
   "events": [
     {
       "title": "LUMAGICA MAGDEBURG 2026/2027",
-      "date": "01.Dez",
-      "startDate": "2026-12-01",
-      "endDate": "2026-12-01",
+      "date": "02.Dez",
+      "startDate": "2026-12-02",
+      "endDate": "2026-12-02",
       "location": "Elbauenpark",
       "description": null,
       "image": "https://www.mvgm.de/assets/images/0/1920x1080-fc95bb59.jpg",
@@ -15,24 +15,13 @@
     },
     {
       "title": "GIGANTISCHE DINOSAURIER WINTERWELTEN MAGDEBURG - URZEITABENTEUER AUF DEM GROSSEN CRACAUER ANGER",
-      "date": "01.Dez",
-      "startDate": "2026-12-01",
-      "endDate": "2026-12-01",
+      "date": "02.Dez",
+      "startDate": "2026-12-02",
+      "endDate": "2026-12-02",
       "location": "Elbauenpark",
       "description": null,
       "image": "https://www.mvgm.de/assets/images/e/Slider-1920-x-1080-72dpi-Winter-59bcc79a.jpg",
       "link": "https://www.mvgm.de/de/event/gigantische-dinosaurier-winterwelten-magdeburg-urzeitabenteuer-auf-dem-grossen-cracauer-anger/",
-      "tags": []
-    },
-    {
-      "title": "DRESDNER KREUZCHOR 2026",
-      "date": "01.Dez",
-      "startDate": "2026-12-01",
-      "endDate": "2026-12-01",
-      "location": "Johanniskirche",
-      "description": null,
-      "image": "https://www.mvgm.de/assets/images/4/20211123-Dresdner-Kreuzchor-KRCH-7420-web-078af9b5.jpg",
-      "link": "https://www.mvgm.de/de/event/dresdner-kreuzchor-2026/",
       "tags": []
     },
     {
@@ -113,14 +102,14 @@
       "tags": []
     },
     {
-      "title": "FACKELNACHT - DINOSAURIER WINTERWELTEN | 05.12.",
+      "title": "FACKELNACHT & KINDERDISCO - DINOSAURIER WINTERWELTEN | 05.12.",
       "date": "05.Dez",
       "startDate": "2026-12-05",
       "endDate": "2026-12-05",
       "location": "Elbauenpark",
       "description": null,
       "image": "https://www.mvgm.de/assets/images/6/Fackelumzug-Dino-Welten-71663f29.jpeg",
-      "link": "https://www.mvgm.de/de/event/fackelnacht-dinosaurier-winterwelten-05-12/",
+      "link": "https://www.mvgm.de/de/event/fackelnacht-kinderdisco-dinosaurier-winterwelten-05-12/",
       "tags": []
     },
     {
@@ -289,14 +278,14 @@
       "tags": []
     },
     {
-      "title": "FACKELNACHT, KINDERDISCO UND APRÈS-SKI - DINOSAURIER WINTERWELTEN | 12.12.",
+      "title": "FACKELNACHT - DINOSAURIER WINTERWELTEN | 12.12.",
       "date": "12.Dez",
       "startDate": "2026-12-12",
       "endDate": "2026-12-12",
       "location": "Elbauenpark",
       "description": null,
       "image": "https://www.mvgm.de/assets/images/0/Bild-Dinowiese-76342524.jpeg",
-      "link": "https://www.mvgm.de/de/event/fackelnacht-dinosaurier-winterwelten-12-12/",
+      "link": "https://www.mvgm.de/de/event/fackelnacht-dinosaurier-winterwelten-28-11/",
       "tags": []
     },
     {
@@ -443,14 +432,14 @@
       "tags": []
     },
     {
-      "title": "FACKELNACHT, KINDERDISCO UND APRÈS-SKI - DINOSAURIER WINTERWELTEN | 19.12.",
+      "title": "FACKELNACHT & KINDERDISCO - DINOSAURIER WINTERWELTEN | 19.12.",
       "date": "19.Dez",
       "startDate": "2026-12-19",
       "endDate": "2026-12-19",
       "location": "Elbauenpark",
       "description": null,
-      "image": "https://www.mvgm.de/assets/images/6/Fackelumzug-Dino-Welten-71663f29.jpeg",
-      "link": "https://www.mvgm.de/de/event/fackelnacht-kinderdisco-und-apres-ski-dinosaurier-winterwelten-19-12/",
+      "image": "https://www.mvgm.de/assets/images/0/Bild-Dinowiese-76342524.jpeg",
+      "link": "https://www.mvgm.de/de/event/fackelnacht-kinderdisco-dinosaurier-winterwelten-19-12/",
       "tags": []
     },
     {
@@ -641,14 +630,14 @@
       "tags": []
     },
     {
-      "title": "KINDERDISCO, DINO SUNSET & WINTER LOUNGE - DINOSAURIER WINTERWELTEN | 09.01.",
+      "title": "KINDERDISCO & APRES SKI - DINOSAURIER WINTERWELTEN | 09.01.",
       "date": "09.Jan",
       "startDate": "2027-01-09",
       "endDate": "2027-01-09",
       "location": "Elbauenpark",
       "description": null,
       "image": "https://www.mvgm.de/assets/images/6/Fackelumzug-Dino-Welten-71663f29.jpeg",
-      "link": "https://www.mvgm.de/de/event/kinderdisco-dino-sunset-winter-lounge-dinosaurier-winterwelten-09-01/",
+      "link": "https://www.mvgm.de/de/event/kinderdisco-apres-ski-dinosaurier-winterwelten-09-01/",
       "tags": []
     },
     {
@@ -872,14 +861,14 @@
       "tags": []
     },
     {
-      "title": "KINDERDISCO, DINO SUNSET & WINTER LOUNGE - DINOSAURIER WINTERWELTEN | 23.01.",
+      "title": "KINDERDISCO & APRES SKI - DINOSAURIER WINTERWELTEN | 23.01.",
       "date": "23.Jan",
       "startDate": "2027-01-23",
       "endDate": "2027-01-23",
       "location": "Elbauenpark",
       "description": null,
       "image": "https://www.mvgm.de/assets/images/6/Fackelumzug-Dino-Welten-71663f29.jpeg",
-      "link": "https://www.mvgm.de/de/event/kinderdisco-dino-sunset-winter-lounge-dinosaurier-winterwelten-23-01/",
+      "link": "https://www.mvgm.de/de/event/kinderdisco-apres-ski-dinosaurier-winterwelten-23-01/",
       "tags": []
     },
     {
@@ -949,14 +938,14 @@
       "tags": []
     },
     {
-      "title": "GROSSE APRÈS-SKI-PARTY - DINOSAURIER WINTERWELTEN | 29.01.",
+      "title": "KINDERDISCO & APRES SKI - DINOSAURIER WINTERWELTEN | 29.01.",
       "date": "29.Jan",
       "startDate": "2027-01-29",
       "endDate": "2027-01-29",
       "location": "Elbauenpark",
       "description": null,
       "image": "https://www.mvgm.de/assets/images/0/Bild-Dinowiese-76342524.jpeg",
-      "link": "https://www.mvgm.de/de/event/grosse-apres-ski-party-dinosaurier-winterwelten-29-01/",
+      "link": "https://www.mvgm.de/de/event/kinderdisco-apres-ski-dinosaurier-winterwelten-29-01/",
       "tags": []
     },
     {
@@ -1323,6 +1312,17 @@
       "tags": []
     },
     {
+      "title": "GAMESFEST 2027",
+      "date": "27.Feb",
+      "startDate": "2027-02-27",
+      "endDate": "2027-02-27",
+      "location": "Hyparschale",
+      "description": null,
+      "image": "https://www.mvgm.de/assets/images/0/20270227-MVGM-Events-Seite-GAMESFEST-1920x1080-b7c0f519.jpg",
+      "link": "https://www.mvgm.de/de/event/gamesfest/",
+      "tags": []
+    },
+    {
       "title": "STING & THE POLICE - TRIBUTE SHOW STINGCHRONICITY",
       "date": "27.Feb",
       "startDate": "2027-02-27",
@@ -1593,7 +1593,7 @@
       "endDate": "2027-03-19",
       "location": "AMO Kulturhaus",
       "description": null,
-      "image": "https://www.mvgm.de/assets/images/c/ZdT-2026-27-Gruppenfoto-cmyk-a7f236d7.jpg",
+      "image": "https://www.mvgm.de/assets/images/2/ZdT-2026-27-Gruppenfoto-cmyk-ff2fd57b.jpg",
       "link": "https://www.mvgm.de/de/event/zauber-der-travestie-das-original-2027/",
       "tags": []
     },
