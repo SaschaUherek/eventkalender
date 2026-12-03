@@ -1,29 +1,7 @@
 {
   "source": "Quarterback Immobilien Arena Leipzig",
-  "scraped_at": "2026-12-02T18:48:25.071Z",
+  "scraped_at": "2026-12-03T22:31:38.018Z",
   "events": [
-    {
-      "title": "Hazel Brugger",
-      "date": "Mittwoch, 02.12.2026",
-      "startDate": "2026-12-02",
-      "endDate": "2026-12-02",
-      "location": "Quarterback Immobilien Arena Leipzig",
-      "description": null,
-      "image": "/fileadmin/_processed_/files_user/f/8/csm_Pressegrafik_HAZEL_BRUGGER_Good_Evening_Europe__c__Viel_Spass_GmbH_klein_ed1420b47f.jpg",
-      "link": "https://www.quarterback-immobilien-arena.de/events-tickets/eventdetail/event/hazel-brugger/981",
-      "tags": []
-    },
-    {
-      "title": "Lisa Eckhart",
-      "date": "Donnerstag, 03.12.2026",
-      "startDate": "2026-12-03",
-      "endDate": "2026-12-03",
-      "location": "Quarterback Immobilien Arena Leipzig",
-      "description": null,
-      "image": "/fileadmin/files/user_upload/veranstaltungen/Konzert_Show/2026-12-03_Lisa_Eckhart/lisaeckhart_ich_war_mal_wer_plakatsujet_-c-jens-doerre_1_.jpg",
-      "link": "https://www.quarterback-immobilien-arena.de/events-tickets/eventdetail/event/lisa-eckhart/931",
-      "tags": []
-    },
     {
       "title": "PUR",
       "date": "Freitag, 04.12.2026",
