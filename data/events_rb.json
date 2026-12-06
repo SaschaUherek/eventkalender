@@ -1,6 +1,6 @@
 {
   "source": "RB Leipzig Heimspiele (OpenLigaDB)",
-  "scraped_at": "2026-12-05T04:55:25.478Z",
+  "scraped_at": "2026-12-06T04:32:20.006Z",
   "events": [
     {
       "title": "RB Leipzig – Borussia Mönchengladbach",
@@ -103,7 +103,7 @@
       "startDate": "2026-12-19",
       "endDate": "2026-12-19",
       "date": "19.12.2026 · 18:30",
-      "location": "Red Bull Arena (geplant)",
+      "location": "Red Bull Arena",
       "description": "Bundesliga Heimspiel",
       "image": null,
       "link": "https://rbleipzig.com",
