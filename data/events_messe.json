@@ -1,6 +1,6 @@
 {
   "source": "Leipziger Messe (API direkt via Playwright)",
-  "scraped_at": "2026-12-05T04:53:47.811Z",
+  "scraped_at": "2026-12-06T04:30:45.275Z",
   "events": [
     {
       "title": "Jahresabschluss-Konzert der Musikschule Fröhlich",
@@ -2883,19 +2883,6 @@
       ]
     },
     {
-      "title": "DIAM & DDM West",
-      "startDate": "2027-11-17",
-      "endDate": "2027-11-18",
-      "date": "2027-11-17 – 2027-11-18",
-      "location": "Bochum",
-      "description": "Die DIAM & DDM ist der größte nationale Branchentreff für Industriearmaturen und Dichtungstechnik – ein exklusives Forum, das sich als feste Größe im Messekalender etabliert hat. Hier treffen sich Profis, um Innovationen zu präsentieren, wertvolle Kontakte zu knüpfen und in einem starken Netzwerk zusammenzuarbeiten. Ein vielfältiges Rahmen-, Workshop- und Vortragsprogramm sorgt für direkten Austausch und echte Mehrwerte. ",
-      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lm/master-diam.jpg",
-      "link": "https://www.diam-ddm.de/bochum.html",
-      "tags": [
-        "Nur für Fachbesucher"
-      ]
-    },
-    {
       "title": "COSMOPROF Asia",
       "startDate": "2027-11-17",
       "endDate": "2027-11-19",
@@ -2906,6 +2893,19 @@
       "link": "mailto:g.weickert@LM-international.com",
       "tags": [
         "Auslandsmesse – LMI",
+        "Nur für Fachbesucher"
+      ]
+    },
+    {
+      "title": "DIAM & DDM West",
+      "startDate": "2027-11-17",
+      "endDate": "2027-11-18",
+      "date": "2027-11-17 – 2027-11-18",
+      "location": "Bochum",
+      "description": "Die DIAM & DDM ist der größte nationale Branchentreff für Industriearmaturen und Dichtungstechnik – ein exklusives Forum, das sich als feste Größe im Messekalender etabliert hat. Hier treffen sich Profis, um Innovationen zu präsentieren, wertvolle Kontakte zu knüpfen und in einem starken Netzwerk zusammenzuarbeiten. Ein vielfältiges Rahmen-, Workshop- und Vortragsprogramm sorgt für direkten Austausch und echte Mehrwerte. ",
+      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lm/master-diam.jpg",
+      "link": "https://www.diam-ddm.de/bochum.html",
+      "tags": [
         "Nur für Fachbesucher"
       ]
     },
