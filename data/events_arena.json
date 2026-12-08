@@ -1,18 +1,7 @@
 {
   "source": "Quarterback Immobilien Arena Leipzig",
-  "scraped_at": "2026-12-07T04:53:11.516Z",
+  "scraped_at": "2026-12-08T08:49:47.975Z",
   "events": [
-    {
-      "title": "BAP",
-      "date": "Montag, 07.12.2026",
-      "startDate": "2026-12-07",
-      "endDate": "2026-12-07",
-      "location": "Quarterback Immobilien Arena Leipzig",
-      "description": null,
-      "image": "/fileadmin/_processed_/files_user/0/7/csm_02_Pressefoto_BAP_DieZielgerade2026_WolfgangNiedecken_Fotocredit_TinaNiedecken_df133427b1.jpg",
-      "link": "https://www.quarterback-immobilien-arena.de/events-tickets/eventdetail/event/bap/974",
-      "tags": []
-    },
     {
       "title": "Bonez MC & RAF Camora",
       "date": "Dienstag, 15.12.2026",
@@ -806,6 +795,17 @@
       "tags": []
     },
     {
+      "title": "Pet Shop Boys",
+      "date": "Dienstag, 06.07.2027",
+      "startDate": "2027-07-06",
+      "endDate": "2027-07-06",
+      "location": "Quarterback Immobilien Arena Leipzig",
+      "description": null,
+      "image": "/fileadmin/_processed_/files_user/7/b/csm_PetShopBoys_Poster_06_2027_9ed0cfd8cb.jpg",
+      "link": "https://www.quarterback-immobilien-arena.de/events-tickets/eventdetail/event/pet-shop-boys/1128",
+      "tags": []
+    },
+    {
       "title": "Simply Red",
       "date": "Donnerstag, 15.07.2027",
       "startDate": "2027-07-15",
@@ -825,6 +825,17 @@
       "description": null,
       "image": "/fileadmin/_processed_/files_user/3/8/csm_RolandKaiser_OpenAir2027_Termine_4_3_b522b006de.jpg",
       "link": "https://www.quarterback-immobilien-arena.de/events-tickets/eventdetail/event/roland-kaiser-1/1078",
+      "tags": []
+    },
+    {
+      "title": "FIVE FINGER DEATH PUNCH",
+      "date": "Freitag, 30.07.2027",
+      "startDate": "2027-07-30",
+      "endDate": "2027-07-30",
+      "location": "Quarterback Immobilien Arena Leipzig",
+      "description": null,
+      "image": "/fileadmin/_processed_/files_user/9/c/csm_Artwork_d40b8dd89a.jpg",
+      "link": "https://www.quarterback-immobilien-arena.de/events-tickets/eventdetail/event/five-finger-death-punch/1127",
       "tags": []
     },
     {
@@ -979,6 +990,17 @@
       "description": null,
       "image": "/fileadmin/_processed_/files_user/6/1/csm_Within_Temptation_-__c_Rahi_Rezvani_41c06f6893.jpg",
       "link": "https://www.quarterback-immobilien-arena.de/events-tickets/eventdetail/event/within-temptation/1119",
+      "tags": []
+    },
+    {
+      "title": "Teddy",
+      "date": "Dienstag, 26.10.2027",
+      "startDate": "2027-10-26",
+      "endDate": "2027-10-26",
+      "location": "Quarterback Immobilien Arena Leipzig",
+      "description": null,
+      "image": "/fileadmin/_processed_/files_user/e/e/csm_2023-12-05_Teddy_Vorlaeufig_1d4c6b041b.jpg",
+      "link": "https://www.quarterback-immobilien-arena.de/events-tickets/eventdetail/event/teddy/1129",
       "tags": []
     },
     {
