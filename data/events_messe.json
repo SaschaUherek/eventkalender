@@ -1,6 +1,6 @@
 {
   "source": "Leipziger Messe (API direkt via Playwright)",
-  "scraped_at": "2026-12-10T11:45:54.315Z",
+  "scraped_at": "2026-12-11T12:29:34.890Z",
   "events": [
     {
       "title": "Jahresabschluss-Konzert der Musikschule Fröhlich",
@@ -2167,19 +2167,6 @@
       "tags": [
         "Auslandsmesse – LMI",
         "Nur für Fachbesucher"
-      ]
-    },
-    {
-      "title": "BioOst",
-      "startDate": "2027-04-03",
-      "endDate": "2027-04-04",
-      "date": "2027-04-03 – 2027-04-04",
-      "location": "Leipziger Messe",
-      "description": "Seit dem Jahr 2026 ist die BioOst nicht nur für Fachbesucher, sondern auch für das interessierte Publikum geöffnet. Die BioOst ist Angebots- und Kommunikationsplattform für die deutsche Bio-Branche aus den Bereichen Bio-Lebensmittel, Naturkosmetik, Naturdrogerie, Reformwaren sowie der entsprechende Großhandel. Hinzu kommen regionale Angebote wie zum Beispiel Weingüter, Imkereien oder Käsereien. ",
-      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lm-gast/master-lm-gast-2026/master-bioost-2026.jpg",
-      "link": "https://biomessen.info/bioost/",
-      "tags": [
-        "Gastveranstaltung"
       ]
     },
     {
