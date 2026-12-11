@@ -1,12 +1,12 @@
 {
   "source": "Messe Magdeburg (mvgm.de)",
-  "scraped_at": "2026-12-10T11:47:59.492Z",
+  "scraped_at": "2026-12-11T12:31:34.830Z",
   "events": [
     {
       "title": "LUMAGICA MAGDEBURG 2026/2027",
-      "date": "10.Dez",
-      "startDate": "2026-12-10",
-      "endDate": "2026-12-10",
+      "date": "11.Dez",
+      "startDate": "2026-12-11",
+      "endDate": "2026-12-11",
       "location": "Elbauenpark",
       "description": null,
       "image": "https://www.mvgm.de/assets/images/0/1920x1080-fc95bb59.jpg",
@@ -15,24 +15,13 @@
     },
     {
       "title": "GIGANTISCHE DINOSAURIER WINTERWELTEN MAGDEBURG - URZEITABENTEUER AUF DEM GROSSEN CRACAUER ANGER",
-      "date": "10.Dez",
-      "startDate": "2026-12-10",
-      "endDate": "2026-12-10",
+      "date": "11.Dez",
+      "startDate": "2026-12-11",
+      "endDate": "2026-12-11",
       "location": "Elbauenpark",
       "description": null,
       "image": "https://www.mvgm.de/assets/images/e/Slider-1920-x-1080-72dpi-Winter-59bcc79a.jpg",
       "link": "https://www.mvgm.de/de/event/gigantische-dinosaurier-winterwelten-magdeburg-urzeitabenteuer-auf-dem-grossen-cracauer-anger/",
-      "tags": []
-    },
-    {
-      "title": "WIENER OPERETTEN WEIHNACHT 2026",
-      "date": "10.Dez",
-      "startDate": "2026-12-10",
-      "endDate": "2026-12-10",
-      "location": "Johanniskirche",
-      "description": null,
-      "image": "https://www.mvgm.de/assets/images/d/WienerOperettenWeihnacht-Ensemble-2024-1-KlausWuensch-Print-klein-5864cd5c.jpg",
-      "link": "https://www.mvgm.de/de/event/strong-wiener-operetten-weihnacht-strong/",
       "tags": []
     },
     {
@@ -418,17 +407,6 @@
       "description": null,
       "image": "https://www.mvgm.de/assets/images/d/Best-of-Black-Gospel-Pressebild-JanSadler-37cd1a39.jpg",
       "link": "https://www.mvgm.de/de/event/the-best-of-black-gospel-joy-to-the-world-tour-2/",
-      "tags": []
-    },
-    {
-      "title": "DER KLEINE DRACHE KOKOSNUSS - ...REIST UM DIE WELT",
-      "date": "05.Jan",
-      "startDate": "2027-01-05",
-      "endDate": "2027-01-05",
-      "location": "AMO Kulturhaus",
-      "description": null,
-      "image": "https://www.mvgm.de/assets/images/2/amo-kulturhaus-aus-erhoehter-aussenansicht-62703286.jpg",
-      "link": "https://www.mvgm.de/de/event/der-kleine-drache-kokosnuss-reist-um-die-welt/",
       "tags": []
     },
     {
@@ -2830,6 +2808,17 @@
       "tags": []
     },
     {
+      "title": "DER KLEINE DRACHE KOKOSNUSS - ...REIST UM DIE WELT",
+      "date": "09.Dez",
+      "startDate": "2026-12-09",
+      "endDate": "2026-12-09",
+      "location": "AMO Kulturhaus",
+      "description": null,
+      "image": "https://www.mvgm.de/assets/images/2/amo-kulturhaus-aus-erhoehter-aussenansicht-62703286.jpg",
+      "link": "https://www.mvgm.de/de/event/der-kleine-drache-kokosnuss-reist-um-die-welt/",
+      "tags": []
+    },
+    {
       "title": "GREENBEATS SYMBIOSIS TOUR 2029",
       "date": "17.Mär",
       "startDate": "2027-03-17",
@@ -2838,28 +2827,6 @@
       "description": null,
       "image": "https://www.mvgm.de/assets/images/a/greenbeats-Symbiosis-Artwork-16x9-Matthias-Rethmann-80994eed.jpg",
       "link": "https://www.mvgm.de/de/event/greenbeats-symbiosis-tour-2029/",
-      "tags": []
-    },
-    {
-      "title": "NICO STANK - DADDY",
-      "date": "13.Nov",
-      "startDate": "2027-11-13",
-      "endDate": "2027-11-13",
-      "location": "Stadthalle",
-      "description": null,
-      "image": "https://www.mvgm.de/assets/images/f/Nico-Stank-DADDY-quer-c-Elena-Zaucke-1ebcc22d.jpg",
-      "link": "https://www.mvgm.de/de/event/nico-stank-daddy/",
-      "tags": []
-    },
-    {
-      "title": "DISNEY IN CONCERT - A WHOLE NEW SHOW!",
-      "date": "26.Nov",
-      "startDate": "2027-11-26",
-      "endDate": "2027-11-26",
-      "location": "GETEC-Arena",
-      "description": null,
-      "image": "https://www.mvgm.de/assets/images/1/DiC27-AWNS-insta-post-1080x1350-bc373a7e.jpg",
-      "link": "https://www.mvgm.de/de/event/disney-in-concert-a-whole-new-show/",
       "tags": []
     },
     {
@@ -3028,6 +2995,17 @@
       "tags": []
     },
     {
+      "title": "DER KLEINE DRACHE KOKOSNUSS - ...REIST UM DIE WELT",
+      "date": "09.Dez",
+      "startDate": "2026-12-09",
+      "endDate": "2026-12-09",
+      "location": "AMO Kulturhaus",
+      "description": null,
+      "image": "https://www.mvgm.de/assets/images/2/amo-kulturhaus-aus-erhoehter-aussenansicht-62703286.jpg",
+      "link": "https://www.mvgm.de/de/event/der-kleine-drache-kokosnuss-reist-um-die-welt/",
+      "tags": []
+    },
+    {
       "title": "GREENBEATS SYMBIOSIS TOUR 2029",
       "date": "17.Mär",
       "startDate": "2027-03-17",
@@ -3036,28 +3014,6 @@
       "description": null,
       "image": "https://www.mvgm.de/assets/images/a/greenbeats-Symbiosis-Artwork-16x9-Matthias-Rethmann-80994eed.jpg",
       "link": "https://www.mvgm.de/de/event/greenbeats-symbiosis-tour-2029/",
-      "tags": []
-    },
-    {
-      "title": "NICO STANK - DADDY",
-      "date": "13.Nov",
-      "startDate": "2027-11-13",
-      "endDate": "2027-11-13",
-      "location": "Stadthalle",
-      "description": null,
-      "image": "https://www.mvgm.de/assets/images/f/Nico-Stank-DADDY-quer-c-Elena-Zaucke-1ebcc22d.jpg",
-      "link": "https://www.mvgm.de/de/event/nico-stank-daddy/",
-      "tags": []
-    },
-    {
-      "title": "DISNEY IN CONCERT - A WHOLE NEW SHOW!",
-      "date": "26.Nov",
-      "startDate": "2027-11-26",
-      "endDate": "2027-11-26",
-      "location": "GETEC-Arena",
-      "description": null,
-      "image": "https://www.mvgm.de/assets/images/1/DiC27-AWNS-insta-post-1080x1350-bc373a7e.jpg",
-      "link": "https://www.mvgm.de/de/event/disney-in-concert-a-whole-new-show/",
       "tags": []
     },
     {
@@ -3226,6 +3182,17 @@
       "tags": []
     },
     {
+      "title": "DER KLEINE DRACHE KOKOSNUSS - ...REIST UM DIE WELT",
+      "date": "09.Dez",
+      "startDate": "2026-12-09",
+      "endDate": "2026-12-09",
+      "location": "AMO Kulturhaus",
+      "description": null,
+      "image": "https://www.mvgm.de/assets/images/2/amo-kulturhaus-aus-erhoehter-aussenansicht-62703286.jpg",
+      "link": "https://www.mvgm.de/de/event/der-kleine-drache-kokosnuss-reist-um-die-welt/",
+      "tags": []
+    },
+    {
       "title": "GREENBEATS SYMBIOSIS TOUR 2029",
       "date": "17.Mär",
       "startDate": "2027-03-17",
@@ -3234,28 +3201,6 @@
       "description": null,
       "image": "https://www.mvgm.de/assets/images/a/greenbeats-Symbiosis-Artwork-16x9-Matthias-Rethmann-80994eed.jpg",
       "link": "https://www.mvgm.de/de/event/greenbeats-symbiosis-tour-2029/",
-      "tags": []
-    },
-    {
-      "title": "NICO STANK - DADDY",
-      "date": "13.Nov",
-      "startDate": "2027-11-13",
-      "endDate": "2027-11-13",
-      "location": "Stadthalle",
-      "description": null,
-      "image": "https://www.mvgm.de/assets/images/f/Nico-Stank-DADDY-quer-c-Elena-Zaucke-1ebcc22d.jpg",
-      "link": "https://www.mvgm.de/de/event/nico-stank-daddy/",
-      "tags": []
-    },
-    {
-      "title": "DISNEY IN CONCERT - A WHOLE NEW SHOW!",
-      "date": "26.Nov",
-      "startDate": "2027-11-26",
-      "endDate": "2027-11-26",
-      "location": "GETEC-Arena",
-      "description": null,
-      "image": "https://www.mvgm.de/assets/images/1/DiC27-AWNS-insta-post-1080x1350-bc373a7e.jpg",
-      "link": "https://www.mvgm.de/de/event/disney-in-concert-a-whole-new-show/",
       "tags": []
     },
     {
@@ -3424,6 +3369,17 @@
       "tags": []
     },
     {
+      "title": "DER KLEINE DRACHE KOKOSNUSS - ...REIST UM DIE WELT",
+      "date": "09.Dez",
+      "startDate": "2026-12-09",
+      "endDate": "2026-12-09",
+      "location": "AMO Kulturhaus",
+      "description": null,
+      "image": "https://www.mvgm.de/assets/images/2/amo-kulturhaus-aus-erhoehter-aussenansicht-62703286.jpg",
+      "link": "https://www.mvgm.de/de/event/der-kleine-drache-kokosnuss-reist-um-die-welt/",
+      "tags": []
+    },
+    {
       "title": "GREENBEATS SYMBIOSIS TOUR 2029",
       "date": "17.Mär",
       "startDate": "2027-03-17",
@@ -3432,28 +3388,6 @@
       "description": null,
       "image": "https://www.mvgm.de/assets/images/a/greenbeats-Symbiosis-Artwork-16x9-Matthias-Rethmann-80994eed.jpg",
       "link": "https://www.mvgm.de/de/event/greenbeats-symbiosis-tour-2029/",
-      "tags": []
-    },
-    {
-      "title": "NICO STANK - DADDY",
-      "date": "13.Nov",
-      "startDate": "2027-11-13",
-      "endDate": "2027-11-13",
-      "location": "Stadthalle",
-      "description": null,
-      "image": "https://www.mvgm.de/assets/images/f/Nico-Stank-DADDY-quer-c-Elena-Zaucke-1ebcc22d.jpg",
-      "link": "https://www.mvgm.de/de/event/nico-stank-daddy/",
-      "tags": []
-    },
-    {
-      "title": "DISNEY IN CONCERT - A WHOLE NEW SHOW!",
-      "date": "26.Nov",
-      "startDate": "2027-11-26",
-      "endDate": "2027-11-26",
-      "location": "GETEC-Arena",
-      "description": null,
-      "image": "https://www.mvgm.de/assets/images/1/DiC27-AWNS-insta-post-1080x1350-bc373a7e.jpg",
-      "link": "https://www.mvgm.de/de/event/disney-in-concert-a-whole-new-show/",
       "tags": []
     },
     {
@@ -3622,6 +3556,17 @@
       "tags": []
     },
     {
+      "title": "DER KLEINE DRACHE KOKOSNUSS - ...REIST UM DIE WELT",
+      "date": "09.Dez",
+      "startDate": "2026-12-09",
+      "endDate": "2026-12-09",
+      "location": "AMO Kulturhaus",
+      "description": null,
+      "image": "https://www.mvgm.de/assets/images/2/amo-kulturhaus-aus-erhoehter-aussenansicht-62703286.jpg",
+      "link": "https://www.mvgm.de/de/event/der-kleine-drache-kokosnuss-reist-um-die-welt/",
+      "tags": []
+    },
+    {
       "title": "GREENBEATS SYMBIOSIS TOUR 2029",
       "date": "17.Mär",
       "startDate": "2027-03-17",
@@ -3630,28 +3575,6 @@
       "description": null,
       "image": "https://www.mvgm.de/assets/images/a/greenbeats-Symbiosis-Artwork-16x9-Matthias-Rethmann-80994eed.jpg",
       "link": "https://www.mvgm.de/de/event/greenbeats-symbiosis-tour-2029/",
-      "tags": []
-    },
-    {
-      "title": "NICO STANK - DADDY",
-      "date": "13.Nov",
-      "startDate": "2027-11-13",
-      "endDate": "2027-11-13",
-      "location": "Stadthalle",
-      "description": null,
-      "image": "https://www.mvgm.de/assets/images/f/Nico-Stank-DADDY-quer-c-Elena-Zaucke-1ebcc22d.jpg",
-      "link": "https://www.mvgm.de/de/event/nico-stank-daddy/",
-      "tags": []
-    },
-    {
-      "title": "DISNEY IN CONCERT - A WHOLE NEW SHOW!",
-      "date": "26.Nov",
-      "startDate": "2027-11-26",
-      "endDate": "2027-11-26",
-      "location": "GETEC-Arena",
-      "description": null,
-      "image": "https://www.mvgm.de/assets/images/1/DiC27-AWNS-insta-post-1080x1350-bc373a7e.jpg",
-      "link": "https://www.mvgm.de/de/event/disney-in-concert-a-whole-new-show/",
       "tags": []
     },
     {
@@ -3820,6 +3743,17 @@
       "tags": []
     },
     {
+      "title": "DER KLEINE DRACHE KOKOSNUSS - ...REIST UM DIE WELT",
+      "date": "09.Dez",
+      "startDate": "2026-12-09",
+      "endDate": "2026-12-09",
+      "location": "AMO Kulturhaus",
+      "description": null,
+      "image": "https://www.mvgm.de/assets/images/2/amo-kulturhaus-aus-erhoehter-aussenansicht-62703286.jpg",
+      "link": "https://www.mvgm.de/de/event/der-kleine-drache-kokosnuss-reist-um-die-welt/",
+      "tags": []
+    },
+    {
       "title": "GREENBEATS SYMBIOSIS TOUR 2029",
       "date": "17.Mär",
       "startDate": "2027-03-17",
@@ -3828,28 +3762,6 @@
       "description": null,
       "image": "https://www.mvgm.de/assets/images/a/greenbeats-Symbiosis-Artwork-16x9-Matthias-Rethmann-80994eed.jpg",
       "link": "https://www.mvgm.de/de/event/greenbeats-symbiosis-tour-2029/",
-      "tags": []
-    },
-    {
-      "title": "NICO STANK - DADDY",
-      "date": "13.Nov",
-      "startDate": "2027-11-13",
-      "endDate": "2027-11-13",
-      "location": "Stadthalle",
-      "description": null,
-      "image": "https://www.mvgm.de/assets/images/f/Nico-Stank-DADDY-quer-c-Elena-Zaucke-1ebcc22d.jpg",
-      "link": "https://www.mvgm.de/de/event/nico-stank-daddy/",
-      "tags": []
-    },
-    {
-      "title": "DISNEY IN CONCERT - A WHOLE NEW SHOW!",
-      "date": "26.Nov",
-      "startDate": "2027-11-26",
-      "endDate": "2027-11-26",
-      "location": "GETEC-Arena",
-      "description": null,
-      "image": "https://www.mvgm.de/assets/images/1/DiC27-AWNS-insta-post-1080x1350-bc373a7e.jpg",
-      "link": "https://www.mvgm.de/de/event/disney-in-concert-a-whole-new-show/",
       "tags": []
     },
     {
@@ -4018,6 +3930,17 @@
       "tags": []
     },
     {
+      "title": "DER KLEINE DRACHE KOKOSNUSS - ...REIST UM DIE WELT",
+      "date": "09.Dez",
+      "startDate": "2026-12-09",
+      "endDate": "2026-12-09",
+      "location": "AMO Kulturhaus",
+      "description": null,
+      "image": "https://www.mvgm.de/assets/images/2/amo-kulturhaus-aus-erhoehter-aussenansicht-62703286.jpg",
+      "link": "https://www.mvgm.de/de/event/der-kleine-drache-kokosnuss-reist-um-die-welt/",
+      "tags": []
+    },
+    {
       "title": "GREENBEATS SYMBIOSIS TOUR 2029",
       "date": "17.Mär",
       "startDate": "2027-03-17",
@@ -4026,28 +3949,6 @@
       "description": null,
       "image": "https://www.mvgm.de/assets/images/a/greenbeats-Symbiosis-Artwork-16x9-Matthias-Rethmann-80994eed.jpg",
       "link": "https://www.mvgm.de/de/event/greenbeats-symbiosis-tour-2029/",
-      "tags": []
-    },
-    {
-      "title": "NICO STANK - DADDY",
-      "date": "13.Nov",
-      "startDate": "2027-11-13",
-      "endDate": "2027-11-13",
-      "location": "Stadthalle",
-      "description": null,
-      "image": "https://www.mvgm.de/assets/images/f/Nico-Stank-DADDY-quer-c-Elena-Zaucke-1ebcc22d.jpg",
-      "link": "https://www.mvgm.de/de/event/nico-stank-daddy/",
-      "tags": []
-    },
-    {
-      "title": "DISNEY IN CONCERT - A WHOLE NEW SHOW!",
-      "date": "26.Nov",
-      "startDate": "2027-11-26",
-      "endDate": "2027-11-26",
-      "location": "GETEC-Arena",
-      "description": null,
-      "image": "https://www.mvgm.de/assets/images/1/DiC27-AWNS-insta-post-1080x1350-bc373a7e.jpg",
-      "link": "https://www.mvgm.de/de/event/disney-in-concert-a-whole-new-show/",
       "tags": []
     },
     {
@@ -4216,6 +4117,17 @@
       "tags": []
     },
     {
+      "title": "DER KLEINE DRACHE KOKOSNUSS - ...REIST UM DIE WELT",
+      "date": "09.Dez",
+      "startDate": "2026-12-09",
+      "endDate": "2026-12-09",
+      "location": "AMO Kulturhaus",
+      "description": null,
+      "image": "https://www.mvgm.de/assets/images/2/amo-kulturhaus-aus-erhoehter-aussenansicht-62703286.jpg",
+      "link": "https://www.mvgm.de/de/event/der-kleine-drache-kokosnuss-reist-um-die-welt/",
+      "tags": []
+    },
+    {
       "title": "GREENBEATS SYMBIOSIS TOUR 2029",
       "date": "17.Mär",
       "startDate": "2027-03-17",
@@ -4224,28 +4136,6 @@
       "description": null,
       "image": "https://www.mvgm.de/assets/images/a/greenbeats-Symbiosis-Artwork-16x9-Matthias-Rethmann-80994eed.jpg",
       "link": "https://www.mvgm.de/de/event/greenbeats-symbiosis-tour-2029/",
-      "tags": []
-    },
-    {
-      "title": "NICO STANK - DADDY",
-      "date": "13.Nov",
-      "startDate": "2027-11-13",
-      "endDate": "2027-11-13",
-      "location": "Stadthalle",
-      "description": null,
-      "image": "https://www.mvgm.de/assets/images/f/Nico-Stank-DADDY-quer-c-Elena-Zaucke-1ebcc22d.jpg",
-      "link": "https://www.mvgm.de/de/event/nico-stank-daddy/",
-      "tags": []
-    },
-    {
-      "title": "DISNEY IN CONCERT - A WHOLE NEW SHOW!",
-      "date": "26.Nov",
-      "startDate": "2027-11-26",
-      "endDate": "2027-11-26",
-      "location": "GETEC-Arena",
-      "description": null,
-      "image": "https://www.mvgm.de/assets/images/1/DiC27-AWNS-insta-post-1080x1350-bc373a7e.jpg",
-      "link": "https://www.mvgm.de/de/event/disney-in-concert-a-whole-new-show/",
       "tags": []
     },
     {
@@ -4414,6 +4304,17 @@
       "tags": []
     },
     {
+      "title": "DER KLEINE DRACHE KOKOSNUSS - ...REIST UM DIE WELT",
+      "date": "09.Dez",
+      "startDate": "2026-12-09",
+      "endDate": "2026-12-09",
+      "location": "AMO Kulturhaus",
+      "description": null,
+      "image": "https://www.mvgm.de/assets/images/2/amo-kulturhaus-aus-erhoehter-aussenansicht-62703286.jpg",
+      "link": "https://www.mvgm.de/de/event/der-kleine-drache-kokosnuss-reist-um-die-welt/",
+      "tags": []
+    },
+    {
       "title": "GREENBEATS SYMBIOSIS TOUR 2029",
       "date": "17.Mär",
       "startDate": "2027-03-17",
@@ -4422,28 +4323,6 @@
       "description": null,
       "image": "https://www.mvgm.de/assets/images/a/greenbeats-Symbiosis-Artwork-16x9-Matthias-Rethmann-80994eed.jpg",
       "link": "https://www.mvgm.de/de/event/greenbeats-symbiosis-tour-2029/",
-      "tags": []
-    },
-    {
-      "title": "NICO STANK - DADDY",
-      "date": "13.Nov",
-      "startDate": "2027-11-13",
-      "endDate": "2027-11-13",
-      "location": "Stadthalle",
-      "description": null,
-      "image": "https://www.mvgm.de/assets/images/f/Nico-Stank-DADDY-quer-c-Elena-Zaucke-1ebcc22d.jpg",
-      "link": "https://www.mvgm.de/de/event/nico-stank-daddy/",
-      "tags": []
-    },
-    {
-      "title": "DISNEY IN CONCERT - A WHOLE NEW SHOW!",
-      "date": "26.Nov",
-      "startDate": "2027-11-26",
-      "endDate": "2027-11-26",
-      "location": "GETEC-Arena",
-      "description": null,
-      "image": "https://www.mvgm.de/assets/images/1/DiC27-AWNS-insta-post-1080x1350-bc373a7e.jpg",
-      "link": "https://www.mvgm.de/de/event/disney-in-concert-a-whole-new-show/",
       "tags": []
     },
     {
@@ -4612,6 +4491,17 @@
       "tags": []
     },
     {
+      "title": "DER KLEINE DRACHE KOKOSNUSS - ...REIST UM DIE WELT",
+      "date": "09.Dez",
+      "startDate": "2026-12-09",
+      "endDate": "2026-12-09",
+      "location": "AMO Kulturhaus",
+      "description": null,
+      "image": "https://www.mvgm.de/assets/images/2/amo-kulturhaus-aus-erhoehter-aussenansicht-62703286.jpg",
+      "link": "https://www.mvgm.de/de/event/der-kleine-drache-kokosnuss-reist-um-die-welt/",
+      "tags": []
+    },
+    {
       "title": "GREENBEATS SYMBIOSIS TOUR 2029",
       "date": "17.Mär",
       "startDate": "2027-03-17",
@@ -4620,28 +4510,6 @@
       "description": null,
       "image": "https://www.mvgm.de/assets/images/a/greenbeats-Symbiosis-Artwork-16x9-Matthias-Rethmann-80994eed.jpg",
       "link": "https://www.mvgm.de/de/event/greenbeats-symbiosis-tour-2029/",
-      "tags": []
-    },
-    {
-      "title": "NICO STANK - DADDY",
-      "date": "13.Nov",
-      "startDate": "2027-11-13",
-      "endDate": "2027-11-13",
-      "location": "Stadthalle",
-      "description": null,
-      "image": "https://www.mvgm.de/assets/images/f/Nico-Stank-DADDY-quer-c-Elena-Zaucke-1ebcc22d.jpg",
-      "link": "https://www.mvgm.de/de/event/nico-stank-daddy/",
-      "tags": []
-    },
-    {
-      "title": "DISNEY IN CONCERT - A WHOLE NEW SHOW!",
-      "date": "26.Nov",
-      "startDate": "2027-11-26",
-      "endDate": "2027-11-26",
-      "location": "GETEC-Arena",
-      "description": null,
-      "image": "https://www.mvgm.de/assets/images/1/DiC27-AWNS-insta-post-1080x1350-bc373a7e.jpg",
-      "link": "https://www.mvgm.de/de/event/disney-in-concert-a-whole-new-show/",
       "tags": []
     },
     {
@@ -4810,6 +4678,17 @@
       "tags": []
     },
     {
+      "title": "DER KLEINE DRACHE KOKOSNUSS - ...REIST UM DIE WELT",
+      "date": "09.Dez",
+      "startDate": "2026-12-09",
+      "endDate": "2026-12-09",
+      "location": "AMO Kulturhaus",
+      "description": null,
+      "image": "https://www.mvgm.de/assets/images/2/amo-kulturhaus-aus-erhoehter-aussenansicht-62703286.jpg",
+      "link": "https://www.mvgm.de/de/event/der-kleine-drache-kokosnuss-reist-um-die-welt/",
+      "tags": []
+    },
+    {
       "title": "GREENBEATS SYMBIOSIS TOUR 2029",
       "date": "17.Mär",
       "startDate": "2027-03-17",
@@ -4818,28 +4697,6 @@
       "description": null,
       "image": "https://www.mvgm.de/assets/images/a/greenbeats-Symbiosis-Artwork-16x9-Matthias-Rethmann-80994eed.jpg",
       "link": "https://www.mvgm.de/de/event/greenbeats-symbiosis-tour-2029/",
-      "tags": []
-    },
-    {
-      "title": "NICO STANK - DADDY",
-      "date": "13.Nov",
-      "startDate": "2027-11-13",
-      "endDate": "2027-11-13",
-      "location": "Stadthalle",
-      "description": null,
-      "image": "https://www.mvgm.de/assets/images/f/Nico-Stank-DADDY-quer-c-Elena-Zaucke-1ebcc22d.jpg",
-      "link": "https://www.mvgm.de/de/event/nico-stank-daddy/",
-      "tags": []
-    },
-    {
-      "title": "DISNEY IN CONCERT - A WHOLE NEW SHOW!",
-      "date": "26.Nov",
-      "startDate": "2027-11-26",
-      "endDate": "2027-11-26",
-      "location": "GETEC-Arena",
-      "description": null,
-      "image": "https://www.mvgm.de/assets/images/1/DiC27-AWNS-insta-post-1080x1350-bc373a7e.jpg",
-      "link": "https://www.mvgm.de/de/event/disney-in-concert-a-whole-new-show/",
       "tags": []
     },
     {
@@ -5008,6 +4865,17 @@
       "tags": []
     },
     {
+      "title": "DER KLEINE DRACHE KOKOSNUSS - ...REIST UM DIE WELT",
+      "date": "09.Dez",
+      "startDate": "2026-12-09",
+      "endDate": "2026-12-09",
+      "location": "AMO Kulturhaus",
+      "description": null,
+      "image": "https://www.mvgm.de/assets/images/2/amo-kulturhaus-aus-erhoehter-aussenansicht-62703286.jpg",
+      "link": "https://www.mvgm.de/de/event/der-kleine-drache-kokosnuss-reist-um-die-welt/",
+      "tags": []
+    },
+    {
       "title": "GREENBEATS SYMBIOSIS TOUR 2029",
       "date": "17.Mär",
       "startDate": "2027-03-17",
@@ -5016,28 +4884,6 @@
       "description": null,
       "image": "https://www.mvgm.de/assets/images/a/greenbeats-Symbiosis-Artwork-16x9-Matthias-Rethmann-80994eed.jpg",
       "link": "https://www.mvgm.de/de/event/greenbeats-symbiosis-tour-2029/",
-      "tags": []
-    },
-    {
-      "title": "NICO STANK - DADDY",
-      "date": "13.Nov",
-      "startDate": "2027-11-13",
-      "endDate": "2027-11-13",
-      "location": "Stadthalle",
-      "description": null,
-      "image": "https://www.mvgm.de/assets/images/f/Nico-Stank-DADDY-quer-c-Elena-Zaucke-1ebcc22d.jpg",
-      "link": "https://www.mvgm.de/de/event/nico-stank-daddy/",
-      "tags": []
-    },
-    {
-      "title": "DISNEY IN CONCERT - A WHOLE NEW SHOW!",
-      "date": "26.Nov",
-      "startDate": "2027-11-26",
-      "endDate": "2027-11-26",
-      "location": "GETEC-Arena",
-      "description": null,
-      "image": "https://www.mvgm.de/assets/images/1/DiC27-AWNS-insta-post-1080x1350-bc373a7e.jpg",
-      "link": "https://www.mvgm.de/de/event/disney-in-concert-a-whole-new-show/",
       "tags": []
     },
     {
@@ -5206,6 +5052,17 @@
       "tags": []
     },
     {
+      "title": "DER KLEINE DRACHE KOKOSNUSS - ...REIST UM DIE WELT",
+      "date": "09.Dez",
+      "startDate": "2026-12-09",
+      "endDate": "2026-12-09",
+      "location": "AMO Kulturhaus",
+      "description": null,
+      "image": "https://www.mvgm.de/assets/images/2/amo-kulturhaus-aus-erhoehter-aussenansicht-62703286.jpg",
+      "link": "https://www.mvgm.de/de/event/der-kleine-drache-kokosnuss-reist-um-die-welt/",
+      "tags": []
+    },
+    {
       "title": "GREENBEATS SYMBIOSIS TOUR 2029",
       "date": "17.Mär",
       "startDate": "2027-03-17",
@@ -5214,28 +5071,6 @@
       "description": null,
       "image": "https://www.mvgm.de/assets/images/a/greenbeats-Symbiosis-Artwork-16x9-Matthias-Rethmann-80994eed.jpg",
       "link": "https://www.mvgm.de/de/event/greenbeats-symbiosis-tour-2029/",
-      "tags": []
-    },
-    {
-      "title": "NICO STANK - DADDY",
-      "date": "13.Nov",
-      "startDate": "2027-11-13",
-      "endDate": "2027-11-13",
-      "location": "Stadthalle",
-      "description": null,
-      "image": "https://www.mvgm.de/assets/images/f/Nico-Stank-DADDY-quer-c-Elena-Zaucke-1ebcc22d.jpg",
-      "link": "https://www.mvgm.de/de/event/nico-stank-daddy/",
-      "tags": []
-    },
-    {
-      "title": "DISNEY IN CONCERT - A WHOLE NEW SHOW!",
-      "date": "26.Nov",
-      "startDate": "2027-11-26",
-      "endDate": "2027-11-26",
-      "location": "GETEC-Arena",
-      "description": null,
-      "image": "https://www.mvgm.de/assets/images/1/DiC27-AWNS-insta-post-1080x1350-bc373a7e.jpg",
-      "link": "https://www.mvgm.de/de/event/disney-in-concert-a-whole-new-show/",
       "tags": []
     },
     {
@@ -5404,6 +5239,17 @@
       "tags": []
     },
     {
+      "title": "DER KLEINE DRACHE KOKOSNUSS - ...REIST UM DIE WELT",
+      "date": "09.Dez",
+      "startDate": "2026-12-09",
+      "endDate": "2026-12-09",
+      "location": "AMO Kulturhaus",
+      "description": null,
+      "image": "https://www.mvgm.de/assets/images/2/amo-kulturhaus-aus-erhoehter-aussenansicht-62703286.jpg",
+      "link": "https://www.mvgm.de/de/event/der-kleine-drache-kokosnuss-reist-um-die-welt/",
+      "tags": []
+    },
+    {
       "title": "GREENBEATS SYMBIOSIS TOUR 2029",
       "date": "17.Mär",
       "startDate": "2027-03-17",
@@ -5412,28 +5258,6 @@
       "description": null,
       "image": "https://www.mvgm.de/assets/images/a/greenbeats-Symbiosis-Artwork-16x9-Matthias-Rethmann-80994eed.jpg",
       "link": "https://www.mvgm.de/de/event/greenbeats-symbiosis-tour-2029/",
-      "tags": []
-    },
-    {
-      "title": "NICO STANK - DADDY",
-      "date": "13.Nov",
-      "startDate": "2027-11-13",
-      "endDate": "2027-11-13",
-      "location": "Stadthalle",
-      "description": null,
-      "image": "https://www.mvgm.de/assets/images/f/Nico-Stank-DADDY-quer-c-Elena-Zaucke-1ebcc22d.jpg",
-      "link": "https://www.mvgm.de/de/event/nico-stank-daddy/",
-      "tags": []
-    },
-    {
-      "title": "DISNEY IN CONCERT - A WHOLE NEW SHOW!",
-      "date": "26.Nov",
-      "startDate": "2027-11-26",
-      "endDate": "2027-11-26",
-      "location": "GETEC-Arena",
-      "description": null,
-      "image": "https://www.mvgm.de/assets/images/1/DiC27-AWNS-insta-post-1080x1350-bc373a7e.jpg",
-      "link": "https://www.mvgm.de/de/event/disney-in-concert-a-whole-new-show/",
       "tags": []
     },
     {
@@ -5599,6 +5423,17 @@
       "description": null,
       "image": "https://www.mvgm.de/assets/images/4/Pressefoto-JOHANN-KoeNIG-Heute-ein-Koenig-3-c-Marcus-Mueller-Saran-6087e517.jpg",
       "link": "https://www.mvgm.de/de/event/johann-koenig-heute-ein-koenig-2028/",
+      "tags": []
+    },
+    {
+      "title": "DER KLEINE DRACHE KOKOSNUSS - ...REIST UM DIE WELT",
+      "date": "09.Dez",
+      "startDate": "2026-12-09",
+      "endDate": "2026-12-09",
+      "location": "AMO Kulturhaus",
+      "description": null,
+      "image": "https://www.mvgm.de/assets/images/2/amo-kulturhaus-aus-erhoehter-aussenansicht-62703286.jpg",
+      "link": "https://www.mvgm.de/de/event/der-kleine-drache-kokosnuss-reist-um-die-welt/",
       "tags": []
     },
     {
