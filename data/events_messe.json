@@ -1,6 +1,6 @@
 {
   "source": "Leipziger Messe (API direkt via Playwright)",
-  "scraped_at": "2026-12-12T12:40:03.753Z",
+  "scraped_at": "2026-12-13T10:29:14.100Z",
   "events": [
     {
       "title": "Jahresabschluss-Konzert der Musikschule Fröhlich",
@@ -1220,19 +1220,6 @@
       ]
     },
     {
-      "title": "Sächsischer Krankenhaustag 2026",
-      "startDate": "2026-09-16",
-      "endDate": "2026-09-16",
-      "date": "2026-09-16 – 2026-09-16",
-      "location": "KONGRESSHALLE am Zoo Leipzig",
-      "description": null,
-      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-khl/master-khl-2025/master-kgs.jpg",
-      "link": "https://events.khg-sachsen.de/event-details?event_id=1051",
-      "tags": [
-        "Gastveranstaltung"
-      ]
-    },
-    {
       "title": "KGSt-FORUM 2026 ",
       "startDate": "2026-09-16",
       "endDate": "2026-09-18",
@@ -1241,6 +1228,19 @@
       "description": "Das KGSt-FORUM 2026 richtet sich an Fach- und Führungskräfte aus Verwaltung, Kommunen, Wissenschaft und Wirtschaft. Es werden über 4500 Teilnehmende aus 800 Kommunen erwartet, die sich in etwa 120 Fach- und Rahmenveranstaltungen zu Themen des kommunalen Managements austauschen. ",
       "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-ccl/master-ccl-2026/master-kgst.jpg",
       "link": "http://www.kgst-forum.de",
+      "tags": [
+        "Gastveranstaltung"
+      ]
+    },
+    {
+      "title": "Sächsischer Krankenhaustag 2026",
+      "startDate": "2026-09-16",
+      "endDate": "2026-09-16",
+      "date": "2026-09-16 – 2026-09-16",
+      "location": "KONGRESSHALLE am Zoo Leipzig",
+      "description": null,
+      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-khl/master-khl-2025/master-kgs.jpg",
+      "link": "https://events.khg-sachsen.de/event-details?event_id=1051",
       "tags": [
         "Gastveranstaltung"
       ]
@@ -2870,6 +2870,19 @@
       ]
     },
     {
+      "title": "DIAM & DDM West",
+      "startDate": "2027-11-17",
+      "endDate": "2027-11-18",
+      "date": "2027-11-17 – 2027-11-18",
+      "location": "Bochum",
+      "description": "Die DIAM & DDM ist der größte nationale Branchentreff für Industriearmaturen und Dichtungstechnik – ein exklusives Forum, das sich als feste Größe im Messekalender etabliert hat. Hier treffen sich Profis, um Innovationen zu präsentieren, wertvolle Kontakte zu knüpfen und in einem starken Netzwerk zusammenzuarbeiten. Ein vielfältiges Rahmen-, Workshop- und Vortragsprogramm sorgt für direkten Austausch und echte Mehrwerte. ",
+      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lm/master-diam.jpg",
+      "link": "https://www.diam-ddm.de/bochum.html",
+      "tags": [
+        "Nur für Fachbesucher"
+      ]
+    },
+    {
       "title": "COSMOPROF Asia",
       "startDate": "2027-11-17",
       "endDate": "2027-11-19",
@@ -2880,19 +2893,6 @@
       "link": "mailto:g.weickert@LM-international.com",
       "tags": [
         "Auslandsmesse – LMI",
-        "Nur für Fachbesucher"
-      ]
-    },
-    {
-      "title": "DIAM & DDM West",
-      "startDate": "2027-11-17",
-      "endDate": "2027-11-18",
-      "date": "2027-11-17 – 2027-11-18",
-      "location": "Bochum",
-      "description": "Die DIAM & DDM ist der größte nationale Branchentreff für Industriearmaturen und Dichtungstechnik – ein exklusives Forum, das sich als feste Größe im Messekalender etabliert hat. Hier treffen sich Profis, um Innovationen zu präsentieren, wertvolle Kontakte zu knüpfen und in einem starken Netzwerk zusammenzuarbeiten. Ein vielfältiges Rahmen-, Workshop- und Vortragsprogramm sorgt für direkten Austausch und echte Mehrwerte. ",
-      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lm/master-diam.jpg",
-      "link": "https://www.diam-ddm.de/bochum.html",
-      "tags": [
         "Nur für Fachbesucher"
       ]
     },
