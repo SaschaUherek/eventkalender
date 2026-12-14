@@ -1,6 +1,6 @@
 {
   "source": "Leipziger Messe (API direkt via Playwright)",
-  "scraped_at": "2026-12-13T10:29:14.100Z",
+  "scraped_at": "2026-12-14T11:13:10.808Z",
   "events": [
     {
       "title": "Jahresabschluss-Konzert der Musikschule Fröhlich",
@@ -925,20 +925,6 @@
       ]
     },
     {
-      "title": "Messekongress Kundenmanagement in Versicherungen",
-      "startDate": "2026-06-16",
-      "endDate": "2026-06-17",
-      "date": "2026-06-16 – 2026-06-17",
-      "location": "CCL",
-      "description": "Der Messekongress Kundenmanagement in Versicherungen bringt die innovativsten Ideen und Lösungen zusammen und garantiert an zwei Tagen einen strukturierten Austausch und maximalen Wissenstransfer zu allen Aspekten des ganzheitlichen Kundenmanagements. Die Messe ist die ideale Plattform, um sich über Marktentwicklungen und Trends im Kundenmanagement der Assekuranz zu informieren, eigene Innovationen zu präsentieren, das Netzwerk zu erweitern und bestehende Kontakte zu pflegen. ",
-      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-ccl/master-ccl-2026/master-mk-versicherungen.jpg",
-      "link": "https://www.versicherungsforen.net/mk-kunde",
-      "tags": [
-        "Gastveranstaltung",
-        "Nur für Fachbesucher"
-      ]
-    },
-    {
       "title": "FISPAL",
       "startDate": "2026-06-16",
       "endDate": "2026-06-19",
@@ -949,6 +935,20 @@
       "link": "mailto:o.seifert@LM-international.com",
       "tags": [
         "Auslandsmesse – LMI",
+        "Nur für Fachbesucher"
+      ]
+    },
+    {
+      "title": "Messekongress Kundenmanagement in Versicherungen",
+      "startDate": "2026-06-16",
+      "endDate": "2026-06-17",
+      "date": "2026-06-16 – 2026-06-17",
+      "location": "CCL",
+      "description": "Der Messekongress Kundenmanagement in Versicherungen bringt die innovativsten Ideen und Lösungen zusammen und garantiert an zwei Tagen einen strukturierten Austausch und maximalen Wissenstransfer zu allen Aspekten des ganzheitlichen Kundenmanagements. Die Messe ist die ideale Plattform, um sich über Marktentwicklungen und Trends im Kundenmanagement der Assekuranz zu informieren, eigene Innovationen zu präsentieren, das Netzwerk zu erweitern und bestehende Kontakte zu pflegen. ",
+      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-ccl/master-ccl-2026/master-mk-versicherungen.jpg",
+      "link": "https://www.versicherungsforen.net/mk-kunde",
+      "tags": [
+        "Gastveranstaltung",
         "Nur für Fachbesucher"
       ]
     },
@@ -1435,6 +1435,19 @@
       ]
     },
     {
+      "title": "Händlerbund SellerDay",
+      "startDate": "2026-10-29",
+      "endDate": "2026-10-29",
+      "date": "2026-10-29 – 2026-10-29",
+      "location": "CCL",
+      "description": "Der Händlerbund SellerDay bringt die E-Commerce-Branche an einem Ort zusammen, für alle, die ihr Onlinegeschäft nach vorne bringen wollen. Egal, ob du gerade deinen Shop startest, bereits skalierst, international expandierst oder dich auf den nächsten großen Schritt vorbereitest. Hier bekommst du Impulse, die dich wirklich weiterbringen. ",
+      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-ccl/master-ccl-2026/master-haendlerbund.jpg",
+      "link": "https://www.haendlerbund.de/de/news/termine/haendlerbund-sellerday",
+      "tags": [
+        "Gastveranstaltung"
+      ]
+    },
+    {
       "title": "gamescom asia",
       "startDate": "2026-10-29",
       "endDate": "2026-11-01",
@@ -1446,19 +1459,6 @@
       "tags": [
         "Auslandsmesse – LMI",
         "Nur für Fachbesucher"
-      ]
-    },
-    {
-      "title": "Händlerbund SellerDay",
-      "startDate": "2026-10-29",
-      "endDate": "2026-10-29",
-      "date": "2026-10-29 – 2026-10-29",
-      "location": "CCL",
-      "description": "Der Händlerbund SellerDay bringt die E-Commerce-Branche an einem Ort zusammen, für alle, die ihr Onlinegeschäft nach vorne bringen wollen. Egal, ob du gerade deinen Shop startest, bereits skalierst, international expandierst oder dich auf den nächsten großen Schritt vorbereitest. Hier bekommst du Impulse, die dich wirklich weiterbringen. ",
-      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-ccl/master-ccl-2026/master-haendlerbund.jpg",
-      "link": "https://www.haendlerbund.de/de/news/termine/haendlerbund-sellerday",
-      "tags": [
-        "Gastveranstaltung"
       ]
     },
     {
@@ -1888,6 +1888,19 @@
       ]
     },
     {
+      "title": "Motorräder Leipzig",
+      "startDate": "2027-02-06",
+      "endDate": "2027-02-08",
+      "date": "2027-02-06 – 2027-02-08",
+      "location": "Leipziger Messe",
+      "description": "MOTORRAD PUR ERLEBEN - Die Motorrad Messe in Mitteldeutschland. Der Treffpunkt für Motorradleidenschaft. Internationale Marken präsentieren ihre neuesten Modelle, innovative Technik, angesagte Bekleidung, hochwertiges Zubehör und attraktive Reiseangebote. Ausprobieren, Probesitzen, spektakuläre Shows genießen - auf der MOTORRÄDER LEIPZIG wird die Faszination Motorrad erlebbar.",
+      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lm-gast/master-lm-gast-2027/master-motorraeder.jpg",
+      "link": "https://www.motorraeder-leipzig.de/?_gl=1%2Azh3i3v%2A_gcl_au%2AMTMxNjQ5Nzk1OS4xNzg0NTU0NDM2%2A_ga%2AMTI3NjI1ODY2My4xNzc0OTM5ODgy%2A_ga_4TD46L112L%2AczE3ODY0MzUxODgkbzEyJGcxJHQxNzg2NDM1MjI3JGoyMSRsMCRoMA..",
+      "tags": [
+        "Gastveranstaltung"
+      ]
+    },
+    {
       "title": "HAUS-GARTEN-FREIZEIT",
       "startDate": "2027-02-06",
       "endDate": "2027-02-14",
@@ -1908,19 +1921,6 @@
       "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lm/master-handwerk-live.jpg",
       "link": "https://www.handwerksmesse-leipzig.de",
       "tags": []
-    },
-    {
-      "title": "Motorräder Leipzig",
-      "startDate": "2027-02-06",
-      "endDate": "2027-02-08",
-      "date": "2027-02-06 – 2027-02-08",
-      "location": "Leipziger Messe",
-      "description": "MOTORRAD PUR ERLEBEN - Die Motorrad Messe in Mitteldeutschland. Der Treffpunkt für Motorradleidenschaft. Internationale Marken präsentieren ihre neuesten Modelle, innovative Technik, angesagte Bekleidung, hochwertiges Zubehör und attraktive Reiseangebote. Ausprobieren, Probesitzen, spektakuläre Shows genießen - auf der MOTORRÄDER LEIPZIG wird die Faszination Motorrad erlebbar.",
-      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lm-gast/master-lm-gast-2027/master-motorraeder.jpg",
-      "link": "https://www.motorraeder-leipzig.de/?_gl=1%2Azh3i3v%2A_gcl_au%2AMTMxNjQ5Nzk1OS4xNzg0NTU0NDM2%2A_ga%2AMTI3NjI1ODY2My4xNzc0OTM5ODgy%2A_ga_4TD46L112L%2AczE3ODY0MzUxODgkbzEyJGcxJHQxNzg2NDM1MjI3JGoyMSRsMCRoMA..",
-      "tags": [
-        "Gastveranstaltung"
-      ]
     },
     {
       "title": "Velo Vibes Leipzig",
@@ -1988,6 +1988,20 @@
       ]
     },
     {
+      "title": "JEC World",
+      "startDate": "2027-03-02",
+      "endDate": "2027-03-04",
+      "date": "2027-03-02 – 2027-03-04",
+      "location": "Paris, Frankreich",
+      "description": "Landesbeteiligungen NRW und Bayern",
+      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lmi/master-lmi-2022/master-jec.jpg",
+      "link": "https://www.lm-international.com/lb_jec_2027",
+      "tags": [
+        "Auslandsmesse – LMI",
+        "Nur für Fachbesucher"
+      ]
+    },
+    {
       "title": "Z",
       "startDate": "2027-03-02",
       "endDate": "2027-03-05",
@@ -2008,20 +2022,6 @@
       "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lm/master-intec.jpg",
       "link": "https://www.messe-intec.de",
       "tags": []
-    },
-    {
-      "title": "JEC World",
-      "startDate": "2027-03-02",
-      "endDate": "2027-03-04",
-      "date": "2027-03-02 – 2027-03-04",
-      "location": "Paris, Frankreich",
-      "description": "Landesbeteiligungen NRW und Bayern",
-      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lmi/master-lmi-2022/master-jec.jpg",
-      "link": "https://www.lm-international.com/lb_jec_2027",
-      "tags": [
-        "Auslandsmesse – LMI",
-        "Nur für Fachbesucher"
-      ]
     },
     {
       "title": "You can! ",
@@ -2079,6 +2079,20 @@
       ]
     },
     {
+      "title": "Cosmoprof Bologna",
+      "startDate": "2027-03-18",
+      "endDate": "2027-03-20",
+      "date": "2027-03-18 – 2027-03-20",
+      "location": "Bologna, Italien",
+      "description": null,
+      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lmi/master-lmi-2027/master-cosmoprof-bologna.jpg",
+      "link": "mailto:g.weickert@LM-international.com",
+      "tags": [
+        "Auslandsmesse – LMI",
+        "Nur für Fachbesucher"
+      ]
+    },
+    {
       "title": "Leipziger Buchmesse / Lesefestival Leipzig liest",
       "startDate": "2027-03-18",
       "endDate": "2027-03-21",
@@ -2099,20 +2113,6 @@
       "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lm/master-mcc.jpg",
       "link": "https://www.manga-comic-con.de",
       "tags": []
-    },
-    {
-      "title": "Cosmoprof Bologna",
-      "startDate": "2027-03-18",
-      "endDate": "2027-03-20",
-      "date": "2027-03-18 – 2027-03-20",
-      "location": "Bologna, Italien",
-      "description": null,
-      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lmi/master-lmi-2027/master-cosmoprof-bologna.jpg",
-      "link": "mailto:g.weickert@LM-international.com",
-      "tags": [
-        "Auslandsmesse – LMI",
-        "Nur für Fachbesucher"
-      ]
     },
     {
       "title": "ISPO 21. Weltkongress",
@@ -2142,6 +2142,20 @@
       ]
     },
     {
+      "title": "APLF+",
+      "startDate": "2027-03-31",
+      "endDate": "2027-04-02",
+      "date": "2027-03-31 – 2027-04-02",
+      "location": "Hongkong, VR China",
+      "description": null,
+      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lmi/master-made-in-germany.png",
+      "link": "mailto:g.weickert@LM-international.com",
+      "tags": [
+        "Auslandsmesse – LMI",
+        "Nur für Fachbesucher"
+      ]
+    },
+    {
       "title": "Kazakhstan Machinery Fair",
       "startDate": "2027-03-31",
       "endDate": "2027-04-02",
@@ -2156,14 +2170,14 @@
       ]
     },
     {
-      "title": "APLF+",
-      "startDate": "2027-03-31",
-      "endDate": "2027-04-02",
-      "date": "2027-03-31 – 2027-04-02",
-      "location": "Hongkong, VR China",
+      "title": "Passenger Terminal EXPO",
+      "startDate": "2027-04-06",
+      "endDate": "2027-04-08",
+      "date": "2027-04-06 – 2027-04-08",
+      "location": "Amsterdam, Niederlande",
       "description": null,
-      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lmi/master-made-in-germany.png",
-      "link": "mailto:g.weickert@LM-international.com",
+      "image": null,
+      "link": "mailto:i.weidemann@LM-international.com",
       "tags": [
         "Auslandsmesse – LMI",
         "Nur für Fachbesucher"
@@ -2180,20 +2194,6 @@
       "link": "https://deutscher-kitaleitungskongress.de/leipzig/",
       "tags": [
         "Gastveranstaltung",
-        "Nur für Fachbesucher"
-      ]
-    },
-    {
-      "title": "Passenger Terminal EXPO",
-      "startDate": "2027-04-06",
-      "endDate": "2027-04-08",
-      "date": "2027-04-06 – 2027-04-08",
-      "location": "Amsterdam, Niederlande",
-      "description": null,
-      "image": null,
-      "link": "mailto:i.weidemann@LM-international.com",
-      "tags": [
-        "Auslandsmesse – LMI",
         "Nur für Fachbesucher"
       ]
     },
@@ -2843,6 +2843,19 @@
       ]
     },
     {
+      "title": "protekt 2027",
+      "startDate": "2027-11-10",
+      "endDate": "2027-11-11",
+      "date": "2027-11-10 – 2027-11-11",
+      "location": "KONGRESSHALLE am Zoo Leipzig",
+      "description": "Die protekt ist der führende Kongress für den Schutz kritischer Infrastrukturen. Sie bringt Betreiber kritischer Infrastrukturen, kritische Einrichtungen sowie wichtige und besonders wichtige Unternehmen zusammen, um sich über aktuelle Gefahrenlagen und Herausforderungen beim Schutz kritischer Infrastrukturen auszutauschen und zu informieren.",
+      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lm/master-prt-leitkongress.jpg",
+      "link": "http://www.protekt.de",
+      "tags": [
+        "Nur für Fachbesucher"
+      ]
+    },
+    {
       "title": "ISS GUT!",
       "startDate": "2027-11-14",
       "endDate": "2027-11-16",
@@ -2870,6 +2883,19 @@
       ]
     },
     {
+      "title": "Touristik & Caravaning (TC) Leipzig",
+      "startDate": "2027-11-17",
+      "endDate": "2027-11-21",
+      "date": "2027-11-17 – 2027-11-21",
+      "location": "Leipziger Messe",
+      "description": "Erlebe auf der TC Leipzig die Faszination des mobilen Reisens und entdecke die vielfältigen Urlaubsformen - von Mitteldeutschland bis in ferne Länder. Lass dich von innovativen Caravaning-Lösungen, abwechslungsreicher Kulinarik, spannenden Outdoorangeboten sowie inspirierenden Reiseideen begeistern. Erfahre praktische Tipps für unterwegs und genieße das breite Angebot - von abenteuerlichen Touren auf vier Rädern über entspannte Campingplätze bis hin zu außergewöhnlichen Reisezielen.",
+      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lm-gast/master-lm-gast-2027/master-touristik-caravaning.jpg",
+      "link": "https://www.messe-stuttgart.de/tc/",
+      "tags": [
+        "Gastveranstaltung"
+      ]
+    },
+    {
       "title": "DIAM & DDM West",
       "startDate": "2027-11-17",
       "endDate": "2027-11-18",
@@ -2894,19 +2920,6 @@
       "tags": [
         "Auslandsmesse – LMI",
         "Nur für Fachbesucher"
-      ]
-    },
-    {
-      "title": "Touristik & Caravaning (TC) Leipzig",
-      "startDate": "2027-11-17",
-      "endDate": "2027-11-21",
-      "date": "2027-11-17 – 2027-11-21",
-      "location": "Leipziger Messe",
-      "description": "Erlebe auf der TC Leipzig die Faszination des mobilen Reisens und entdecke die vielfältigen Urlaubsformen - von Mitteldeutschland bis in ferne Länder. Lass dich von innovativen Caravaning-Lösungen, abwechslungsreicher Kulinarik, spannenden Outdoorangeboten sowie inspirierenden Reiseideen begeistern. Erfahre praktische Tipps für unterwegs und genieße das breite Angebot - von abenteuerlichen Touren auf vier Rädern über entspannte Campingplätze bis hin zu außergewöhnlichen Reisezielen.",
-      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lm-gast/master-lm-gast-2027/master-touristik-caravaning.jpg",
-      "link": "https://www.messe-stuttgart.de/tc/",
-      "tags": [
-        "Gastveranstaltung"
       ]
     },
     {
