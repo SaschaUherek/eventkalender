@@ -1,6 +1,6 @@
 {
   "source": "Quarterback Immobilien Arena Leipzig",
-  "scraped_at": "2026-12-14T11:14:34.624Z",
+  "scraped_at": "2026-12-15T17:16:53.122Z",
   "events": [
     {
       "title": "Bonez MC & RAF Camora",
@@ -20,7 +20,7 @@
       "endDate": "2026-12-19",
       "location": "Quarterback Immobilien Arena Leipzig",
       "description": null,
-      "image": "/fileadmin/_processed_/files_user/0/d/csm_Logo_bearbeitet_f50e7a82f0.jpg",
+      "image": "/fileadmin/_processed_/files_user/5/9/csm_VfL_Potsdam_4zu3_26-27_f434a07e4f.png",
       "link": "https://www.quarterback-immobilien-arena.de/events-tickets/eventdetail/event/sc-dhfk-1-vfl-potsdam/1076",
       "tags": []
     },
@@ -429,6 +429,17 @@
       "description": null,
       "image": "/fileadmin/_processed_/files_user/f/c/csm_Anzeige_BEAT_IT45_x_45_mm_21ef922329.jpg",
       "link": "https://www.quarterback-immobilien-arena.de/events-tickets/eventdetail/event/beat-it/1047",
+      "tags": []
+    },
+    {
+      "title": "Syntainics MBC vs. FC Bayern München",
+      "date": "Montag, 29.03.2027",
+      "startDate": "2027-03-29",
+      "endDate": "2027-03-29",
+      "location": "Quarterback Immobilien Arena Leipzig",
+      "description": null,
+      "image": "/fileadmin/_processed_/files_user/b/c/csm_20190506_MBC_Syntainics_Logos_RGB_BLUE_2142bbc8a9.png",
+      "link": "https://www.quarterback-immobilien-arena.de/events-tickets/eventdetail/event/syntainics-mbc-vs-fc-bayern-muenchen/1130",
       "tags": []
     },
     {
