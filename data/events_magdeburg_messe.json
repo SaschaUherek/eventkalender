@@ -1,12 +1,12 @@
 {
   "source": "Messe Magdeburg (mvgm.de)",
-  "scraped_at": "2026-12-14T11:15:01.909Z",
+  "scraped_at": "2026-12-15T17:17:27.219Z",
   "events": [
     {
       "title": "LUMAGICA MAGDEBURG 2026/2027",
-      "date": "14.Dez",
-      "startDate": "2026-12-14",
-      "endDate": "2026-12-14",
+      "date": "15.Dez",
+      "startDate": "2026-12-15",
+      "endDate": "2026-12-15",
       "location": "Elbauenpark",
       "description": null,
       "image": "https://www.mvgm.de/assets/images/0/1920x1080-fc95bb59.jpg",
@@ -15,35 +15,13 @@
     },
     {
       "title": "GIGANTISCHE DINOSAURIER WINTERWELTEN MAGDEBURG - URZEITABENTEUER AUF DEM GROSSEN CRACAUER ANGER",
-      "date": "14.Dez",
-      "startDate": "2026-12-14",
-      "endDate": "2026-12-14",
+      "date": "15.Dez",
+      "startDate": "2026-12-15",
+      "endDate": "2026-12-15",
       "location": "Elbauenpark",
       "description": null,
       "image": "https://www.mvgm.de/assets/images/e/Slider-1920-x-1080-72dpi-Winter-59bcc79a.jpg",
       "link": "https://www.mvgm.de/de/event/gigantische-dinosaurier-winterwelten-magdeburg-urzeitabenteuer-auf-dem-grossen-cracauer-anger/",
-      "tags": []
-    },
-    {
-      "title": "WEIHNACHTEN IN DEN BERGEN",
-      "date": "14.Dez",
-      "startDate": "2026-12-14",
-      "endDate": "2026-12-14",
-      "location": "AMO Kulturhaus",
-      "description": null,
-      "image": "https://www.mvgm.de/assets/images/c/WidB-Standard-1920x1080px-322646fa.jpg",
-      "link": "https://www.mvgm.de/de/event/weihnachten-in-den-bergen/",
-      "tags": []
-    },
-    {
-      "title": "WEIHNACHTLICHES BENEFIZKONZERT FÜR UNICEF 2026",
-      "date": "14.Dez",
-      "startDate": "2026-12-14",
-      "endDate": "2026-12-14",
-      "location": "Johanniskirche",
-      "description": null,
-      "image": "https://www.mvgm.de/assets/images/3/Weihnachtsmarkt-MD-2016-Johanniskirche_003_Foto_Andreas_Lander-5ccd58f4.jpg",
-      "link": "https://www.mvgm.de/de/event/benefizkonzert-des-grossen-blaeserensemble-und-zupforchesters-2026/",
       "tags": []
     },
     {
@@ -1070,14 +1048,25 @@
       "tags": []
     },
     {
-      "title": "LANDES-BAU-AUSSTELLUNG 2027",
+      "title": "LANDES-BAU-AUSSTELLUNG | 05.03.2027",
       "date": "05.Mär",
       "startDate": "2027-03-05",
       "endDate": "2027-03-05",
       "location": "Messe Magdeburg",
       "description": null,
       "image": "https://www.mvgm.de/assets/images/1/MVGM-Messe_004_Foto_Andreas_Lander-f087eba3.jpg",
-      "link": "https://www.mvgm.de/de/event/landes-bau-ausstellung-2027/",
+      "link": "https://www.mvgm.de/de/event/landes-bau-ausstellung-05-03-2027/",
+      "tags": []
+    },
+    {
+      "title": "LANDES-BAU-AUSSTELLUNG | 06.03.2027",
+      "date": "06.Mär",
+      "startDate": "2027-03-06",
+      "endDate": "2027-03-06",
+      "location": "Messe Magdeburg",
+      "description": null,
+      "image": "https://www.mvgm.de/assets/images/1/MVGM-Messe_004_Foto_Andreas_Lander-f087eba3.jpg",
+      "link": "https://www.mvgm.de/de/event/landes-bau-ausstellung-06-03-2027/",
       "tags": []
     },
     {
@@ -1100,6 +1089,17 @@
       "description": null,
       "image": "https://www.mvgm.de/assets/images/0/Night-of-Freestyle-2027-92101d49.jpg",
       "link": "https://www.mvgm.de/de/event/night-of-freestyle-06-03-19-uhr-kopie/",
+      "tags": []
+    },
+    {
+      "title": "LANDES-BAU-AUSSTELLUNG | 07.03.2027",
+      "date": "07.Mär",
+      "startDate": "2027-03-07",
+      "endDate": "2027-03-07",
+      "location": "Messe Magdeburg",
+      "description": null,
+      "image": "https://www.mvgm.de/assets/images/1/MVGM-Messe_004_Foto_Andreas_Lander-f087eba3.jpg",
+      "link": "https://www.mvgm.de/de/event/landes-bau-ausstellung-07-03-2027/",
       "tags": []
     },
     {
