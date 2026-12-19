@@ -1,6 +1,6 @@
 {
   "source": "Leipziger Messe (API direkt via Playwright)",
-  "scraped_at": "2026-12-18T02:55:13.715Z",
+  "scraped_at": "2026-12-19T02:51:26.774Z",
   "events": [
     {
       "title": "Jahresabschluss-Konzert der Musikschule Fröhlich",
@@ -2409,6 +2409,20 @@
       "link": "https://www.futuresax.de/eban-congress/",
       "tags": [
         "Gastveranstaltung"
+      ]
+    },
+    {
+      "title": "AT Expo Africa",
+      "startDate": "2027-06-03",
+      "endDate": "2027-06-05",
+      "date": "2027-06-03 – 2027-06-05",
+      "location": "Dakar, Senegal",
+      "description": null,
+      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lmi/master-lmi-2027/master-at-expo-africa.jpg",
+      "link": "https://atexpoafrica.com/",
+      "tags": [
+        "Auslandsmesse – LMI",
+        "Nur für Fachbesucher"
       ]
     },
     {
