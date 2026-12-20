@@ -1,51 +1,7 @@
 {
   "source": "Messe Magdeburg (mvgm.de)",
-  "scraped_at": "2026-12-19T02:52:51.830Z",
+  "scraped_at": "2026-12-20T02:35:56.616Z",
   "events": [
-    {
-      "title": "FACKELNACHT & KINDERDISCO - DINOSAURIER WINTERWELTEN | 19.12.",
-      "date": "19.Dez",
-      "startDate": "2026-12-19",
-      "endDate": "2026-12-19",
-      "location": "Elbauenpark",
-      "description": null,
-      "image": "/assets/images/w/Bild-Dinowiese-vxb858bdzdff40z.jpeg",
-      "link": "https://www.mvgm.de/de/event/fackelnacht-kinderdisco-dinosaurier-winterwelten-19-12/",
-      "tags": []
-    },
-    {
-      "title": "DER TRAUMZAUBERBAUM - HERR KELLERSTAUB RETTET WEIHNACHTEN | 16 UHR",
-      "date": "19.Dez",
-      "startDate": "2026-12-19",
-      "endDate": "2026-12-19",
-      "location": "AMO Kulturhaus",
-      "description": null,
-      "image": "/assets/images/h/Traumzauberbaum-2025-sr5nacd4yfwasj9.jpg",
-      "link": "https://www.mvgm.de/de/event/der-traumzauberbaum-herr-kellerstaub-rettet-weihnachten-16-uhr/",
-      "tags": []
-    },
-    {
-      "title": "UNSERE ZAUBERSHOW BY TWOMAGIC - TOUR 2026 | 19 UHR",
-      "date": "19.Dez",
-      "startDate": "2026-12-19",
-      "endDate": "2026-12-19",
-      "location": "AMO Kulturhaus",
-      "description": null,
-      "image": "/assets/images/g/AMO_Kulturhaus_Band_Revival_Foto_Andreas_Lander_11112022_%C2%A9MVGM_GMBH_001-p363fegphk1tmyb.jpg",
-      "link": "https://www.mvgm.de/de/event/unsere-zaubershow-by-twomagic-tour-2026-19-uhr/",
-      "tags": []
-    },
-    {
-      "title": "DER MESSE RAVE - MAGDEBURG 2026",
-      "date": "19.Dez",
-      "startDate": "2026-12-19",
-      "endDate": "2026-12-19",
-      "location": "Messe Magdeburg",
-      "description": null,
-      "image": "/assets/images/f/MVGM-Messe-018-Foto-Andreas-Lander-10rsv6s64bcq9x1.jpg",
-      "link": "https://www.mvgm.de/de/event/der-messe-rave-magdeburg-2026/",
-      "tags": []
-    },
     {
       "title": "BALLET OF LIGHTS: DORNRÖSCHEN IN EINER FUNKELNDEN SHOW | 20.09.2026 15:30 UHR",
       "date": "20.Dez",
