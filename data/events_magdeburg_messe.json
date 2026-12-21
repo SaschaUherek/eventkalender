@@ -1,40 +1,7 @@
 {
   "source": "Messe Magdeburg (mvgm.de)",
-  "scraped_at": "2026-12-20T02:35:56.616Z",
+  "scraped_at": "2026-12-21T02:53:39.635Z",
   "events": [
-    {
-      "title": "BALLET OF LIGHTS: DORNRÖSCHEN IN EINER FUNKELNDEN SHOW | 20.09.2026 15:30 UHR",
-      "date": "20.Dez",
-      "startDate": "2026-12-20",
-      "endDate": "2026-12-20",
-      "location": "AMO Kulturhaus",
-      "description": null,
-      "image": "/assets/images/g/AMO_Kulturhaus_Band_Revival_Foto_Andreas_Lander_11112022_%C2%A9MVGM_GMBH_001-p363fegphk1tmyb.jpg",
-      "link": "https://www.mvgm.de/de/event/ballet-of-lights-dornroeschen-in-einer-funkelnden-show-20-09-2026-15-30-uhr/",
-      "tags": []
-    },
-    {
-      "title": "MAGDEBURG GEDENKT",
-      "date": "20.Dez",
-      "startDate": "2026-12-20",
-      "endDate": "2026-12-20",
-      "location": "Johanniskirche",
-      "description": null,
-      "image": "/assets/images/s/Weihnachtsmarkt-MD-2016-Johanniskirche_001_Foto_Andreas_Lander-mw31wkh1gsa6ag9.jpg",
-      "link": "https://www.mvgm.de/de/event/magdeburg-gedenkt/",
-      "tags": []
-    },
-    {
-      "title": "BALLET OF LIGHTS: DORNRÖSCHEN IN EINER FUNKELNDEN SHOW | 20.09.2026 18:00 UHR",
-      "date": "20.Dez",
-      "startDate": "2026-12-20",
-      "endDate": "2026-12-20",
-      "location": "AMO Kulturhaus",
-      "description": null,
-      "image": "/assets/images/g/AMO_Kulturhaus_Band_Revival_Foto_Andreas_Lander_11112022_%C2%A9MVGM_GMBH_001-p363fegphk1tmyb.jpg",
-      "link": "https://www.mvgm.de/de/event/ballet-of-lights-dornroeschen-in-einer-funkelnden-show-20-09-2026-18-00-uhr/",
-      "tags": []
-    },
     {
       "title": "CANDLELIGHT: WEIHNACHTSKLASSIKER 2026",
       "date": "27.Dez",
