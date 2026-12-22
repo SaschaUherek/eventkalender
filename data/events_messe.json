@@ -1,6 +1,6 @@
 {
   "source": "Leipziger Messe (API direkt via Playwright)",
-  "scraped_at": "2026-12-21T02:52:12.400Z",
+  "scraped_at": "2026-12-22T04:35:06.922Z",
   "events": [
     {
       "title": "Jahresabschluss-Konzert der Musikschule Fröhlich",
@@ -668,6 +668,20 @@
       ]
     },
     {
+      "title": "IDEM",
+      "startDate": "2026-04-17",
+      "endDate": "2026-04-19",
+      "date": "2026-04-17 – 2026-04-19",
+      "location": "Singapur",
+      "description": null,
+      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lmi/master-lmi-2026/master-idem.jpg",
+      "link": "mailto:s.kramer-scholz@LM-international.com",
+      "tags": [
+        "Auslandsmesse – LMI",
+        "Nur für Fachbesucher"
+      ]
+    },
+    {
       "title": "Forum Hebammenarbeit",
       "startDate": "2026-04-17",
       "endDate": "2026-04-18",
@@ -691,20 +705,6 @@
       "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lm/master-caggtus.jpg",
       "link": "https://www.caggtus.de",
       "tags": []
-    },
-    {
-      "title": "IDEM",
-      "startDate": "2026-04-17",
-      "endDate": "2026-04-19",
-      "date": "2026-04-17 – 2026-04-19",
-      "location": "Singapur",
-      "description": null,
-      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lmi/master-lmi-2026/master-idem.jpg",
-      "link": "mailto:s.kramer-scholz@LM-international.com",
-      "tags": [
-        "Auslandsmesse – LMI",
-        "Nur für Fachbesucher"
-      ]
     },
     {
       "title": "DBT2026",
@@ -953,19 +953,6 @@
       ]
     },
     {
-      "title": "therapie MÜNCHEN",
-      "startDate": "2026-06-19",
-      "endDate": "2026-06-20",
-      "date": "2026-06-19 – 2026-06-20",
-      "location": "München",
-      "description": "Die therapie MÜNCHEN ist eine Fachmesse mit Kongress für Therapie und medizinische Rehabilitation und richtet sich an Physio-, Ergo- und Sporttherapeuten sowie Masseure und medizinische Bademeister im süddeutschen Raum und ganz Österreich. ",
-      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lm/therapie-muenchen.jpg",
-      "link": "https://www.therapiemesse-muenchen.de",
-      "tags": [
-        "Nur für Fachbesucher"
-      ]
-    },
-    {
       "title": "Leipzig Dance Festival",
       "startDate": "2026-06-19",
       "endDate": "2026-06-21",
@@ -976,6 +963,19 @@
       "link": "https://www.leipzig-dancefestival.de",
       "tags": [
         "Gastveranstaltung"
+      ]
+    },
+    {
+      "title": "therapie MÜNCHEN",
+      "startDate": "2026-06-19",
+      "endDate": "2026-06-20",
+      "date": "2026-06-19 – 2026-06-20",
+      "location": "München",
+      "description": "Die therapie MÜNCHEN ist eine Fachmesse mit Kongress für Therapie und medizinische Rehabilitation und richtet sich an Physio-, Ergo- und Sporttherapeuten sowie Masseure und medizinische Bademeister im süddeutschen Raum und ganz Österreich. ",
+      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lm/therapie-muenchen.jpg",
+      "link": "https://www.therapiemesse-muenchen.de",
+      "tags": [
+        "Nur für Fachbesucher"
       ]
     },
     {
@@ -1151,6 +1151,19 @@
       ]
     },
     {
+      "title": "Deutscher Rheumatologiekongress 2026",
+      "startDate": "2026-09-09",
+      "endDate": "2026-09-12",
+      "date": "2026-09-09 – 2026-09-12",
+      "location": "CCL",
+      "description": null,
+      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-ccl/master-ccl-2026/master-rhk-2026.jpg",
+      "link": "https://www.rhkongress.de/",
+      "tags": [
+        "Gastveranstaltung"
+      ]
+    },
+    {
       "title": "36. Deutscher Hautkrebskongress",
       "startDate": "2026-09-09",
       "endDate": "2026-09-12",
@@ -1162,19 +1175,6 @@
       "tags": [
         "Gastveranstaltung",
         "Nur für Fachbesucher"
-      ]
-    },
-    {
-      "title": "Deutscher Rheumatologiekongress 2026",
-      "startDate": "2026-09-09",
-      "endDate": "2026-09-12",
-      "date": "2026-09-09 – 2026-09-12",
-      "location": "CCL",
-      "description": null,
-      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-ccl/master-ccl-2026/master-rhk-2026.jpg",
-      "link": "https://www.rhkongress.de/",
-      "tags": [
-        "Gastveranstaltung"
       ]
     },
     {
@@ -1339,20 +1339,6 @@
       ]
     },
     {
-      "title": "BIO Japan",
-      "startDate": "2026-10-07",
-      "endDate": "2026-10-09",
-      "date": "2026-10-07 – 2026-10-09",
-      "location": "Yokohama, Japan",
-      "description": null,
-      "image": null,
-      "link": "mailto:o.seifert@LM-international.com",
-      "tags": [
-        "Auslandsmesse – LMI",
-        "Nur für Fachbesucher"
-      ]
-    },
-    {
       "title": "2. TI-SUMMIT 2026",
       "startDate": "2026-10-07",
       "endDate": "2026-10-08",
@@ -1363,6 +1349,20 @@
       "link": "https://www.tisummit.de",
       "tags": [
         "Gastveranstaltung",
+        "Nur für Fachbesucher"
+      ]
+    },
+    {
+      "title": "BIO Japan",
+      "startDate": "2026-10-07",
+      "endDate": "2026-10-09",
+      "date": "2026-10-07 – 2026-10-09",
+      "location": "Yokohama, Japan",
+      "description": null,
+      "image": null,
+      "link": "mailto:o.seifert@LM-international.com",
+      "tags": [
+        "Auslandsmesse – LMI",
         "Nur für Fachbesucher"
       ]
     },
@@ -1874,17 +1874,6 @@
       ]
     },
     {
-      "title": "HAUS-GARTEN-FREIZEIT",
-      "startDate": "2027-02-06",
-      "endDate": "2027-02-14",
-      "date": "2027-02-06 – 2027-02-14",
-      "location": "Leipziger Messe",
-      "description": "HAUS-GARTEN-FREIZEIT bietet: Vielfalt sowie Erlebnis, Shopping, Inspiration für die ganze Familie. Vielfältige Erlebnisbereiche und Sonderschauen runden das Messeerlebnis ab. ",
-      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lm/master-haus-garten-freizeit.jpg",
-      "link": "https://www.haus-garten-freizeit.de",
-      "tags": []
-    },
-    {
       "title": "HANDWERK live",
       "startDate": "2027-02-06",
       "endDate": "2027-02-14",
@@ -1893,6 +1882,17 @@
       "description": "Eine umfassende Leistungsschau zeigt das Handwerk auf der HANDWERK live – in Zusammenarbeit mit allen ostdeutschen Handwerkskammern. Die Aussteller bieten Produkte, Dienstleistungen und Beratung unter anderem aus den Bereichen Bauen, Wohnen, Ernährung, Gesundheit und Mode. ",
       "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lm/master-handwerk-live.jpg",
       "link": "https://www.handwerksmesse-leipzig.de",
+      "tags": []
+    },
+    {
+      "title": "HAUS-GARTEN-FREIZEIT",
+      "startDate": "2027-02-06",
+      "endDate": "2027-02-14",
+      "date": "2027-02-06 – 2027-02-14",
+      "location": "Leipziger Messe",
+      "description": "HAUS-GARTEN-FREIZEIT bietet: Vielfalt sowie Erlebnis, Shopping, Inspiration für die ganze Familie. Vielfältige Erlebnisbereiche und Sonderschauen runden das Messeerlebnis ab. ",
+      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lm/master-haus-garten-freizeit.jpg",
+      "link": "https://www.haus-garten-freizeit.de",
       "tags": []
     },
     {
@@ -2128,20 +2128,6 @@
       ]
     },
     {
-      "title": "Kazakhstan Machinery Fair",
-      "startDate": "2027-03-31",
-      "endDate": "2027-04-02",
-      "date": "2027-03-31 – 2027-04-02",
-      "location": "Astana, Kasachstan",
-      "description": "Bei der Kazakhstan Machinery Fair handelt es sich um die wichtigste Veranstaltung im Bereich Maschinenbau und Metallverarbeitung in Kasachstan und Zentralasien. ",
-      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lmi/master-lmi-2024/master-kasachstan-machinery-fair.jpg",
-      "link": "https://www.lm-international.com/ev_kmf_2027",
-      "tags": [
-        "Auslandsmesse – LMI",
-        "Nur für Fachbesucher"
-      ]
-    },
-    {
       "title": "APLF+",
       "startDate": "2027-03-31",
       "endDate": "2027-04-02",
@@ -2150,6 +2136,20 @@
       "description": null,
       "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lmi/master-made-in-germany.png",
       "link": "mailto:g.weickert@LM-international.com",
+      "tags": [
+        "Auslandsmesse – LMI",
+        "Nur für Fachbesucher"
+      ]
+    },
+    {
+      "title": "Kazakhstan Machinery Fair",
+      "startDate": "2027-03-31",
+      "endDate": "2027-04-02",
+      "date": "2027-03-31 – 2027-04-02",
+      "location": "Astana, Kasachstan",
+      "description": "Bei der Kazakhstan Machinery Fair handelt es sich um die wichtigste Veranstaltung im Bereich Maschinenbau und Metallverarbeitung in Kasachstan und Zentralasien. ",
+      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lmi/master-lmi-2024/master-kasachstan-machinery-fair.jpg",
+      "link": "https://www.lm-international.com/ev_kmf_2027",
       "tags": [
         "Auslandsmesse – LMI",
         "Nur für Fachbesucher"
@@ -2789,20 +2789,6 @@
       ]
     },
     {
-      "title": "ACHEMA Middle East",
-      "startDate": "2027-10-12",
-      "endDate": "2027-10-14",
-      "date": "2027-10-12 – 2027-10-14",
-      "location": "Riad, Saudi-Arabien",
-      "description": null,
-      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lmi/master-lmi-2026/master-achema.jpg",
-      "link": "mailto:s.mueller@LM-international.com",
-      "tags": [
-        "Auslandsmesse – LMI",
-        "Nur für Fachbesucher"
-      ]
-    },
-    {
       "title": "pollutec",
       "startDate": "2027-10-12",
       "endDate": "2027-10-15",
@@ -2811,6 +2797,20 @@
       "description": "Landesbeteiligung Baden-Württemberg",
       "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lmi/master-lmi-2023/master-pollutec.jpg",
       "link": "mailto:i.weidemann@LM-international.com",
+      "tags": [
+        "Auslandsmesse – LMI",
+        "Nur für Fachbesucher"
+      ]
+    },
+    {
+      "title": "ACHEMA Middle East",
+      "startDate": "2027-10-12",
+      "endDate": "2027-10-14",
+      "date": "2027-10-12 – 2027-10-14",
+      "location": "Riad, Saudi-Arabien",
+      "description": null,
+      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lmi/master-lmi-2026/master-achema.jpg",
+      "link": "mailto:s.mueller@LM-international.com",
       "tags": [
         "Auslandsmesse – LMI",
         "Nur für Fachbesucher"
@@ -3068,17 +3068,6 @@
       ]
     },
     {
-      "title": "Intec",
-      "startDate": "2029-03-06",
-      "endDate": "2029-03-09",
-      "date": "2029-03-06 – 2029-03-09",
-      "location": "Leipziger Messe",
-      "description": "Die Intec, Internationale Fachmesse für Werkzeugmaschinen, Fertigungs- und Automatísierungstechnik, ist eine der führenden Messen für die metallbearbeitende Industrie in Deutschland und Europa. Ausstellungsschwerpunkte sind spanende und abtragende Werkzeugmaschinen, Präzisionswerkzeuge, Spanntechnik, Automatisierungs- und Handhabungstechnik, Messtechnik und Qualitätssicherung.",
-      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lm/master-intec.jpg",
-      "link": "https://www.messe-intec.de",
-      "tags": []
-    },
-    {
       "title": "Z",
       "startDate": "2029-03-06",
       "endDate": "2029-03-09",
@@ -3087,6 +3076,17 @@
       "description": "Die Z ist eine der führenden internationalen Zuliefermessen in Europa. Alle zwei Jahre ist sie Plattform für Zulieferer der unteren und mittleren Produktionsstufen sowie für industrielle Dienstleister. Mit ihrem umfangreichen Angebot ist die Zuliefermesse ein passgenauer Branchentreff für Entscheider und Experten aus dem Maschinen- und Anlagenbau, der Automobil- und Fahrzeugindustrie, dem Werkzeugbau und weiterer Industriebereiche. ",
       "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lm/master-zuliefermesse.jpg",
       "link": "https://www.zuliefermesse.de",
+      "tags": []
+    },
+    {
+      "title": "Intec",
+      "startDate": "2029-03-06",
+      "endDate": "2029-03-09",
+      "date": "2029-03-06 – 2029-03-09",
+      "location": "Leipziger Messe",
+      "description": "Die Intec, Internationale Fachmesse für Werkzeugmaschinen, Fertigungs- und Automatísierungstechnik, ist eine der führenden Messen für die metallbearbeitende Industrie in Deutschland und Europa. Ausstellungsschwerpunkte sind spanende und abtragende Werkzeugmaschinen, Präzisionswerkzeuge, Spanntechnik, Automatisierungs- und Handhabungstechnik, Messtechnik und Qualitätssicherung.",
+      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lm/master-intec.jpg",
+      "link": "https://www.messe-intec.de",
       "tags": []
     },
     {
