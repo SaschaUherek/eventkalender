@@ -1,7 +1,29 @@
 {
   "source": "Messe Magdeburg (mvgm.de)",
-  "scraped_at": "2026-12-21T02:53:39.635Z",
+  "scraped_at": "2026-12-22T04:36:29.309Z",
   "events": [
+    {
+      "title": "LUMAGICA MAGDEBURG 2026/2027",
+      "date": "22.Dez",
+      "startDate": "2026-12-22",
+      "endDate": "2026-12-22",
+      "location": "Elbauenpark",
+      "description": null,
+      "image": "/assets/images/v/1920x1080-qb4dd9vd9sr7v75.jpg",
+      "link": "https://www.mvgm.de/de/event/lumagica-magdeburg-2026-2027/",
+      "tags": []
+    },
+    {
+      "title": "GIGANTISCHE DINOSAURIER WINTERWELTEN MAGDEBURG - URZEITABENTEUER AUF DEM GROSSEN CRACAUER ANGER",
+      "date": "22.Dez",
+      "startDate": "2026-12-22",
+      "endDate": "2026-12-22",
+      "location": "Elbauenpark",
+      "description": null,
+      "image": "/assets/images/0/Slider-1920-x-1080-72dpi-Winter-0fvfghxwt3ah2g6.jpg",
+      "link": "https://www.mvgm.de/de/event/gigantische-dinosaurier-winterwelten-magdeburg-urzeitabenteuer-auf-dem-grossen-cracauer-anger/",
+      "tags": []
+    },
     {
       "title": "CANDLELIGHT: WEIHNACHTSKLASSIKER 2026",
       "date": "27.Dez",
