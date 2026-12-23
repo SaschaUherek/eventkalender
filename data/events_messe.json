@@ -1,6 +1,6 @@
 {
   "source": "Leipziger Messe (API direkt via Playwright)",
-  "scraped_at": "2026-12-22T04:35:06.922Z",
+  "scraped_at": "2026-12-23T03:48:35.147Z",
   "events": [
     {
       "title": "Jahresabschluss-Konzert der Musikschule Fröhlich",
@@ -668,20 +668,6 @@
       ]
     },
     {
-      "title": "IDEM",
-      "startDate": "2026-04-17",
-      "endDate": "2026-04-19",
-      "date": "2026-04-17 – 2026-04-19",
-      "location": "Singapur",
-      "description": null,
-      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lmi/master-lmi-2026/master-idem.jpg",
-      "link": "mailto:s.kramer-scholz@LM-international.com",
-      "tags": [
-        "Auslandsmesse – LMI",
-        "Nur für Fachbesucher"
-      ]
-    },
-    {
       "title": "Forum Hebammenarbeit",
       "startDate": "2026-04-17",
       "endDate": "2026-04-18",
@@ -705,6 +691,20 @@
       "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lm/master-caggtus.jpg",
       "link": "https://www.caggtus.de",
       "tags": []
+    },
+    {
+      "title": "IDEM",
+      "startDate": "2026-04-17",
+      "endDate": "2026-04-19",
+      "date": "2026-04-17 – 2026-04-19",
+      "location": "Singapur",
+      "description": null,
+      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lmi/master-lmi-2026/master-idem.jpg",
+      "link": "mailto:s.kramer-scholz@LM-international.com",
+      "tags": [
+        "Auslandsmesse – LMI",
+        "Nur für Fachbesucher"
+      ]
     },
     {
       "title": "DBT2026",
@@ -953,19 +953,6 @@
       ]
     },
     {
-      "title": "Leipzig Dance Festival",
-      "startDate": "2026-06-19",
-      "endDate": "2026-06-21",
-      "date": "2026-06-19 – 2026-06-21",
-      "location": "KONGRESSHALLE am Zoo Leipzig",
-      "description": "Erlebt die qualifiziertesten und besten Trainerinnen und Trainer der Welt von Freitag bis Sonntag in zahlreichen Workshops in den Bereichen Standard, Latein, West Coast Swing, Linedance, Tango Argentino, Swing und Salsa. Als besonderes Highlight erlebt ihr die Night of the Dancing Stars - die weltbesten Tanzpaare sowie einige unserer Coaches werden Euch mit ihren Shows verzaubern. Außerdem finden am Freitag- und Samstagabend in allen Sälen verschiedene Tanzpartys statt. ",
-      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-khl/master-khl-2025/master-dancefestival.jpg",
-      "link": "https://www.leipzig-dancefestival.de",
-      "tags": [
-        "Gastveranstaltung"
-      ]
-    },
-    {
       "title": "therapie MÜNCHEN",
       "startDate": "2026-06-19",
       "endDate": "2026-06-20",
@@ -976,6 +963,19 @@
       "link": "https://www.therapiemesse-muenchen.de",
       "tags": [
         "Nur für Fachbesucher"
+      ]
+    },
+    {
+      "title": "Leipzig Dance Festival",
+      "startDate": "2026-06-19",
+      "endDate": "2026-06-21",
+      "date": "2026-06-19 – 2026-06-21",
+      "location": "KONGRESSHALLE am Zoo Leipzig",
+      "description": "Erlebt die qualifiziertesten und besten Trainerinnen und Trainer der Welt von Freitag bis Sonntag in zahlreichen Workshops in den Bereichen Standard, Latein, West Coast Swing, Linedance, Tango Argentino, Swing und Salsa. Als besonderes Highlight erlebt ihr die Night of the Dancing Stars - die weltbesten Tanzpaare sowie einige unserer Coaches werden Euch mit ihren Shows verzaubern. Außerdem finden am Freitag- und Samstagabend in allen Sälen verschiedene Tanzpartys statt. ",
+      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-khl/master-khl-2025/master-dancefestival.jpg",
+      "link": "https://www.leipzig-dancefestival.de",
+      "tags": [
+        "Gastveranstaltung"
       ]
     },
     {
@@ -1151,19 +1151,6 @@
       ]
     },
     {
-      "title": "Deutscher Rheumatologiekongress 2026",
-      "startDate": "2026-09-09",
-      "endDate": "2026-09-12",
-      "date": "2026-09-09 – 2026-09-12",
-      "location": "CCL",
-      "description": null,
-      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-ccl/master-ccl-2026/master-rhk-2026.jpg",
-      "link": "https://www.rhkongress.de/",
-      "tags": [
-        "Gastveranstaltung"
-      ]
-    },
-    {
       "title": "36. Deutscher Hautkrebskongress",
       "startDate": "2026-09-09",
       "endDate": "2026-09-12",
@@ -1175,6 +1162,19 @@
       "tags": [
         "Gastveranstaltung",
         "Nur für Fachbesucher"
+      ]
+    },
+    {
+      "title": "Deutscher Rheumatologiekongress 2026",
+      "startDate": "2026-09-09",
+      "endDate": "2026-09-12",
+      "date": "2026-09-09 – 2026-09-12",
+      "location": "CCL",
+      "description": null,
+      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-ccl/master-ccl-2026/master-rhk-2026.jpg",
+      "link": "https://www.rhkongress.de/",
+      "tags": [
+        "Gastveranstaltung"
       ]
     },
     {
@@ -1339,20 +1339,6 @@
       ]
     },
     {
-      "title": "2. TI-SUMMIT 2026",
-      "startDate": "2026-10-07",
-      "endDate": "2026-10-08",
-      "date": "2026-10-07 – 2026-10-08",
-      "location": "KONGRESSHALLE am Zoo Leipzig",
-      "description": "Der TI-SUMMIT ist der Messekongress und Branchengipfel, bei dem sich alles rund um die Themenfelder der gematik und Anwendungen der Telematikinfrastruktur (TI & TI 2.0) dreht - von ePA und E-Rezept über KIM und TI-Messenger bis hin zu TI-Gateway, PoPP, digitalen Identitäten, KI in der TI u.v.m. Nach einer erfolgreichen Erstauflage im Sommer 2025 geht das Eventformat rund um das digital-vernetzte Gesundheitswesen in Deutschland im Herbst 2026 in die zweite Auflage.",
-      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-khl/master-khl-2025/master-ti-summit.jpg",
-      "link": "https://www.tisummit.de",
-      "tags": [
-        "Gastveranstaltung",
-        "Nur für Fachbesucher"
-      ]
-    },
-    {
       "title": "BIO Japan",
       "startDate": "2026-10-07",
       "endDate": "2026-10-09",
@@ -1363,6 +1349,20 @@
       "link": "mailto:o.seifert@LM-international.com",
       "tags": [
         "Auslandsmesse – LMI",
+        "Nur für Fachbesucher"
+      ]
+    },
+    {
+      "title": "2. TI-SUMMIT 2026",
+      "startDate": "2026-10-07",
+      "endDate": "2026-10-08",
+      "date": "2026-10-07 – 2026-10-08",
+      "location": "KONGRESSHALLE am Zoo Leipzig",
+      "description": "Der TI-SUMMIT ist der Messekongress und Branchengipfel, bei dem sich alles rund um die Themenfelder der gematik und Anwendungen der Telematikinfrastruktur (TI & TI 2.0) dreht - von ePA und E-Rezept über KIM und TI-Messenger bis hin zu TI-Gateway, PoPP, digitalen Identitäten, KI in der TI u.v.m. Nach einer erfolgreichen Erstauflage im Sommer 2025 geht das Eventformat rund um das digital-vernetzte Gesundheitswesen in Deutschland im Herbst 2026 in die zweite Auflage.",
+      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-khl/master-khl-2025/master-ti-summit.jpg",
+      "link": "https://www.tisummit.de",
+      "tags": [
+        "Gastveranstaltung",
         "Nur für Fachbesucher"
       ]
     },
@@ -1874,17 +1874,6 @@
       ]
     },
     {
-      "title": "HANDWERK live",
-      "startDate": "2027-02-06",
-      "endDate": "2027-02-14",
-      "date": "2027-02-06 – 2027-02-14",
-      "location": "Leipziger Messe",
-      "description": "Eine umfassende Leistungsschau zeigt das Handwerk auf der HANDWERK live – in Zusammenarbeit mit allen ostdeutschen Handwerkskammern. Die Aussteller bieten Produkte, Dienstleistungen und Beratung unter anderem aus den Bereichen Bauen, Wohnen, Ernährung, Gesundheit und Mode. ",
-      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lm/master-handwerk-live.jpg",
-      "link": "https://www.handwerksmesse-leipzig.de",
-      "tags": []
-    },
-    {
       "title": "HAUS-GARTEN-FREIZEIT",
       "startDate": "2027-02-06",
       "endDate": "2027-02-14",
@@ -1893,6 +1882,17 @@
       "description": "HAUS-GARTEN-FREIZEIT bietet: Vielfalt sowie Erlebnis, Shopping, Inspiration für die ganze Familie. Vielfältige Erlebnisbereiche und Sonderschauen runden das Messeerlebnis ab. ",
       "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lm/master-haus-garten-freizeit.jpg",
       "link": "https://www.haus-garten-freizeit.de",
+      "tags": []
+    },
+    {
+      "title": "HANDWERK live",
+      "startDate": "2027-02-06",
+      "endDate": "2027-02-14",
+      "date": "2027-02-06 – 2027-02-14",
+      "location": "Leipziger Messe",
+      "description": "Eine umfassende Leistungsschau zeigt das Handwerk auf der HANDWERK live – in Zusammenarbeit mit allen ostdeutschen Handwerkskammern. Die Aussteller bieten Produkte, Dienstleistungen und Beratung unter anderem aus den Bereichen Bauen, Wohnen, Ernährung, Gesundheit und Mode. ",
+      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lm/master-handwerk-live.jpg",
+      "link": "https://www.handwerksmesse-leipzig.de",
       "tags": []
     },
     {
@@ -2128,20 +2128,6 @@
       ]
     },
     {
-      "title": "APLF+",
-      "startDate": "2027-03-31",
-      "endDate": "2027-04-02",
-      "date": "2027-03-31 – 2027-04-02",
-      "location": "Hongkong, VR China",
-      "description": null,
-      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lmi/master-made-in-germany.png",
-      "link": "mailto:g.weickert@LM-international.com",
-      "tags": [
-        "Auslandsmesse – LMI",
-        "Nur für Fachbesucher"
-      ]
-    },
-    {
       "title": "Kazakhstan Machinery Fair",
       "startDate": "2027-03-31",
       "endDate": "2027-04-02",
@@ -2150,6 +2136,20 @@
       "description": "Bei der Kazakhstan Machinery Fair handelt es sich um die wichtigste Veranstaltung im Bereich Maschinenbau und Metallverarbeitung in Kasachstan und Zentralasien. ",
       "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lmi/master-lmi-2024/master-kasachstan-machinery-fair.jpg",
       "link": "https://www.lm-international.com/ev_kmf_2027",
+      "tags": [
+        "Auslandsmesse – LMI",
+        "Nur für Fachbesucher"
+      ]
+    },
+    {
+      "title": "APLF+",
+      "startDate": "2027-03-31",
+      "endDate": "2027-04-02",
+      "date": "2027-03-31 – 2027-04-02",
+      "location": "Hongkong, VR China",
+      "description": null,
+      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lmi/master-made-in-germany.png",
+      "link": "mailto:g.weickert@LM-international.com",
       "tags": [
         "Auslandsmesse – LMI",
         "Nur für Fachbesucher"
@@ -2405,7 +2405,7 @@
       "location": "Dakar, Senegal",
       "description": null,
       "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lmi/master-lmi-2027/master-at-expo-africa.jpg",
-      "link": "https://atexpoafrica.com/",
+      "link": "https://www.lm-international.com/ev_atexpo_2027",
       "tags": [
         "Auslandsmesse – LMI",
         "Nur für Fachbesucher"
@@ -2694,6 +2694,20 @@
       ]
     },
     {
+      "title": "Sustainable Solutions Leipzig",
+      "startDate": "2027-09-22",
+      "endDate": "2027-09-23",
+      "date": "2027-09-22 – 2027-09-23",
+      "location": "Leipziger Messe",
+      "description": "Entdecken Sie die neuesten Innovationen in den Bereichen Solarenergie, intelligente Energiespeicherung, E-Mobilitäts-Ladelösungen und nachhaltige Heizungs-, Lüftungs- und Klimatechnik (Green HVAC). Treffen Sie führende Branchenexperten und gewinnen Sie wertvolle Einblicke bei Fachseminaren mit renommierten Referenten. Freuen Sie sich auf zwei Tage voller Geschäftsmöglichkeiten, Inspiration und zukunftsweisender Lösungen für eine nachhaltigere Energiezukunft.",
+      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lm-gast/master-lm-gast-2027/master-sustainable-solutions.jpg",
+      "link": "https://www.sustainablesolutionsleipzig.com",
+      "tags": [
+        "Gastveranstaltung",
+        "Nur für Fachbesucher"
+      ]
+    },
+    {
       "title": "3. TI-SUMMIT 2027",
       "startDate": "2027-09-22",
       "endDate": "2027-09-23",
@@ -2789,20 +2803,6 @@
       ]
     },
     {
-      "title": "pollutec",
-      "startDate": "2027-10-12",
-      "endDate": "2027-10-15",
-      "date": "2027-10-12 – 2027-10-15",
-      "location": "Lyon, Frankreich",
-      "description": "Landesbeteiligung Baden-Württemberg",
-      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lmi/master-lmi-2023/master-pollutec.jpg",
-      "link": "mailto:i.weidemann@LM-international.com",
-      "tags": [
-        "Auslandsmesse – LMI",
-        "Nur für Fachbesucher"
-      ]
-    },
-    {
       "title": "ACHEMA Middle East",
       "startDate": "2027-10-12",
       "endDate": "2027-10-14",
@@ -2811,6 +2811,20 @@
       "description": null,
       "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lmi/master-lmi-2026/master-achema.jpg",
       "link": "mailto:s.mueller@LM-international.com",
+      "tags": [
+        "Auslandsmesse – LMI",
+        "Nur für Fachbesucher"
+      ]
+    },
+    {
+      "title": "pollutec",
+      "startDate": "2027-10-12",
+      "endDate": "2027-10-15",
+      "date": "2027-10-12 – 2027-10-15",
+      "location": "Lyon, Frankreich",
+      "description": "Landesbeteiligung Baden-Württemberg",
+      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lmi/master-lmi-2023/master-pollutec.jpg",
+      "link": "mailto:i.weidemann@LM-international.com",
       "tags": [
         "Auslandsmesse – LMI",
         "Nur für Fachbesucher"
@@ -3068,17 +3082,6 @@
       ]
     },
     {
-      "title": "Z",
-      "startDate": "2029-03-06",
-      "endDate": "2029-03-09",
-      "date": "2029-03-06 – 2029-03-09",
-      "location": "Leipziger Messe",
-      "description": "Die Z ist eine der führenden internationalen Zuliefermessen in Europa. Alle zwei Jahre ist sie Plattform für Zulieferer der unteren und mittleren Produktionsstufen sowie für industrielle Dienstleister. Mit ihrem umfangreichen Angebot ist die Zuliefermesse ein passgenauer Branchentreff für Entscheider und Experten aus dem Maschinen- und Anlagenbau, der Automobil- und Fahrzeugindustrie, dem Werkzeugbau und weiterer Industriebereiche. ",
-      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lm/master-zuliefermesse.jpg",
-      "link": "https://www.zuliefermesse.de",
-      "tags": []
-    },
-    {
       "title": "Intec",
       "startDate": "2029-03-06",
       "endDate": "2029-03-09",
@@ -3087,6 +3090,17 @@
       "description": "Die Intec, Internationale Fachmesse für Werkzeugmaschinen, Fertigungs- und Automatísierungstechnik, ist eine der führenden Messen für die metallbearbeitende Industrie in Deutschland und Europa. Ausstellungsschwerpunkte sind spanende und abtragende Werkzeugmaschinen, Präzisionswerkzeuge, Spanntechnik, Automatisierungs- und Handhabungstechnik, Messtechnik und Qualitätssicherung.",
       "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lm/master-intec.jpg",
       "link": "https://www.messe-intec.de",
+      "tags": []
+    },
+    {
+      "title": "Z",
+      "startDate": "2029-03-06",
+      "endDate": "2029-03-09",
+      "date": "2029-03-06 – 2029-03-09",
+      "location": "Leipziger Messe",
+      "description": "Die Z ist eine der führenden internationalen Zuliefermessen in Europa. Alle zwei Jahre ist sie Plattform für Zulieferer der unteren und mittleren Produktionsstufen sowie für industrielle Dienstleister. Mit ihrem umfangreichen Angebot ist die Zuliefermesse ein passgenauer Branchentreff für Entscheider und Experten aus dem Maschinen- und Anlagenbau, der Automobil- und Fahrzeugindustrie, dem Werkzeugbau und weiterer Industriebereiche. ",
+      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lm/master-zuliefermesse.jpg",
+      "link": "https://www.zuliefermesse.de",
       "tags": []
     },
     {
