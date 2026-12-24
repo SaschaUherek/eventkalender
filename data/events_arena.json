@@ -1,29 +1,7 @@
 {
   "source": "Quarterback Immobilien Arena Leipzig",
-  "scraped_at": "2026-12-23T03:49:38.353Z",
+  "scraped_at": "2026-12-24T03:53:05.850Z",
   "events": [
-    {
-      "title": "Holiday on Ice",
-      "date": "Mittwoch, 23.12.2026",
-      "startDate": "2026-12-23",
-      "endDate": "2026-12-23",
-      "location": "Quarterback Immobilien Arena Leipzig",
-      "description": null,
-      "image": "/fileadmin/_processed_/files_user/e/8/csm_HOI_MIRAGE_Keyvisual_quer_a0d02719c9.jpg",
-      "link": "https://www.quarterback-immobilien-arena.de/events-tickets/eventdetail/event/holiday-on-ice-1/1026",
-      "tags": []
-    },
-    {
-      "title": "Holiday on Ice",
-      "date": "Mittwoch, 23.12.2026",
-      "startDate": "2026-12-23",
-      "endDate": "2026-12-23",
-      "location": "Quarterback Immobilien Arena Leipzig",
-      "description": null,
-      "image": "/fileadmin/_processed_/files_user/e/8/csm_HOI_MIRAGE_Keyvisual_quer_a0d02719c9.jpg",
-      "link": "https://www.quarterback-immobilien-arena.de/events-tickets/eventdetail/event/holiday-on-ice-1/1008",
-      "tags": []
-    },
     {
       "title": "Holiday on Ice",
       "date": "Freitag, 25.12.2026",
