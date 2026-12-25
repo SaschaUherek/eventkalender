@@ -1,6 +1,6 @@
 {
   "source": "Leipziger Messe (API direkt via Playwright)",
-  "scraped_at": "2026-12-24T03:52:04.184Z",
+  "scraped_at": "2026-12-25T03:37:29.748Z",
   "events": [
     {
       "title": "Jahresabschluss-Konzert der Musikschule Fröhlich",
@@ -29,6 +29,17 @@
       ]
     },
     {
+      "title": "PARTNER PFERD - show - expo - sport",
+      "startDate": "2026-01-15",
+      "endDate": "2026-01-18",
+      "date": "2026-01-15 – 2026-01-18",
+      "location": "Leipziger Messe",
+      "description": "Die PARTNER PFERD vereint hochkarätigen Turniersport mit einer umfassenden Ausstellung, informative Sonderschauen mit unterhaltsamen Abendshows, eine Kinder-Erlebniswelt mit abwechslungsreichen Vorführungen und Präsentationen im Aktionsring. Die PARTNER PFERD zeigt facettenreichen Reitsport mit Stars zum Anfassen und lockt jährlich tausende Pferdesportfans, Profi- und Hobbyreiter nach Leipzig. ",
+      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lm/master-partner-pferd.jpg",
+      "link": "https://www.partner-pferd.de",
+      "tags": []
+    },
+    {
       "title": "13. Leipziger Tierärztekongress mit vetexpo europe",
       "startDate": "2026-01-15",
       "endDate": "2026-01-17",
@@ -40,17 +51,6 @@
       "tags": [
         "Nur für Fachbesucher"
       ]
-    },
-    {
-      "title": "PARTNER PFERD - show - expo - sport",
-      "startDate": "2026-01-15",
-      "endDate": "2026-01-18",
-      "date": "2026-01-15 – 2026-01-18",
-      "location": "Leipziger Messe",
-      "description": "Die PARTNER PFERD vereint hochkarätigen Turniersport mit einer umfassenden Ausstellung, informative Sonderschauen mit unterhaltsamen Abendshows, eine Kinder-Erlebniswelt mit abwechslungsreichen Vorführungen und Präsentationen im Aktionsring. Die PARTNER PFERD zeigt facettenreichen Reitsport mit Stars zum Anfassen und lockt jährlich tausende Pferdesportfans, Profi- und Hobbyreiter nach Leipzig. ",
-      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lm/master-partner-pferd.jpg",
-      "link": "https://www.partner-pferd.de",
-      "tags": []
     },
     {
       "title": "SIL & Interfilère Paris",
@@ -94,17 +94,6 @@
       ]
     },
     {
-      "title": "HANDWERK live",
-      "startDate": "2026-01-31",
-      "endDate": "2026-02-08",
-      "date": "2026-01-31 – 2026-02-08",
-      "location": "Leipziger Messe",
-      "description": "Eine umfassende Leistungsschau zeigt das Handwerk auf der HANDWERK live – in Zusammenarbeit mit allen ostdeutschen Handwerkskammern. Die Aussteller bieten Produkte, Dienstleistungen und Beratung unter anderem aus den Bereichen Bauen, Wohnen, Ernährung, Gesundheit und Mode. Zu den Besuchermagneten zählen Erlebnisbereiche wie die Gläserne Bäckerei, Gläserne Fleischerei oder Lebendige Werkstätten. ",
-      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lm/master-handwerk-live.jpg",
-      "link": "https://www.handwerksmesse-leipzig.de",
-      "tags": []
-    },
-    {
       "title": "HAUS-GARTEN-FREIZEIT",
       "startDate": "2026-01-31",
       "endDate": "2026-02-08",
@@ -113,6 +102,17 @@
       "description": "HAUS-GARTEN-FREIZEIT bietet: Vielfalt sowie Erlebnis, Shopping, Inspiration für die ganze Familie. Vielfältige Erlebnisbereiche und Sonderschauen runden das Messeerlebnis ab. ",
       "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lm/master-haus-garten-freizeit.jpg",
       "link": "https://www.haus-garten-freizeit.de",
+      "tags": []
+    },
+    {
+      "title": "HANDWERK live",
+      "startDate": "2026-01-31",
+      "endDate": "2026-02-08",
+      "date": "2026-01-31 – 2026-02-08",
+      "location": "Leipziger Messe",
+      "description": "Eine umfassende Leistungsschau zeigt das Handwerk auf der HANDWERK live – in Zusammenarbeit mit allen ostdeutschen Handwerkskammern. Die Aussteller bieten Produkte, Dienstleistungen und Beratung unter anderem aus den Bereichen Bauen, Wohnen, Ernährung, Gesundheit und Mode. Zu den Besuchermagneten zählen Erlebnisbereiche wie die Gläserne Bäckerei, Gläserne Fleischerei oder Lebendige Werkstätten. ",
+      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lm/master-handwerk-live.jpg",
+      "link": "https://www.handwerksmesse-leipzig.de",
       "tags": []
     },
     {
@@ -374,6 +374,20 @@
       ]
     },
     {
+      "title": "JEC World",
+      "startDate": "2026-03-10",
+      "endDate": "2026-03-12",
+      "date": "2026-03-10 – 2026-03-12",
+      "location": "Paris, Frankreich",
+      "description": "Landesbeteiligung Bayern, Landesbeteiligung Sachsen, Landesbeteiligung NRW",
+      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lmi/master-lmi-2022/master-jec.jpg",
+      "link": "https://www.lm-international.com/lb_jec_2026",
+      "tags": [
+        "Auslandsmesse – LMI",
+        "Nur für Fachbesucher"
+      ]
+    },
+    {
       "title": "Grundwasser und Wassersicherheit im Wandel",
       "startDate": "2026-03-10",
       "endDate": "2026-03-13",
@@ -387,14 +401,14 @@
       ]
     },
     {
-      "title": "JEC World",
-      "startDate": "2026-03-10",
-      "endDate": "2026-03-12",
-      "date": "2026-03-10 – 2026-03-12",
-      "location": "Paris, Frankreich",
-      "description": "Landesbeteiligung Bayern, Landesbeteiligung Sachsen, Landesbeteiligung NRW",
-      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lmi/master-lmi-2022/master-jec.jpg",
-      "link": "https://www.lm-international.com/lb_jec_2026",
+      "title": "GDC Game Developers Conference",
+      "startDate": "2026-03-11",
+      "endDate": "2026-03-13",
+      "date": "2026-03-11 – 2026-03-13",
+      "location": "San Francisco, USA",
+      "description": null,
+      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lmi/master-lmi-2025/master-gdc.jpg",
+      "link": "mailto:s.mueller@LM-international.com",
       "tags": [
         "Auslandsmesse – LMI",
         "Nur für Fachbesucher"
@@ -411,20 +425,6 @@
       "link": "https://www.youcan-inklusion.de/",
       "tags": [
         "Gastveranstaltung",
-        "Nur für Fachbesucher"
-      ]
-    },
-    {
-      "title": "GDC Game Developers Conference",
-      "startDate": "2026-03-11",
-      "endDate": "2026-03-13",
-      "date": "2026-03-11 – 2026-03-13",
-      "location": "San Francisco, USA",
-      "description": null,
-      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lmi/master-lmi-2025/master-gdc.jpg",
-      "link": "mailto:s.mueller@LM-international.com",
-      "tags": [
-        "Auslandsmesse – LMI",
         "Nur für Fachbesucher"
       ]
     },
@@ -457,17 +457,6 @@
       ]
     },
     {
-      "title": "Leipziger Buchmesse / Lesefestival Leipzig liest",
-      "startDate": "2026-03-19",
-      "endDate": "2026-03-22",
-      "date": "2026-03-19 – 2026-03-22",
-      "location": "Leipziger Messe",
-      "description": "Die Leipziger Buchmesse ist der wichtigste Frühjahrstreff der Buch- und Medienbranche und verbindet Leser:innen, Autor:innen, Verlage und Medien – nicht nur aus Deutschland, sondern aus der ganzen Welt. Sie alle kommen nach Leipzig, um die Vielfalt der Literatur zu erleben, Novitäten zu entdecken und neue Blickwinkel zu erhalten. Die Leipziger Buchmesse findet im Verbund mit der Manga Comic Con und dem Lesefestival Leipzig liest statt.",
-      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lm/master-lbm-relaunch.jpg",
-      "link": "https://www.leipziger-buchmesse.de",
-      "tags": []
-    },
-    {
       "title": "Manga Comic Con",
       "startDate": "2026-03-19",
       "endDate": "2026-03-22",
@@ -476,6 +465,17 @@
       "description": "Willkommen in der farbenfrohen Welt der Manga Comic Con. Vier Tage lang möchten wir eure Leidenschaft feiern! Was es zu erleben gibt? Zahlreiche Neuerscheinungen großer Verlage. Signierstunden eurer Stars. Spannende Serien im Anime-Kino. Farbenfrohe Cosplayerinnen und Cosplayer. Und jede Menge Workshops. Ihr habt so viel Fantasie. Wir freuen uns auf euch! Die MCC ist Teil der Leipziger Buchmesse.",
       "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lm/master-mcc.jpg",
       "link": "https://www.manga-comic-con.de",
+      "tags": []
+    },
+    {
+      "title": "Leipziger Buchmesse / Lesefestival Leipzig liest",
+      "startDate": "2026-03-19",
+      "endDate": "2026-03-22",
+      "date": "2026-03-19 – 2026-03-22",
+      "location": "Leipziger Messe",
+      "description": "Die Leipziger Buchmesse ist der wichtigste Frühjahrstreff der Buch- und Medienbranche und verbindet Leser:innen, Autor:innen, Verlage und Medien – nicht nur aus Deutschland, sondern aus der ganzen Welt. Sie alle kommen nach Leipzig, um die Vielfalt der Literatur zu erleben, Novitäten zu entdecken und neue Blickwinkel zu erhalten. Die Leipziger Buchmesse findet im Verbund mit der Manga Comic Con und dem Lesefestival Leipzig liest statt.",
+      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lm/master-lbm-relaunch.jpg",
+      "link": "https://www.leipziger-buchmesse.de",
       "tags": []
     },
     {
@@ -628,19 +628,6 @@
       ]
     },
     {
-      "title": "PaintExpo",
-      "startDate": "2026-04-14",
-      "endDate": "2026-04-17",
-      "date": "2026-04-14 – 2026-04-17",
-      "location": "Karlsruhe",
-      "description": null,
-      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lm/master-paintexpo.jpg",
-      "link": "https://www.paintexpo.de",
-      "tags": [
-        "Nur für Fachbesucher"
-      ]
-    },
-    {
       "title": "Messekongress Schadenmanagement & Assistance",
       "startDate": "2026-04-14",
       "endDate": "2026-04-15",
@@ -651,6 +638,19 @@
       "link": "https://www.versicherungsforen.net/mk-schaden",
       "tags": [
         "Gastveranstaltung",
+        "Nur für Fachbesucher"
+      ]
+    },
+    {
+      "title": "PaintExpo",
+      "startDate": "2026-04-14",
+      "endDate": "2026-04-17",
+      "date": "2026-04-14 – 2026-04-17",
+      "location": "Karlsruhe",
+      "description": null,
+      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lm/master-paintexpo.jpg",
+      "link": "https://www.paintexpo.de",
+      "tags": [
         "Nur für Fachbesucher"
       ]
     },
@@ -953,19 +953,6 @@
       ]
     },
     {
-      "title": "Leipzig Dance Festival",
-      "startDate": "2026-06-19",
-      "endDate": "2026-06-21",
-      "date": "2026-06-19 – 2026-06-21",
-      "location": "KONGRESSHALLE am Zoo Leipzig",
-      "description": "Erlebt die qualifiziertesten und besten Trainerinnen und Trainer der Welt von Freitag bis Sonntag in zahlreichen Workshops in den Bereichen Standard, Latein, West Coast Swing, Linedance, Tango Argentino, Swing und Salsa. Als besonderes Highlight erlebt ihr die Night of the Dancing Stars - die weltbesten Tanzpaare sowie einige unserer Coaches werden Euch mit ihren Shows verzaubern. Außerdem finden am Freitag- und Samstagabend in allen Sälen verschiedene Tanzpartys statt. ",
-      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-khl/master-khl-2025/master-dancefestival.jpg",
-      "link": "https://www.leipzig-dancefestival.de",
-      "tags": [
-        "Gastveranstaltung"
-      ]
-    },
-    {
       "title": "therapie MÜNCHEN",
       "startDate": "2026-06-19",
       "endDate": "2026-06-20",
@@ -976,6 +963,19 @@
       "link": "https://www.therapiemesse-muenchen.de",
       "tags": [
         "Nur für Fachbesucher"
+      ]
+    },
+    {
+      "title": "Leipzig Dance Festival",
+      "startDate": "2026-06-19",
+      "endDate": "2026-06-21",
+      "date": "2026-06-19 – 2026-06-21",
+      "location": "KONGRESSHALLE am Zoo Leipzig",
+      "description": "Erlebt die qualifiziertesten und besten Trainerinnen und Trainer der Welt von Freitag bis Sonntag in zahlreichen Workshops in den Bereichen Standard, Latein, West Coast Swing, Linedance, Tango Argentino, Swing und Salsa. Als besonderes Highlight erlebt ihr die Night of the Dancing Stars - die weltbesten Tanzpaare sowie einige unserer Coaches werden Euch mit ihren Shows verzaubern. Außerdem finden am Freitag- und Samstagabend in allen Sälen verschiedene Tanzpartys statt. ",
+      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-khl/master-khl-2025/master-dancefestival.jpg",
+      "link": "https://www.leipzig-dancefestival.de",
+      "tags": [
+        "Gastveranstaltung"
       ]
     },
     {
@@ -1151,6 +1151,19 @@
       ]
     },
     {
+      "title": "Deutscher Rheumatologiekongress 2026",
+      "startDate": "2026-09-09",
+      "endDate": "2026-09-12",
+      "date": "2026-09-09 – 2026-09-12",
+      "location": "CCL",
+      "description": null,
+      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-ccl/master-ccl-2026/master-rhk-2026.jpg",
+      "link": "https://www.rhkongress.de/",
+      "tags": [
+        "Gastveranstaltung"
+      ]
+    },
+    {
       "title": "36. Deutscher Hautkrebskongress",
       "startDate": "2026-09-09",
       "endDate": "2026-09-12",
@@ -1165,16 +1178,17 @@
       ]
     },
     {
-      "title": "Deutscher Rheumatologiekongress 2026",
-      "startDate": "2026-09-09",
-      "endDate": "2026-09-12",
-      "date": "2026-09-09 – 2026-09-12",
-      "location": "CCL",
+      "title": "MICAM / MIPEL (Autumn)",
+      "startDate": "2026-09-13",
+      "endDate": "2026-09-15",
+      "date": "2026-09-13 – 2026-09-15",
+      "location": "Mailand, Italien",
       "description": null,
-      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-ccl/master-ccl-2026/master-rhk-2026.jpg",
-      "link": "https://www.rhkongress.de/",
+      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lmi/master-lmi-2026/master-micam.jpg",
+      "link": "mailto:s.kramer-scholz@LM-international.com",
       "tags": [
-        "Gastveranstaltung"
+        "Auslandsmesse – LMI",
+        "Nur für Fachbesucher"
       ]
     },
     {
@@ -1186,20 +1200,6 @@
       "description": null,
       "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lmi/master-lmi-2022/master-abu-dhabi-bookfair.jpg",
       "link": "mailto:s.mueller@LM-international.com",
-      "tags": [
-        "Auslandsmesse – LMI",
-        "Nur für Fachbesucher"
-      ]
-    },
-    {
-      "title": "MICAM / MIPEL (Autumn)",
-      "startDate": "2026-09-13",
-      "endDate": "2026-09-15",
-      "date": "2026-09-13 – 2026-09-15",
-      "location": "Mailand, Italien",
-      "description": null,
-      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lmi/master-lmi-2026/master-micam.jpg",
-      "link": "mailto:s.kramer-scholz@LM-international.com",
       "tags": [
         "Auslandsmesse – LMI",
         "Nur für Fachbesucher"
@@ -1220,19 +1220,6 @@
       ]
     },
     {
-      "title": "KGSt-FORUM 2026 ",
-      "startDate": "2026-09-16",
-      "endDate": "2026-09-18",
-      "date": "2026-09-16 – 2026-09-18",
-      "location": "CCL",
-      "description": "Das KGSt-FORUM 2026 richtet sich an Fach- und Führungskräfte aus Verwaltung, Kommunen, Wissenschaft und Wirtschaft. Es werden über 4500 Teilnehmende aus 800 Kommunen erwartet, die sich in etwa 120 Fach- und Rahmenveranstaltungen zu Themen des kommunalen Managements austauschen. ",
-      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-ccl/master-ccl-2026/master-kgst.jpg",
-      "link": "http://www.kgst-forum.de",
-      "tags": [
-        "Gastveranstaltung"
-      ]
-    },
-    {
       "title": "Sächsischer Krankenhaustag 2026",
       "startDate": "2026-09-16",
       "endDate": "2026-09-16",
@@ -1241,6 +1228,19 @@
       "description": null,
       "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-khl/master-khl-2025/master-kgs.jpg",
       "link": "https://events.khg-sachsen.de/event-details?event_id=1051",
+      "tags": [
+        "Gastveranstaltung"
+      ]
+    },
+    {
+      "title": "KGSt-FORUM 2026 ",
+      "startDate": "2026-09-16",
+      "endDate": "2026-09-18",
+      "date": "2026-09-16 – 2026-09-18",
+      "location": "CCL",
+      "description": "Das KGSt-FORUM 2026 richtet sich an Fach- und Führungskräfte aus Verwaltung, Kommunen, Wissenschaft und Wirtschaft. Es werden über 4500 Teilnehmende aus 800 Kommunen erwartet, die sich in etwa 120 Fach- und Rahmenveranstaltungen zu Themen des kommunalen Managements austauschen. ",
+      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-ccl/master-ccl-2026/master-kgst.jpg",
+      "link": "http://www.kgst-forum.de",
       "tags": [
         "Gastveranstaltung"
       ]
@@ -1339,20 +1339,6 @@
       ]
     },
     {
-      "title": "2. TI-SUMMIT 2026",
-      "startDate": "2026-10-07",
-      "endDate": "2026-10-08",
-      "date": "2026-10-07 – 2026-10-08",
-      "location": "KONGRESSHALLE am Zoo Leipzig",
-      "description": "Der TI-SUMMIT ist der Messekongress und Branchengipfel, bei dem sich alles rund um die Themenfelder der gematik und Anwendungen der Telematikinfrastruktur (TI & TI 2.0) dreht - von ePA und E-Rezept über KIM und TI-Messenger bis hin zu TI-Gateway, PoPP, digitalen Identitäten, KI in der TI u.v.m. Nach einer erfolgreichen Erstauflage im Sommer 2025 geht das Eventformat rund um das digital-vernetzte Gesundheitswesen in Deutschland im Herbst 2026 in die zweite Auflage.",
-      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-khl/master-khl-2025/master-ti-summit.jpg",
-      "link": "https://www.tisummit.de",
-      "tags": [
-        "Gastveranstaltung",
-        "Nur für Fachbesucher"
-      ]
-    },
-    {
       "title": "BIO Japan",
       "startDate": "2026-10-07",
       "endDate": "2026-10-09",
@@ -1363,6 +1349,20 @@
       "link": "mailto:o.seifert@LM-international.com",
       "tags": [
         "Auslandsmesse – LMI",
+        "Nur für Fachbesucher"
+      ]
+    },
+    {
+      "title": "2. TI-SUMMIT 2026",
+      "startDate": "2026-10-07",
+      "endDate": "2026-10-08",
+      "date": "2026-10-07 – 2026-10-08",
+      "location": "KONGRESSHALLE am Zoo Leipzig",
+      "description": "Der TI-SUMMIT ist der Messekongress und Branchengipfel, bei dem sich alles rund um die Themenfelder der gematik und Anwendungen der Telematikinfrastruktur (TI & TI 2.0) dreht - von ePA und E-Rezept über KIM und TI-Messenger bis hin zu TI-Gateway, PoPP, digitalen Identitäten, KI in der TI u.v.m. Nach einer erfolgreichen Erstauflage im Sommer 2025 geht das Eventformat rund um das digital-vernetzte Gesundheitswesen in Deutschland im Herbst 2026 in die zweite Auflage.",
+      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-khl/master-khl-2025/master-ti-summit.jpg",
+      "link": "https://www.tisummit.de",
+      "tags": [
+        "Gastveranstaltung",
         "Nur für Fachbesucher"
       ]
     },
@@ -1435,19 +1435,6 @@
       ]
     },
     {
-      "title": "Händlerbund SellerDay",
-      "startDate": "2026-10-29",
-      "endDate": "2026-10-29",
-      "date": "2026-10-29 – 2026-10-29",
-      "location": "CCL",
-      "description": "Der Händlerbund SellerDay bringt die E-Commerce-Branche an einem Ort zusammen, für alle, die ihr Onlinegeschäft nach vorne bringen wollen. Egal, ob du gerade deinen Shop startest, bereits skalierst, international expandierst oder dich auf den nächsten großen Schritt vorbereitest. Hier bekommst du Impulse, die dich wirklich weiterbringen. ",
-      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-ccl/master-ccl-2026/master-haendlerbund.jpg",
-      "link": "https://www.haendlerbund.de/de/news/termine/haendlerbund-sellerday",
-      "tags": [
-        "Gastveranstaltung"
-      ]
-    },
-    {
       "title": "gamescom asia",
       "startDate": "2026-10-29",
       "endDate": "2026-11-01",
@@ -1462,14 +1449,14 @@
       ]
     },
     {
-      "title": "marrylove Hochzeitsmesse Leipzig",
-      "startDate": "2026-10-31",
-      "endDate": "2026-11-01",
-      "date": "2026-10-31 – 2026-11-01",
+      "title": "Händlerbund SellerDay",
+      "startDate": "2026-10-29",
+      "endDate": "2026-10-29",
+      "date": "2026-10-29 – 2026-10-29",
       "location": "CCL",
-      "description": "Die Hochzeitsmesse in Leipzig für Brautpaare: Entdeckt regionale Hochzeitsdienstleister, aktuelle Trends, Brautmode, Trauringe und kreative Ideen für eine unvergessliche Hochzeit. Die marrylove Hochzeitsmesse in Leipzig ist der Treffpunkt für alle, die ihre Hochzeit mit Inspiration und den passenden Profis planen möchten. Entdecke regionale Aussteller aus den Bereichen Brautmode, Trauringe, Hochzeitslocations, Fotografie, Dekoration und mehr. Die Hochzeitsmesse Leipzig bietet frische Ideen, persönliche Beratung und echte Trends für Deinen großen Tag.",
-      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-ccl/master-ccl-2026/master-marry-love-2026.jpg",
-      "link": "https://marrylove.de",
+      "description": "Der Händlerbund SellerDay bringt die E-Commerce-Branche an einem Ort zusammen, für alle, die ihr Onlinegeschäft nach vorne bringen wollen. Egal, ob du gerade deinen Shop startest, bereits skalierst, international expandierst oder dich auf den nächsten großen Schritt vorbereitest. Hier bekommst du Impulse, die dich wirklich weiterbringen. ",
+      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-ccl/master-ccl-2026/master-haendlerbund.jpg",
+      "link": "https://www.haendlerbund.de/de/news/termine/haendlerbund-sellerday",
       "tags": [
         "Gastveranstaltung"
       ]
@@ -1483,6 +1470,19 @@
       "description": "Das immocation Festival 2026 - der Ort, an dem sich Immobilieninvestoren treffen und voneinander lernen! Maximales Expertenwissen: 2 Bühnen mit tiefen Immobilieninhalten für jedes Investorenlevel – vom Einsteiger bis Superpro.Top Netzwerkmöglichkeiten: Persönlicher Austausch mit den Coaches und aktiven Immobilieninvestoren 180+ Aussteller, um genau die Partner zu finden, die du brauchst. Verschiedene Messepartys am Samstag Abend. Buch dir dein Ticket jetzt!",
       "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lm-gast/master-lm-gast-2026/master-immocation-neutral.jpg",
       "link": "https://immocation.de/Festival",
+      "tags": [
+        "Gastveranstaltung"
+      ]
+    },
+    {
+      "title": "marrylove Hochzeitsmesse Leipzig",
+      "startDate": "2026-10-31",
+      "endDate": "2026-11-01",
+      "date": "2026-10-31 – 2026-11-01",
+      "location": "CCL",
+      "description": "Die Hochzeitsmesse in Leipzig für Brautpaare: Entdeckt regionale Hochzeitsdienstleister, aktuelle Trends, Brautmode, Trauringe und kreative Ideen für eine unvergessliche Hochzeit. Die marrylove Hochzeitsmesse in Leipzig ist der Treffpunkt für alle, die ihre Hochzeit mit Inspiration und den passenden Profis planen möchten. Entdecke regionale Aussteller aus den Bereichen Brautmode, Trauringe, Hochzeitslocations, Fotografie, Dekoration und mehr. Die Hochzeitsmesse Leipzig bietet frische Ideen, persönliche Beratung und echte Trends für Deinen großen Tag.",
+      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-ccl/master-ccl-2026/master-marry-love-2026.jpg",
+      "link": "https://marrylove.de",
       "tags": [
         "Gastveranstaltung"
       ]
@@ -1524,19 +1524,6 @@
       "tags": []
     },
     {
-      "title": "azubi- & studientage Leipzig 2026",
-      "startDate": "2026-11-06",
-      "endDate": "2026-11-07",
-      "date": "2026-11-06 – 2026-11-07",
-      "location": "Leipziger Messe",
-      "description": "Die Bildungsmesse azubi- & studientage Leipzig bietet Schülern und Schülerinnen, Lehrkräften und Eltern eine Informations-Plattform, um im persönlichen Gespräch Ausbildungs- und Bildungsangebote sowie Entwicklungsperspektiven von verschiedensten Unternehmen, privaten und staatlichen Berufs- und Hochschulen, Kammern, Behörden und Institutionen kennenzulernen und sich ein Bild über die potenziellen zukünftigen Arbeitgeber zu machen.",
-      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lm-gast/master-lm-gast-2025/master-azubi-studientage.jpg",
-      "link": "https://azubitage.de/leipzig",
-      "tags": [
-        "Gastveranstaltung"
-      ]
-    },
-    {
       "title": "therapie HAMBURG",
       "startDate": "2026-11-06",
       "endDate": "2026-11-07",
@@ -1547,6 +1534,19 @@
       "link": "https://www.therapiemesse-hamburg.de",
       "tags": [
         "Nur für Fachbesucher"
+      ]
+    },
+    {
+      "title": "azubi- & studientage Leipzig 2026",
+      "startDate": "2026-11-06",
+      "endDate": "2026-11-07",
+      "date": "2026-11-06 – 2026-11-07",
+      "location": "Leipziger Messe",
+      "description": "Die Bildungsmesse azubi- & studientage Leipzig bietet Schülern und Schülerinnen, Lehrkräften und Eltern eine Informations-Plattform, um im persönlichen Gespräch Ausbildungs- und Bildungsangebote sowie Entwicklungsperspektiven von verschiedensten Unternehmen, privaten und staatlichen Berufs- und Hochschulen, Kammern, Behörden und Institutionen kennenzulernen und sich ein Bild über die potenziellen zukünftigen Arbeitgeber zu machen.",
+      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lm-gast/master-lm-gast-2025/master-azubi-studientage.jpg",
+      "link": "https://azubitage.de/leipzig",
+      "tags": [
+        "Gastveranstaltung"
       ]
     },
     {
@@ -1605,19 +1605,6 @@
       ]
     },
     {
-      "title": "Touristik & Caravaning Leipzig 2026",
-      "startDate": "2026-11-18",
-      "endDate": "2026-11-22",
-      "date": "2026-11-18 – 2026-11-22",
-      "location": "Leipziger Messe",
-      "description": "Erlebe die größte Vielfalt rund um Touristik, Caravaning, Outdoor und Kulinarik auf der Touristik & Caravaning Leipzig (TC Leipzig) und finde deinen Traumurlaub. Zahlreiche Erlebniswelten voller Entertainment und Information warten auf dich. Die TC Leipzig ist weit mehr als eine klassische Ausstellung von Urlaubszielen. Hier kannst du Urlaub erleben, schmecken, fühlen, sehen, testen, vergleichen, aussuchen, vorbereiten, planen und auch buchen. Oder ganz einfach die vielen Angebote genießen.",
-      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lm-gast/master-lm-gast-2023/master-tc.jpg",
-      "link": "https://www.messe-stuttgart.de/tc/",
-      "tags": [
-        "Gastveranstaltung"
-      ]
-    },
-    {
       "title": "Deutscher Tourismustag 2026",
       "startDate": "2026-11-18",
       "endDate": "2026-11-19",
@@ -1629,6 +1616,19 @@
       "tags": [
         "Gastveranstaltung",
         "Nur für Fachbesucher"
+      ]
+    },
+    {
+      "title": "Touristik & Caravaning Leipzig 2026",
+      "startDate": "2026-11-18",
+      "endDate": "2026-11-22",
+      "date": "2026-11-18 – 2026-11-22",
+      "location": "Leipziger Messe",
+      "description": "Erlebe die größte Vielfalt rund um Touristik, Caravaning, Outdoor und Kulinarik auf der Touristik & Caravaning Leipzig (TC Leipzig) und finde deinen Traumurlaub. Zahlreiche Erlebniswelten voller Entertainment und Information warten auf dich. Die TC Leipzig ist weit mehr als eine klassische Ausstellung von Urlaubszielen. Hier kannst du Urlaub erleben, schmecken, fühlen, sehen, testen, vergleichen, aussuchen, vorbereiten, planen und auch buchen. Oder ganz einfach die vielen Angebote genießen.",
+      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lm-gast/master-lm-gast-2023/master-tc.jpg",
+      "link": "https://www.messe-stuttgart.de/tc/",
+      "tags": [
+        "Gastveranstaltung"
       ]
     },
     {
@@ -2076,17 +2076,6 @@
       "tags": []
     },
     {
-      "title": "Leipziger Buchmesse / Lesefestival Leipzig liest",
-      "startDate": "2027-03-18",
-      "endDate": "2027-03-21",
-      "date": "2027-03-18 – 2027-03-21",
-      "location": "Leipziger Messe",
-      "description": "Die Leipziger Buchmesse ist der wichtigste Frühjahrstreff der Buch- und Medienbranche und verbindet Leser, Autoren, Verlage und Medien – nicht nur aus Deutschland, sondern aus der ganzen Welt. Sie alle kommen nach Leipzig, um die Vielfalt der Literatur zu erleben, Novitäten zu entdecken und neue Blickwinkel zu erhalten. Die Leipziger Buchmesse findet im Verbund mit der Manga Comic Con und dem Lesefestival Leipzig liest statt.",
-      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lm/master-lbm-relaunch.jpg",
-      "link": "https://www.leipziger-buchmesse.de",
-      "tags": []
-    },
-    {
       "title": "Cosmoprof Bologna",
       "startDate": "2027-03-18",
       "endDate": "2027-03-20",
@@ -2099,6 +2088,17 @@
         "Auslandsmesse – LMI",
         "Nur für Fachbesucher"
       ]
+    },
+    {
+      "title": "Leipziger Buchmesse / Lesefestival Leipzig liest",
+      "startDate": "2027-03-18",
+      "endDate": "2027-03-21",
+      "date": "2027-03-18 – 2027-03-21",
+      "location": "Leipziger Messe",
+      "description": "Die Leipziger Buchmesse ist der wichtigste Frühjahrstreff der Buch- und Medienbranche und verbindet Leser, Autoren, Verlage und Medien – nicht nur aus Deutschland, sondern aus der ganzen Welt. Sie alle kommen nach Leipzig, um die Vielfalt der Literatur zu erleben, Novitäten zu entdecken und neue Blickwinkel zu erhalten. Die Leipziger Buchmesse findet im Verbund mit der Manga Comic Con und dem Lesefestival Leipzig liest statt.",
+      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lm/master-lbm-relaunch.jpg",
+      "link": "https://www.leipziger-buchmesse.de",
+      "tags": []
     },
     {
       "title": "ISPO 21. Weltkongress",
@@ -2359,14 +2359,14 @@
       ]
     },
     {
-      "title": "CosmeticBusiness",
+      "title": "med.Logistica",
       "startDate": "2027-06-02",
       "endDate": "2027-06-03",
       "date": "2027-06-02 – 2027-06-03",
-      "location": "München",
-      "description": "Die CosmeticBusiness ist die Leitmesse für die Kosmetikindustrie im deutschsprachigen Raum. Sie ist unverzichtbarer Impulsgeber für erfolgreiche Produktentwicklungen in Deutschland, Österreich und der Schweiz. Die Fachmesse inspiriert mit Neuheiten und Trends entlang der gesamten Wertschöpfungskette – vom Inhaltsstoff bis zur Verpackung. Fachbesucher aus Entwicklung und Beschaffung schätzen das effiziente Netzwerken mit ihrem internationalen Lieferanten-Universum an nur einem Ort.",
-      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lm/master-cosmetic-business.jpg",
-      "link": "https://www.cosmetic-business.com/de/",
+      "location": "Leipziger Messe",
+      "description": "Die med.Logistica ist der zentrale Treffpunkt für Fach- und Führungskräfte, die Prozesse in Krankenhäusern, medizinischen Einrichtungen und im Gesundheitswesen gestalten, steuern und optimieren. Hier erhalten Sie einen umfassenden Überblick über aktuelle Entwicklungen, innovative Lösungen und zentrale Ansätze zur Prozessoptimierung im Alltag der stationären und ambulanten Versorgung.",
+      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lm/master-medlogistica.jpg",
+      "link": "https://www.medlogistica.de",
       "tags": [
         "Nur für Fachbesucher"
       ]
@@ -2385,14 +2385,14 @@
       ]
     },
     {
-      "title": "med.Logistica",
+      "title": "CosmeticBusiness",
       "startDate": "2027-06-02",
       "endDate": "2027-06-03",
       "date": "2027-06-02 – 2027-06-03",
-      "location": "Leipziger Messe",
-      "description": "Die med.Logistica ist der zentrale Treffpunkt für Fach- und Führungskräfte, die Prozesse in Krankenhäusern, medizinischen Einrichtungen und im Gesundheitswesen gestalten, steuern und optimieren. Hier erhalten Sie einen umfassenden Überblick über aktuelle Entwicklungen, innovative Lösungen und zentrale Ansätze zur Prozessoptimierung im Alltag der stationären und ambulanten Versorgung.",
-      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lm/master-medlogistica.jpg",
-      "link": "https://www.medlogistica.de",
+      "location": "München",
+      "description": "Die CosmeticBusiness ist die Leitmesse für die Kosmetikindustrie im deutschsprachigen Raum. Sie ist unverzichtbarer Impulsgeber für erfolgreiche Produktentwicklungen in Deutschland, Österreich und der Schweiz. Die Fachmesse inspiriert mit Neuheiten und Trends entlang der gesamten Wertschöpfungskette – vom Inhaltsstoff bis zur Verpackung. Fachbesucher aus Entwicklung und Beschaffung schätzen das effiziente Netzwerken mit ihrem internationalen Lieferanten-Universum an nur einem Ort.",
+      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lm/master-cosmetic-business.jpg",
+      "link": "https://www.cosmetic-business.com/de/",
       "tags": [
         "Nur für Fachbesucher"
       ]
@@ -2694,20 +2694,6 @@
       ]
     },
     {
-      "title": "Sustainable Solutions Leipzig",
-      "startDate": "2027-09-22",
-      "endDate": "2027-09-23",
-      "date": "2027-09-22 – 2027-09-23",
-      "location": "Leipziger Messe",
-      "description": "Entdecken Sie die neuesten Innovationen in den Bereichen Solarenergie, intelligente Energiespeicherung, E-Mobilitäts-Ladelösungen und nachhaltige Heizungs-, Lüftungs- und Klimatechnik (Green HVAC). Treffen Sie führende Branchenexperten und gewinnen Sie wertvolle Einblicke bei Fachseminaren mit renommierten Referenten. Freuen Sie sich auf zwei Tage voller Geschäftsmöglichkeiten, Inspiration und zukunftsweisender Lösungen für eine nachhaltigere Energiezukunft.",
-      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lm-gast/master-lm-gast-2027/master-sustainable-solutions.jpg",
-      "link": "https://www.sustainablesolutionsleipzig.com",
-      "tags": [
-        "Gastveranstaltung",
-        "Nur für Fachbesucher"
-      ]
-    },
-    {
       "title": "3. TI-SUMMIT 2027",
       "startDate": "2027-09-22",
       "endDate": "2027-09-23",
@@ -2716,6 +2702,20 @@
       "description": "Der TI-SUMMIT ist der Messekongress, bei dem sich alles rund um die Themenfelder und Anwendungen der Telematikinfrastruktur und der digital-vernetzten Gesundheitsversorgung in Deutschland dreht. Dafür schaffen wir Raum für Fachpersonen aus allen Sektoren und Organisationen des Gesundheitswesens, um sich im Sinne eines gemeinsam zu gestaltenden, zukunftsgerichteten Gesundheitssystems zu informieren, zu inspirieren und auszutauschen - zuletzt mit 1.300 Teilnehmern und 180 Referenten auf 5 Bühnen.",
       "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-khl/master-khl-2025/master-ti-summit.jpg",
       "link": "https://www.tisummit.de",
+      "tags": [
+        "Gastveranstaltung",
+        "Nur für Fachbesucher"
+      ]
+    },
+    {
+      "title": "Sustainable Solutions Leipzig",
+      "startDate": "2027-09-22",
+      "endDate": "2027-09-23",
+      "date": "2027-09-22 – 2027-09-23",
+      "location": "Leipziger Messe",
+      "description": "Entdecken Sie die neuesten Innovationen in den Bereichen Solarenergie, intelligente Energiespeicherung, E-Mobilitäts-Ladelösungen und nachhaltige Heizungs-, Lüftungs- und Klimatechnik (Green HVAC). Treffen Sie führende Branchenexperten und gewinnen Sie wertvolle Einblicke bei Fachseminaren mit renommierten Referenten. Freuen Sie sich auf zwei Tage voller Geschäftsmöglichkeiten, Inspiration und zukunftsweisender Lösungen für eine nachhaltigere Energiezukunft.",
+      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lm-gast/master-lm-gast-2027/master-sustainable-solutions.jpg",
+      "link": "https://www.sustainablesolutionsleipzig.com",
       "tags": [
         "Gastveranstaltung",
         "Nur für Fachbesucher"
@@ -2938,6 +2938,19 @@
       ]
     },
     {
+      "title": "Touristik & Caravaning (TC) Leipzig",
+      "startDate": "2027-11-17",
+      "endDate": "2027-11-21",
+      "date": "2027-11-17 – 2027-11-21",
+      "location": "Leipziger Messe",
+      "description": "Erlebe auf der TC Leipzig die Faszination des mobilen Reisens und entdecke die vielfältigen Urlaubsformen - von Mitteldeutschland bis in ferne Länder. Lass dich von innovativen Caravaning-Lösungen, abwechslungsreicher Kulinarik, spannenden Outdoorangeboten sowie inspirierenden Reiseideen begeistern. Erfahre praktische Tipps für unterwegs und genieße das breite Angebot - von abenteuerlichen Touren auf vier Rädern über entspannte Campingplätze bis hin zu außergewöhnlichen Reisezielen.",
+      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lm-gast/master-lm-gast-2027/master-touristik-caravaning.jpg",
+      "link": "https://www.messe-stuttgart.de/tc/",
+      "tags": [
+        "Gastveranstaltung"
+      ]
+    },
+    {
       "title": "COSMOPROF Asia",
       "startDate": "2027-11-17",
       "endDate": "2027-11-19",
@@ -2949,19 +2962,6 @@
       "tags": [
         "Auslandsmesse – LMI",
         "Nur für Fachbesucher"
-      ]
-    },
-    {
-      "title": "Touristik & Caravaning (TC) Leipzig",
-      "startDate": "2027-11-17",
-      "endDate": "2027-11-21",
-      "date": "2027-11-17 – 2027-11-21",
-      "location": "Leipziger Messe",
-      "description": "Erlebe auf der TC Leipzig die Faszination des mobilen Reisens und entdecke die vielfältigen Urlaubsformen - von Mitteldeutschland bis in ferne Länder. Lass dich von innovativen Caravaning-Lösungen, abwechslungsreicher Kulinarik, spannenden Outdoorangeboten sowie inspirierenden Reiseideen begeistern. Erfahre praktische Tipps für unterwegs und genieße das breite Angebot - von abenteuerlichen Touren auf vier Rädern über entspannte Campingplätze bis hin zu außergewöhnlichen Reisezielen.",
-      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lm-gast/master-lm-gast-2027/master-touristik-caravaning.jpg",
-      "link": "https://www.messe-stuttgart.de/tc/",
-      "tags": [
-        "Gastveranstaltung"
       ]
     },
     {
