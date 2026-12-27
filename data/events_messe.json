@@ -1,6 +1,6 @@
 {
   "source": "Leipziger Messe (API direkt via Playwright)",
-  "scraped_at": "2026-12-26T03:34:23.800Z",
+  "scraped_at": "2026-12-27T03:02:31.802Z",
   "events": [
     {
       "title": "Jahresabschluss-Konzert der Musikschule Fröhlich",
@@ -925,20 +925,6 @@
       ]
     },
     {
-      "title": "Messekongress Kundenmanagement in Versicherungen",
-      "startDate": "2026-06-16",
-      "endDate": "2026-06-17",
-      "date": "2026-06-16 – 2026-06-17",
-      "location": "CCL",
-      "description": "Der Messekongress Kundenmanagement in Versicherungen bringt die innovativsten Ideen und Lösungen zusammen und garantiert an zwei Tagen einen strukturierten Austausch und maximalen Wissenstransfer zu allen Aspekten des ganzheitlichen Kundenmanagements. Die Messe ist die ideale Plattform, um sich über Marktentwicklungen und Trends im Kundenmanagement der Assekuranz zu informieren, eigene Innovationen zu präsentieren, das Netzwerk zu erweitern und bestehende Kontakte zu pflegen. ",
-      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-ccl/master-ccl-2026/master-mk-versicherungen.jpg",
-      "link": "https://www.versicherungsforen.net/mk-kunde",
-      "tags": [
-        "Gastveranstaltung",
-        "Nur für Fachbesucher"
-      ]
-    },
-    {
       "title": "FISPAL",
       "startDate": "2026-06-16",
       "endDate": "2026-06-19",
@@ -953,15 +939,16 @@
       ]
     },
     {
-      "title": "therapie MÜNCHEN",
-      "startDate": "2026-06-19",
-      "endDate": "2026-06-20",
-      "date": "2026-06-19 – 2026-06-20",
-      "location": "München",
-      "description": "Die therapie MÜNCHEN ist eine Fachmesse mit Kongress für Therapie und medizinische Rehabilitation und richtet sich an Physio-, Ergo- und Sporttherapeuten sowie Masseure und medizinische Bademeister im süddeutschen Raum und ganz Österreich. ",
-      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lm/therapie-muenchen.jpg",
-      "link": "https://www.therapiemesse-muenchen.de",
+      "title": "Messekongress Kundenmanagement in Versicherungen",
+      "startDate": "2026-06-16",
+      "endDate": "2026-06-17",
+      "date": "2026-06-16 – 2026-06-17",
+      "location": "CCL",
+      "description": "Der Messekongress Kundenmanagement in Versicherungen bringt die innovativsten Ideen und Lösungen zusammen und garantiert an zwei Tagen einen strukturierten Austausch und maximalen Wissenstransfer zu allen Aspekten des ganzheitlichen Kundenmanagements. Die Messe ist die ideale Plattform, um sich über Marktentwicklungen und Trends im Kundenmanagement der Assekuranz zu informieren, eigene Innovationen zu präsentieren, das Netzwerk zu erweitern und bestehende Kontakte zu pflegen. ",
+      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-ccl/master-ccl-2026/master-mk-versicherungen.jpg",
+      "link": "https://www.versicherungsforen.net/mk-kunde",
       "tags": [
+        "Gastveranstaltung",
         "Nur für Fachbesucher"
       ]
     },
@@ -976,6 +963,19 @@
       "link": "https://www.leipzig-dancefestival.de",
       "tags": [
         "Gastveranstaltung"
+      ]
+    },
+    {
+      "title": "therapie MÜNCHEN",
+      "startDate": "2026-06-19",
+      "endDate": "2026-06-20",
+      "date": "2026-06-19 – 2026-06-20",
+      "location": "München",
+      "description": "Die therapie MÜNCHEN ist eine Fachmesse mit Kongress für Therapie und medizinische Rehabilitation und richtet sich an Physio-, Ergo- und Sporttherapeuten sowie Masseure und medizinische Bademeister im süddeutschen Raum und ganz Österreich. ",
+      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lm/therapie-muenchen.jpg",
+      "link": "https://www.therapiemesse-muenchen.de",
+      "tags": [
+        "Nur für Fachbesucher"
       ]
     },
     {
@@ -1056,20 +1056,6 @@
       "tags": []
     },
     {
-      "title": "MEDCARE",
-      "startDate": "2026-09-01",
-      "endDate": "2026-09-02",
-      "date": "2026-09-01 – 2026-09-02",
-      "location": "CCL",
-      "description": "Die MEDCARE ist der nationale Branchentreff für die medizinisch-pflegerische Versorgung im sektorenübergreifenden Kontext. Der Kongress mit Fachmesse bietet als einzige Veranstaltung in Deutschland ein übergreifendes Fortbildungsangebot für das Pflegemanagement und Fachpersonal in der Behandlungspflege.",
-      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lm/master-medcare.jpg",
-      "link": "https://www.medcare-leipzig.de",
-      "tags": [
-        "Gastveranstaltung",
-        "Nur für Fachbesucher"
-      ]
-    },
-    {
       "title": "Medtec China",
       "startDate": "2026-09-01",
       "endDate": "2026-09-03",
@@ -1080,6 +1066,20 @@
       "link": "mailto:j.kowollik@LM-international.com",
       "tags": [
         "Auslandsmesse – LMI",
+        "Nur für Fachbesucher"
+      ]
+    },
+    {
+      "title": "MEDCARE",
+      "startDate": "2026-09-01",
+      "endDate": "2026-09-02",
+      "date": "2026-09-01 – 2026-09-02",
+      "location": "CCL",
+      "description": "Die MEDCARE ist der nationale Branchentreff für die medizinisch-pflegerische Versorgung im sektorenübergreifenden Kontext. Der Kongress mit Fachmesse bietet als einzige Veranstaltung in Deutschland ein übergreifendes Fortbildungsangebot für das Pflegemanagement und Fachpersonal in der Behandlungspflege.",
+      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lm/master-medcare.jpg",
+      "link": "https://www.medcare-leipzig.de",
+      "tags": [
+        "Gastveranstaltung",
         "Nur für Fachbesucher"
       ]
     },
@@ -1605,19 +1605,6 @@
       ]
     },
     {
-      "title": "Touristik & Caravaning Leipzig 2026",
-      "startDate": "2026-11-18",
-      "endDate": "2026-11-22",
-      "date": "2026-11-18 – 2026-11-22",
-      "location": "Leipziger Messe",
-      "description": "Erlebe die größte Vielfalt rund um Touristik, Caravaning, Outdoor und Kulinarik auf der Touristik & Caravaning Leipzig (TC Leipzig) und finde deinen Traumurlaub. Zahlreiche Erlebniswelten voller Entertainment und Information warten auf dich. Die TC Leipzig ist weit mehr als eine klassische Ausstellung von Urlaubszielen. Hier kannst du Urlaub erleben, schmecken, fühlen, sehen, testen, vergleichen, aussuchen, vorbereiten, planen und auch buchen. Oder ganz einfach die vielen Angebote genießen.",
-      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lm-gast/master-lm-gast-2023/master-tc.jpg",
-      "link": "https://www.messe-stuttgart.de/tc/",
-      "tags": [
-        "Gastveranstaltung"
-      ]
-    },
-    {
       "title": "Deutscher Tourismustag 2026",
       "startDate": "2026-11-18",
       "endDate": "2026-11-19",
@@ -1629,6 +1616,19 @@
       "tags": [
         "Gastveranstaltung",
         "Nur für Fachbesucher"
+      ]
+    },
+    {
+      "title": "Touristik & Caravaning Leipzig 2026",
+      "startDate": "2026-11-18",
+      "endDate": "2026-11-22",
+      "date": "2026-11-18 – 2026-11-22",
+      "location": "Leipziger Messe",
+      "description": "Erlebe die größte Vielfalt rund um Touristik, Caravaning, Outdoor und Kulinarik auf der Touristik & Caravaning Leipzig (TC Leipzig) und finde deinen Traumurlaub. Zahlreiche Erlebniswelten voller Entertainment und Information warten auf dich. Die TC Leipzig ist weit mehr als eine klassische Ausstellung von Urlaubszielen. Hier kannst du Urlaub erleben, schmecken, fühlen, sehen, testen, vergleichen, aussuchen, vorbereiten, planen und auch buchen. Oder ganz einfach die vielen Angebote genießen.",
+      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lm-gast/master-lm-gast-2023/master-tc.jpg",
+      "link": "https://www.messe-stuttgart.de/tc/",
+      "tags": [
+        "Gastveranstaltung"
       ]
     },
     {
@@ -1874,6 +1874,19 @@
       ]
     },
     {
+      "title": "Motorräder Leipzig",
+      "startDate": "2027-02-06",
+      "endDate": "2027-02-08",
+      "date": "2027-02-06 – 2027-02-08",
+      "location": "Leipziger Messe",
+      "description": "MOTORRAD PUR ERLEBEN - Die Motorrad Messe in Mitteldeutschland. Der Treffpunkt für Motorradleidenschaft. Internationale Marken präsentieren ihre neuesten Modelle, innovative Technik, angesagte Bekleidung, hochwertiges Zubehör und attraktive Reiseangebote. Ausprobieren, Probesitzen, spektakuläre Shows genießen - auf der MOTORRÄDER LEIPZIG wird die Faszination Motorrad erlebbar.",
+      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lm-gast/master-lm-gast-2027/master-motorraeder.jpg",
+      "link": "https://www.motorraeder-leipzig.de/?_gl=1%2Azh3i3v%2A_gcl_au%2AMTMxNjQ5Nzk1OS4xNzg0NTU0NDM2%2A_ga%2AMTI3NjI1ODY2My4xNzc0OTM5ODgy%2A_ga_4TD46L112L%2AczE3ODY0MzUxODgkbzEyJGcxJHQxNzg2NDM1MjI3JGoyMSRsMCRoMA..",
+      "tags": [
+        "Gastveranstaltung"
+      ]
+    },
+    {
       "title": "HAUS-GARTEN-FREIZEIT",
       "startDate": "2027-02-06",
       "endDate": "2027-02-14",
@@ -1894,19 +1907,6 @@
       "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lm/master-handwerk-live.jpg",
       "link": "https://www.handwerksmesse-leipzig.de",
       "tags": []
-    },
-    {
-      "title": "Motorräder Leipzig",
-      "startDate": "2027-02-06",
-      "endDate": "2027-02-08",
-      "date": "2027-02-06 – 2027-02-08",
-      "location": "Leipziger Messe",
-      "description": "MOTORRAD PUR ERLEBEN - Die Motorrad Messe in Mitteldeutschland. Der Treffpunkt für Motorradleidenschaft. Internationale Marken präsentieren ihre neuesten Modelle, innovative Technik, angesagte Bekleidung, hochwertiges Zubehör und attraktive Reiseangebote. Ausprobieren, Probesitzen, spektakuläre Shows genießen - auf der MOTORRÄDER LEIPZIG wird die Faszination Motorrad erlebbar.",
-      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lm-gast/master-lm-gast-2027/master-motorraeder.jpg",
-      "link": "https://www.motorraeder-leipzig.de/?_gl=1%2Azh3i3v%2A_gcl_au%2AMTMxNjQ5Nzk1OS4xNzg0NTU0NDM2%2A_ga%2AMTI3NjI1ODY2My4xNzc0OTM5ODgy%2A_ga_4TD46L112L%2AczE3ODY0MzUxODgkbzEyJGcxJHQxNzg2NDM1MjI3JGoyMSRsMCRoMA..",
-      "tags": [
-        "Gastveranstaltung"
-      ]
     },
     {
       "title": "Velo Vibes Leipzig",
@@ -2065,17 +2065,6 @@
       ]
     },
     {
-      "title": "Leipziger Buchmesse / Lesefestival Leipzig liest",
-      "startDate": "2027-03-18",
-      "endDate": "2027-03-21",
-      "date": "2027-03-18 – 2027-03-21",
-      "location": "Leipziger Messe",
-      "description": "Die Leipziger Buchmesse ist der wichtigste Frühjahrstreff der Buch- und Medienbranche und verbindet Leser, Autoren, Verlage und Medien – nicht nur aus Deutschland, sondern aus der ganzen Welt. Sie alle kommen nach Leipzig, um die Vielfalt der Literatur zu erleben, Novitäten zu entdecken und neue Blickwinkel zu erhalten. Die Leipziger Buchmesse findet im Verbund mit der Manga Comic Con und dem Lesefestival Leipzig liest statt.",
-      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lm/master-lbm-relaunch.jpg",
-      "link": "https://www.leipziger-buchmesse.de",
-      "tags": []
-    },
-    {
       "title": "Manga Comic Con",
       "startDate": "2027-03-18",
       "endDate": "2027-03-21",
@@ -2099,6 +2088,17 @@
         "Auslandsmesse – LMI",
         "Nur für Fachbesucher"
       ]
+    },
+    {
+      "title": "Leipziger Buchmesse / Lesefestival Leipzig liest",
+      "startDate": "2027-03-18",
+      "endDate": "2027-03-21",
+      "date": "2027-03-18 – 2027-03-21",
+      "location": "Leipziger Messe",
+      "description": "Die Leipziger Buchmesse ist der wichtigste Frühjahrstreff der Buch- und Medienbranche und verbindet Leser, Autoren, Verlage und Medien – nicht nur aus Deutschland, sondern aus der ganzen Welt. Sie alle kommen nach Leipzig, um die Vielfalt der Literatur zu erleben, Novitäten zu entdecken und neue Blickwinkel zu erhalten. Die Leipziger Buchmesse findet im Verbund mit der Manga Comic Con und dem Lesefestival Leipzig liest statt.",
+      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lm/master-lbm-relaunch.jpg",
+      "link": "https://www.leipziger-buchmesse.de",
+      "tags": []
     },
     {
       "title": "ISPO 21. Weltkongress",
@@ -2359,19 +2359,6 @@
       ]
     },
     {
-      "title": "CosmeticBusiness",
-      "startDate": "2027-06-02",
-      "endDate": "2027-06-03",
-      "date": "2027-06-02 – 2027-06-03",
-      "location": "München",
-      "description": "Die CosmeticBusiness ist die Leitmesse für die Kosmetikindustrie im deutschsprachigen Raum. Sie ist unverzichtbarer Impulsgeber für erfolgreiche Produktentwicklungen in Deutschland, Österreich und der Schweiz. Die Fachmesse inspiriert mit Neuheiten und Trends entlang der gesamten Wertschöpfungskette – vom Inhaltsstoff bis zur Verpackung. Fachbesucher aus Entwicklung und Beschaffung schätzen das effiziente Netzwerken mit ihrem internationalen Lieferanten-Universum an nur einem Ort.",
-      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lm/master-cosmetic-business.jpg",
-      "link": "https://www.cosmetic-business.com/de/",
-      "tags": [
-        "Nur für Fachbesucher"
-      ]
-    },
-    {
       "title": "med.Logistica",
       "startDate": "2027-06-02",
       "endDate": "2027-06-03",
@@ -2380,6 +2367,19 @@
       "description": "Die med.Logistica ist der zentrale Treffpunkt für Fach- und Führungskräfte, die Prozesse in Krankenhäusern, medizinischen Einrichtungen und im Gesundheitswesen gestalten, steuern und optimieren. Hier erhalten Sie einen umfassenden Überblick über aktuelle Entwicklungen, innovative Lösungen und zentrale Ansätze zur Prozessoptimierung im Alltag der stationären und ambulanten Versorgung.",
       "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lm/master-medlogistica.jpg",
       "link": "https://www.medlogistica.de",
+      "tags": [
+        "Nur für Fachbesucher"
+      ]
+    },
+    {
+      "title": "CosmeticBusiness",
+      "startDate": "2027-06-02",
+      "endDate": "2027-06-03",
+      "date": "2027-06-02 – 2027-06-03",
+      "location": "München",
+      "description": "Die CosmeticBusiness ist die Leitmesse für die Kosmetikindustrie im deutschsprachigen Raum. Sie ist unverzichtbarer Impulsgeber für erfolgreiche Produktentwicklungen in Deutschland, Österreich und der Schweiz. Die Fachmesse inspiriert mit Neuheiten und Trends entlang der gesamten Wertschöpfungskette – vom Inhaltsstoff bis zur Verpackung. Fachbesucher aus Entwicklung und Beschaffung schätzen das effiziente Netzwerken mit ihrem internationalen Lieferanten-Universum an nur einem Ort.",
+      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lm/master-cosmetic-business.jpg",
+      "link": "https://www.cosmetic-business.com/de/",
       "tags": [
         "Nur für Fachbesucher"
       ]
@@ -2694,20 +2694,6 @@
       ]
     },
     {
-      "title": "Sustainable Solutions Leipzig",
-      "startDate": "2027-09-22",
-      "endDate": "2027-09-23",
-      "date": "2027-09-22 – 2027-09-23",
-      "location": "Leipziger Messe",
-      "description": "Entdecken Sie die neuesten Innovationen in den Bereichen Solarenergie, intelligente Energiespeicherung, E-Mobilitäts-Ladelösungen und nachhaltige Heizungs-, Lüftungs- und Klimatechnik (Green HVAC). Treffen Sie führende Branchenexperten und gewinnen Sie wertvolle Einblicke bei Fachseminaren mit renommierten Referenten. Freuen Sie sich auf zwei Tage voller Geschäftsmöglichkeiten, Inspiration und zukunftsweisender Lösungen für eine nachhaltigere Energiezukunft.",
-      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lm-gast/master-lm-gast-2027/master-sustainable-solutions.jpg",
-      "link": "https://www.sustainablesolutionsleipzig.com",
-      "tags": [
-        "Gastveranstaltung",
-        "Nur für Fachbesucher"
-      ]
-    },
-    {
       "title": "3. TI-SUMMIT 2027",
       "startDate": "2027-09-22",
       "endDate": "2027-09-23",
@@ -2716,6 +2702,20 @@
       "description": "Der TI-SUMMIT ist der Messekongress, bei dem sich alles rund um die Themenfelder und Anwendungen der Telematikinfrastruktur und der digital-vernetzten Gesundheitsversorgung in Deutschland dreht. Dafür schaffen wir Raum für Fachpersonen aus allen Sektoren und Organisationen des Gesundheitswesens, um sich im Sinne eines gemeinsam zu gestaltenden, zukunftsgerichteten Gesundheitssystems zu informieren, zu inspirieren und auszutauschen - zuletzt mit 1.300 Teilnehmern und 180 Referenten auf 5 Bühnen.",
       "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-khl/master-khl-2025/master-ti-summit.jpg",
       "link": "https://www.tisummit.de",
+      "tags": [
+        "Gastveranstaltung",
+        "Nur für Fachbesucher"
+      ]
+    },
+    {
+      "title": "Sustainable Solutions Leipzig",
+      "startDate": "2027-09-22",
+      "endDate": "2027-09-23",
+      "date": "2027-09-22 – 2027-09-23",
+      "location": "Leipziger Messe",
+      "description": "Entdecken Sie die neuesten Innovationen in den Bereichen Solarenergie, intelligente Energiespeicherung, E-Mobilitäts-Ladelösungen und nachhaltige Heizungs-, Lüftungs- und Klimatechnik (Green HVAC). Treffen Sie führende Branchenexperten und gewinnen Sie wertvolle Einblicke bei Fachseminaren mit renommierten Referenten. Freuen Sie sich auf zwei Tage voller Geschäftsmöglichkeiten, Inspiration und zukunftsweisender Lösungen für eine nachhaltigere Energiezukunft.",
+      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lm-gast/master-lm-gast-2027/master-sustainable-solutions.jpg",
+      "link": "https://www.sustainablesolutionsleipzig.com",
       "tags": [
         "Gastveranstaltung",
         "Nur für Fachbesucher"
@@ -2925,19 +2925,6 @@
       ]
     },
     {
-      "title": "DIAM & DDM West",
-      "startDate": "2027-11-17",
-      "endDate": "2027-11-18",
-      "date": "2027-11-17 – 2027-11-18",
-      "location": "Bochum",
-      "description": "Die DIAM & DDM ist der größte nationale Branchentreff für Industriearmaturen und Dichtungstechnik – ein exklusives Forum, das sich als feste Größe im Messekalender etabliert hat. Hier treffen sich Profis, um Innovationen zu präsentieren, wertvolle Kontakte zu knüpfen und in einem starken Netzwerk zusammenzuarbeiten. Ein vielfältiges Rahmen-, Workshop- und Vortragsprogramm sorgt für direkten Austausch und echte Mehrwerte. ",
-      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lm/master-diam.jpg",
-      "link": "https://www.diam-ddm.de/bochum.html",
-      "tags": [
-        "Nur für Fachbesucher"
-      ]
-    },
-    {
       "title": "COSMOPROF Asia",
       "startDate": "2027-11-17",
       "endDate": "2027-11-19",
@@ -2962,6 +2949,19 @@
       "link": "https://www.messe-stuttgart.de/tc/",
       "tags": [
         "Gastveranstaltung"
+      ]
+    },
+    {
+      "title": "DIAM & DDM West",
+      "startDate": "2027-11-17",
+      "endDate": "2027-11-18",
+      "date": "2027-11-17 – 2027-11-18",
+      "location": "Bochum",
+      "description": "Die DIAM & DDM ist der größte nationale Branchentreff für Industriearmaturen und Dichtungstechnik – ein exklusives Forum, das sich als feste Größe im Messekalender etabliert hat. Hier treffen sich Profis, um Innovationen zu präsentieren, wertvolle Kontakte zu knüpfen und in einem starken Netzwerk zusammenzuarbeiten. Ein vielfältiges Rahmen-, Workshop- und Vortragsprogramm sorgt für direkten Austausch und echte Mehrwerte. ",
+      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lm/master-diam.jpg",
+      "link": "https://www.diam-ddm.de/bochum.html",
+      "tags": [
+        "Nur für Fachbesucher"
       ]
     },
     {
