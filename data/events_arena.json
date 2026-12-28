@@ -1,29 +1,7 @@
 {
   "source": "Quarterback Immobilien Arena Leipzig",
-  "scraped_at": "2026-12-27T03:03:29.096Z",
+  "scraped_at": "2026-12-28T03:38:01.216Z",
   "events": [
-    {
-      "title": "Holiday on Ice",
-      "date": "Sonntag, 27.12.2026",
-      "startDate": "2026-12-27",
-      "endDate": "2026-12-27",
-      "location": "Quarterback Immobilien Arena Leipzig",
-      "description": null,
-      "image": "/fileadmin/_processed_/files_user/e/8/csm_HOI_MIRAGE_Keyvisual_quer_a0d02719c9.jpg",
-      "link": "https://www.quarterback-immobilien-arena.de/events-tickets/eventdetail/event/holiday-on-ice-1/1014",
-      "tags": []
-    },
-    {
-      "title": "Holiday on Ice",
-      "date": "Sonntag, 27.12.2026",
-      "startDate": "2026-12-27",
-      "endDate": "2026-12-27",
-      "location": "Quarterback Immobilien Arena Leipzig",
-      "description": null,
-      "image": "/fileadmin/_processed_/files_user/e/8/csm_HOI_MIRAGE_Keyvisual_quer_a0d02719c9.jpg",
-      "link": "https://www.quarterback-immobilien-arena.de/events-tickets/eventdetail/event/holiday-on-ice-1/1015",
-      "tags": []
-    },
     {
       "title": "Cavalluna",
       "date": "Samstag, 02.01.2027",
