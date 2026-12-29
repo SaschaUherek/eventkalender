@@ -1,6 +1,6 @@
 {
   "source": "Leipziger Messe (API direkt via Playwright)",
-  "scraped_at": "2026-12-28T03:37:04.472Z",
+  "scraped_at": "2026-12-29T05:05:08.651Z",
   "events": [
     {
       "title": "Jahresabschluss-Konzert der Musikschule Fröhlich",
@@ -374,19 +374,6 @@
       ]
     },
     {
-      "title": "Grundwasser und Wassersicherheit im Wandel",
-      "startDate": "2026-03-10",
-      "endDate": "2026-03-13",
-      "date": "2026-03-10 – 2026-03-13",
-      "location": "KONGRESSHALLE am Zoo Leipzig",
-      "description": "Grundwasser ist die Grundlage für weite Teile unserer öffentlichen Wasserversorgung, speist Bäche, Flüsse und wichtige Ökosysteme. Der Klimawandel stellt die Grundwasser-Verfügbarkeit in Deutschland zunehmend in Frage und verändert gleichzeitig den Wasserbedarf. Ein Schlüssel zur sicheren Wasserversorgung ist ein naturnaher Landschaftswasserhaushalt, der Extreme puffert. Fachleute aus Forschung, Behörden, Unternehmen und Verbänden kommen zusammen, um sich hierzu auszutauschen und zu diskutieren.",
-      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-khl/master-khl-2026/master-gddv.jpg",
-      "link": "https://tagung2026.fh-dggv.de/",
-      "tags": [
-        "Gastveranstaltung"
-      ]
-    },
-    {
       "title": "JEC World",
       "startDate": "2026-03-10",
       "endDate": "2026-03-12",
@@ -398,6 +385,19 @@
       "tags": [
         "Auslandsmesse – LMI",
         "Nur für Fachbesucher"
+      ]
+    },
+    {
+      "title": "Grundwasser und Wassersicherheit im Wandel",
+      "startDate": "2026-03-10",
+      "endDate": "2026-03-13",
+      "date": "2026-03-10 – 2026-03-13",
+      "location": "KONGRESSHALLE am Zoo Leipzig",
+      "description": "Grundwasser ist die Grundlage für weite Teile unserer öffentlichen Wasserversorgung, speist Bäche, Flüsse und wichtige Ökosysteme. Der Klimawandel stellt die Grundwasser-Verfügbarkeit in Deutschland zunehmend in Frage und verändert gleichzeitig den Wasserbedarf. Ein Schlüssel zur sicheren Wasserversorgung ist ein naturnaher Landschaftswasserhaushalt, der Extreme puffert. Fachleute aus Forschung, Behörden, Unternehmen und Verbänden kommen zusammen, um sich hierzu auszutauschen und zu diskutieren.",
+      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-khl/master-khl-2026/master-gddv.jpg",
+      "link": "https://tagung2026.fh-dggv.de/",
+      "tags": [
+        "Gastveranstaltung"
       ]
     },
     {
@@ -953,19 +953,6 @@
       ]
     },
     {
-      "title": "Leipzig Dance Festival",
-      "startDate": "2026-06-19",
-      "endDate": "2026-06-21",
-      "date": "2026-06-19 – 2026-06-21",
-      "location": "KONGRESSHALLE am Zoo Leipzig",
-      "description": "Erlebt die qualifiziertesten und besten Trainerinnen und Trainer der Welt von Freitag bis Sonntag in zahlreichen Workshops in den Bereichen Standard, Latein, West Coast Swing, Linedance, Tango Argentino, Swing und Salsa. Als besonderes Highlight erlebt ihr die Night of the Dancing Stars - die weltbesten Tanzpaare sowie einige unserer Coaches werden Euch mit ihren Shows verzaubern. Außerdem finden am Freitag- und Samstagabend in allen Sälen verschiedene Tanzpartys statt. ",
-      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-khl/master-khl-2025/master-dancefestival.jpg",
-      "link": "https://www.leipzig-dancefestival.de",
-      "tags": [
-        "Gastveranstaltung"
-      ]
-    },
-    {
       "title": "therapie MÜNCHEN",
       "startDate": "2026-06-19",
       "endDate": "2026-06-20",
@@ -976,6 +963,19 @@
       "link": "https://www.therapiemesse-muenchen.de",
       "tags": [
         "Nur für Fachbesucher"
+      ]
+    },
+    {
+      "title": "Leipzig Dance Festival",
+      "startDate": "2026-06-19",
+      "endDate": "2026-06-21",
+      "date": "2026-06-19 – 2026-06-21",
+      "location": "KONGRESSHALLE am Zoo Leipzig",
+      "description": "Erlebt die qualifiziertesten und besten Trainerinnen und Trainer der Welt von Freitag bis Sonntag in zahlreichen Workshops in den Bereichen Standard, Latein, West Coast Swing, Linedance, Tango Argentino, Swing und Salsa. Als besonderes Highlight erlebt ihr die Night of the Dancing Stars - die weltbesten Tanzpaare sowie einige unserer Coaches werden Euch mit ihren Shows verzaubern. Außerdem finden am Freitag- und Samstagabend in allen Sälen verschiedene Tanzpartys statt. ",
+      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-khl/master-khl-2025/master-dancefestival.jpg",
+      "link": "https://www.leipzig-dancefestival.de",
+      "tags": [
+        "Gastveranstaltung"
       ]
     },
     {
@@ -2065,17 +2065,6 @@
       ]
     },
     {
-      "title": "Manga Comic Con",
-      "startDate": "2027-03-18",
-      "endDate": "2027-03-21",
-      "date": "2027-03-18 – 2027-03-21",
-      "location": "Leipziger Messe",
-      "description": "Willkommen in der farbenfrohen Welt der Manga Comic Con. Vier Tage lang möchten wir eure Leidenschaft feiern! Was es zu erleben gibt? Zahlreiche Neuerscheinungen großer Verlage. Signierstunden eurer Stars. Spannende Serien im Anime-Kino. Farbenfrohe Cosplayerinnen und Cosplayer. Und jede Menge Workshops. Ihr habt so viel Fantasie. Wir freuen uns auf euch! Die MCC ist Teil der Leipziger Buchmesse.",
-      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lm/master-mcc.jpg",
-      "link": "https://www.manga-comic-con.de",
-      "tags": []
-    },
-    {
       "title": "Leipziger Buchmesse / Lesefestival Leipzig liest",
       "startDate": "2027-03-18",
       "endDate": "2027-03-21",
@@ -2084,6 +2073,17 @@
       "description": "Die Leipziger Buchmesse ist der wichtigste Frühjahrstreff der Buch- und Medienbranche und verbindet Leser, Autoren, Verlage und Medien – nicht nur aus Deutschland, sondern aus der ganzen Welt. Sie alle kommen nach Leipzig, um die Vielfalt der Literatur zu erleben, Novitäten zu entdecken und neue Blickwinkel zu erhalten. Die Leipziger Buchmesse findet im Verbund mit der Manga Comic Con und dem Lesefestival Leipzig liest statt.",
       "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lm/master-lbm-relaunch.jpg",
       "link": "https://www.leipziger-buchmesse.de",
+      "tags": []
+    },
+    {
+      "title": "Manga Comic Con",
+      "startDate": "2027-03-18",
+      "endDate": "2027-03-21",
+      "date": "2027-03-18 – 2027-03-21",
+      "location": "Leipziger Messe",
+      "description": "Willkommen in der farbenfrohen Welt der Manga Comic Con. Vier Tage lang möchten wir eure Leidenschaft feiern! Was es zu erleben gibt? Zahlreiche Neuerscheinungen großer Verlage. Signierstunden eurer Stars. Spannende Serien im Anime-Kino. Farbenfrohe Cosplayerinnen und Cosplayer. Und jede Menge Workshops. Ihr habt so viel Fantasie. Wir freuen uns auf euch! Die MCC ist Teil der Leipziger Buchmesse.",
+      "image": "/files/corporatesite/master/media/globale-medien/messekalender-logos/master-lm/master-mcc.jpg",
+      "link": "https://www.manga-comic-con.de",
       "tags": []
     },
     {
