@@ -1,12 +1,12 @@
 {
   "source": "Messe Magdeburg (mvgm.de)",
-  "scraped_at": "2026-12-29T05:06:27.118Z",
+  "scraped_at": "2026-12-30T03:55:54.976Z",
   "events": [
     {
       "title": "LUMAGICA MAGDEBURG 2026/2027",
-      "date": "29.Dez",
-      "startDate": "2026-12-29",
-      "endDate": "2026-12-29",
+      "date": "30.Dez",
+      "startDate": "2026-12-30",
+      "endDate": "2026-12-30",
       "location": "Elbauenpark",
       "description": null,
       "image": "/assets/images/v/1920x1080-qb4dd9vd9sr7v75.jpg",
@@ -15,35 +15,13 @@
     },
     {
       "title": "GIGANTISCHE DINOSAURIER WINTERWELTEN MAGDEBURG - URZEITABENTEUER AUF DEM GROSSEN CRACAUER ANGER",
-      "date": "29.Dez",
-      "startDate": "2026-12-29",
-      "endDate": "2026-12-29",
+      "date": "30.Dez",
+      "startDate": "2026-12-30",
+      "endDate": "2026-12-30",
       "location": "Elbauenpark",
       "description": null,
       "image": "/assets/images/0/Slider-1920-x-1080-72dpi-Winter-0fvfghxwt3ah2g6.jpg",
       "link": "https://www.mvgm.de/de/event/gigantische-dinosaurier-winterwelten-magdeburg-urzeitabenteuer-auf-dem-grossen-cracauer-anger/",
-      "tags": []
-    },
-    {
-      "title": "TARZAN - DAS MUSICAL",
-      "date": "29.Dez",
-      "startDate": "2026-12-29",
-      "endDate": "2026-12-29",
-      "location": "GETEC-Arena",
-      "description": null,
-      "image": "/assets/images/6/tarzan-musical-plakat-quer-1920x1080px-theater-liberi-kai-wienen-nvqmvw0wyxx0q54.jpg",
-      "link": "https://www.mvgm.de/de/event/tarzan-das-musical-2/",
-      "tags": []
-    },
-    {
-      "title": "A MUSICAL CHRISTMAS",
-      "date": "29.Dez",
-      "startDate": "2026-12-29",
-      "endDate": "2026-12-29",
-      "location": "AMO Kulturhaus",
-      "description": null,
-      "image": "/assets/images/p/A-Musical-Christmas-2024-Pressefoto-2-yamps1hj51jzmfa.jpg",
-      "link": "https://www.mvgm.de/de/event/a-musical-christmas/",
       "tags": []
     },
     {
