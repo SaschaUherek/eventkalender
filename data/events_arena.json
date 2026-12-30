@@ -1,6 +1,6 @@
 {
   "source": "Quarterback Immobilien Arena Leipzig",
-  "scraped_at": "2026-12-29T05:06:06.901Z",
+  "scraped_at": "2026-12-30T03:55:35.701Z",
   "events": [
     {
       "title": "Cavalluna",
@@ -1078,6 +1078,72 @@
       "description": null,
       "image": "/fileadmin/_processed_/files_user/2/1/csm_DRACULA-Keyvisual-quadratisch-lowres_7a4667f2c3.jpg",
       "link": "https://www.quarterback-immobilien-arena.de/events-tickets/eventdetail/event/dracula/1055",
+      "tags": []
+    },
+    {
+      "title": "Holiday on Ice",
+      "date": "Donnerstag, 23.12.2027",
+      "startDate": "2027-12-23",
+      "endDate": "2027-12-23",
+      "location": "Quarterback Immobilien Arena Leipzig",
+      "description": null,
+      "image": "/fileadmin/_processed_/files_user/f/c/csm_HOI_ZV2627_ROS_1080x1080_ba2b64a8a2.jpg",
+      "link": "https://www.quarterback-immobilien-arena.de/events-tickets/eventdetail/event/holiday-on-ice/1131",
+      "tags": []
+    },
+    {
+      "title": "Holiday on Ice",
+      "date": "Donnerstag, 23.12.2027",
+      "startDate": "2027-12-23",
+      "endDate": "2027-12-23",
+      "location": "Quarterback Immobilien Arena Leipzig",
+      "description": null,
+      "image": "/fileadmin/_processed_/files_user/f/c/csm_HOI_ZV2627_ROS_1080x1080_ba2b64a8a2.jpg",
+      "link": "https://www.quarterback-immobilien-arena.de/events-tickets/eventdetail/event/holiday-on-ice/1132",
+      "tags": []
+    },
+    {
+      "title": "Holiday on Ice",
+      "date": "Samstag, 25.12.2027",
+      "startDate": "2027-12-25",
+      "endDate": "2027-12-25",
+      "location": "Quarterback Immobilien Arena Leipzig",
+      "description": null,
+      "image": "/fileadmin/_processed_/files_user/f/c/csm_HOI_ZV2627_ROS_1080x1080_ba2b64a8a2.jpg",
+      "link": "https://www.quarterback-immobilien-arena.de/events-tickets/eventdetail/event/holiday-on-ice/1133",
+      "tags": []
+    },
+    {
+      "title": "Holiday on Ice",
+      "date": "Samstag, 25.12.2027",
+      "startDate": "2027-12-25",
+      "endDate": "2027-12-25",
+      "location": "Quarterback Immobilien Arena Leipzig",
+      "description": null,
+      "image": "/fileadmin/_processed_/files_user/f/c/csm_HOI_ZV2627_ROS_1080x1080_ba2b64a8a2.jpg",
+      "link": "https://www.quarterback-immobilien-arena.de/events-tickets/eventdetail/event/holiday-on-ice/1134",
+      "tags": []
+    },
+    {
+      "title": "Holiday on Ice",
+      "date": "Sonntag, 26.12.2027",
+      "startDate": "2027-12-26",
+      "endDate": "2027-12-26",
+      "location": "Quarterback Immobilien Arena Leipzig",
+      "description": null,
+      "image": "/fileadmin/_processed_/files_user/f/c/csm_HOI_ZV2627_ROS_1080x1080_ba2b64a8a2.jpg",
+      "link": "https://www.quarterback-immobilien-arena.de/events-tickets/eventdetail/event/holiday-on-ice/1135",
+      "tags": []
+    },
+    {
+      "title": "Holiday on Ice",
+      "date": "Sonntag, 26.12.2027",
+      "startDate": "2027-12-26",
+      "endDate": "2027-12-26",
+      "location": "Quarterback Immobilien Arena Leipzig",
+      "description": null,
+      "image": "/fileadmin/_processed_/files_user/f/c/csm_HOI_ZV2627_ROS_1080x1080_ba2b64a8a2.jpg",
+      "link": "https://www.quarterback-immobilien-arena.de/events-tickets/eventdetail/event/holiday-on-ice/1136",
       "tags": []
     },
     {
