@@ -1,12 +1,12 @@
 {
   "source": "Messe Magdeburg (mvgm.de)",
-  "scraped_at": "2027-01-01T04:19:01.347Z",
+  "scraped_at": "2027-01-02T03:52:15.307Z",
   "events": [
     {
       "title": "LUMAGICA MAGDEBURG 2026/2027",
-      "date": "01.Jan",
-      "startDate": "2027-01-01",
-      "endDate": "2027-01-01",
+      "date": "02.Jan",
+      "startDate": "2027-01-02",
+      "endDate": "2027-01-02",
       "location": "Elbauenpark",
       "description": null,
       "image": "/assets/images/v/1920x1080-qb4dd9vd9sr7v75.jpg",
@@ -15,24 +15,13 @@
     },
     {
       "title": "GIGANTISCHE DINOSAURIER WINTERWELTEN MAGDEBURG - URZEITABENTEUER AUF DEM GROSSEN CRACAUER ANGER",
-      "date": "01.Jan",
-      "startDate": "2027-01-01",
-      "endDate": "2027-01-01",
+      "date": "02.Jan",
+      "startDate": "2027-01-02",
+      "endDate": "2027-01-02",
       "location": "Elbauenpark",
       "description": null,
       "image": "/assets/images/0/Slider-1920-x-1080-72dpi-Winter-0fvfghxwt3ah2g6.jpg",
       "link": "https://www.mvgm.de/de/event/gigantische-dinosaurier-winterwelten-magdeburg-urzeitabenteuer-auf-dem-grossen-cracauer-anger/",
-      "tags": []
-    },
-    {
-      "title": "OTTERMANIA - FUSSBALLTURNIER | 01.01.2027",
-      "date": "01.Jan",
-      "startDate": "2027-01-01",
-      "endDate": "2027-01-01",
-      "location": "GETEC-Arena",
-      "description": null,
-      "image": "/assets/images/4/anzeige_ottermania2027_16zu9_dez-ebb7h9r15f4xdfy.jpg",
-      "link": "https://www.mvgm.de/de/event/ottermania-fussballturnier-01-01-2027/",
       "tags": []
     },
     {
